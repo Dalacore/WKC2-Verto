@@ -14,7 +14,7 @@ p.add_argument('--project',type=Path,required=True)
 p.add_argument('--out',type=Path,required=True)
 args=p.parse_args()
 names=set()
-paths=[*args.project.glob('*.cpp'),*args.project.glob('*.h')]
+paths=[*args.project.glob('*.cpp'),*args.project.glob('*.h'),*args.project.glob('src/**/*.cpp'),*args.project.glob('src/**/*.h')]
 for subtree in ('runtime','libs'):
     paths += [path for path in (args.sdk/subtree).rglob('*') if path.suffix in ('.c','.cpp','.h','.hpp')]
 for path in paths:

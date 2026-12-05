@@ -559,7 +559,7 @@ is claimed.
 ## Packed vertex decoding in owned buffers
 
 The input side of the whole geometry job now has a project-written portable
-C++ decoder in [`native_vertex_decode.h`](../native_vertex_decode.h). It accepts
+C++ decoder in [`native_vertex_decode.h`](../src/render/native_vertex_decode.h). It accepts
 a byte span, vertex count, format and three signed position biases, and writes
 owned host position/direction arrays. There are no guest registers, local-store
 addresses or DMA calls in the core. Its standalone evidence below is offline;
@@ -614,7 +614,7 @@ unchanged, and generated reference code and raw fixtures remain private.
 
 The geometry stage at `0x78F0`, previously provisionally labeled as packing,
 actually decompresses triangle indices. The new project-written
-[`native_index_decode.h`](../native_index_decode.h) accepts stable packed bytes
+[`native_index_decode.h`](../src/render/native_index_decode.h) accepts stable packed bytes
 and writes logical host `uint16_t` indices. It uses no guest registers, local
 store, DMA or allocation. The offline tests below now support its use in the
 [opt-in whole-job runtime](#opt-in-live-geometry-job).
@@ -664,10 +664,10 @@ gain is claimed; the desktop executable, save and preferences are unchanged.
 
 The image-19 geometry job also has a position-only branch (`0xB1D0`), separate
 from the supported live direction-skinning routine. Its project-written
-`skin_positions_stream` in [`native_skinning_stream.h`](../native_skinning_stream.h)
+`skin_positions_stream` in [`native_skinning_stream.h`](../src/render/native_skinning_stream.h)
 now uses typed position, influence and palette storage callbacks. Palette
 preparation uses a bit-preserving row-major-to-cyclic reorder in
-[`native_skinning.h`](../native_skinning.h). The offline evidence below also
+[`native_skinning.h`](../src/render/native_skinning.h). The offline evidence below also
 supports this branch in the [opt-in whole-job runtime](#opt-in-live-geometry-job).
 
 The core processes four vertices per group, reads all four influences even for
@@ -742,7 +742,7 @@ concurrent gameplay validation remain required.
 ## Vertex export packing
 
 The custom geometry export callback now has a project-written portable C++ core
-in [`native_vertex_pack.h`](../native_vertex_pack.h). It reads stable host
+in [`native_vertex_pack.h`](../src/render/native_vertex_pack.h). It reads stable host
 position/normal/tangent spans and writes big-endian vertex records without guest
 registers, local store, allocation or DMA. The offline evidence below now
 supports its use in the [opt-in whole-job runtime](#opt-in-live-geometry-job).
@@ -800,7 +800,7 @@ CPU/FPS gain and leaves the desktop executable, preferences and save unchanged.
 ## Projection and triangle filtering
 
 The geometry stage at `0x6970` now has readable portable C++ algorithms in
-[`native_geometry_filter.h`](../native_geometry_filter.h). `project_geometry`
+[`native_geometry_filter.h`](../src/render/native_geometry_filter.h). `project_geometry`
 accepts typed model/projection matrices, viewport and clip bounds, decoded
 positions and explicit arithmetic policies. It writes screen XY, clip codes,
 quantized coordinates and the homogeneous-W marker. `filter_triangles` takes
@@ -872,7 +872,7 @@ gain is measured, and the desktop executable, preferences and save are unchanged
 
 ## Owned logical geometry pipeline
 
-[`native_geometry_pipeline.h`](../native_geometry_pipeline.h) connects packed
+[`native_geometry_pipeline.h`](../src/render/native_geometry_pipeline.h) connects packed
 vertex decoding, palette preparation/skinning, index decoding, projection,
 triangle filtering and vertex packing through owned C++ vectors. The algorithms
 receive no guest registers, local-store snapshot or generated game routine.
@@ -935,7 +935,7 @@ missing padding and invalid rows decline. The original captures use basic
 filtering. A standalone regression links without the SDK or generated game code.
 Both Windows configurations pass all 113 checks; ARM execution remains untested.
 
-[`native_estimate_interpolation.h`](../native_estimate_interpolation.h) makes the
+[`native_estimate_interpolation.h`](../src/render/native_estimate_interpolation.h) makes the
 current compiled Windows reference's final interpolation FMA explicit while
 preserving separately rounded step/fraction calculations. Keeping implicit
 kernel contraction disabled first exposed an adapter mismatch; the explicit
@@ -944,7 +944,7 @@ recovered reference policy, not new hardware-wide estimate or ARM proof.
 
 ### Filtered index payload, including exported tails
 
-[`native_index_payload.h`](../native_index_payload.h) reconstructs aligned index
+[`native_index_payload.h`](../src/render/native_index_payload.h) reconstructs aligned index
 export bytes from original logical indices and explicit native keep decisions.
 Filtering exposes those decisions directly; matching final index values would
 be ambiguous for repeated triangles. Each four-triangle group packs surviving
@@ -980,15 +980,15 @@ no CPU/FPS gain is measured, and this work has not installed a new desktop build
 Three additional public C++ components now handle the supported geometry output
 protocol without guest registers, local-store pointers or generated game code:
 
-- [`native_geometry_allocation.h`](../native_geometry_allocation.h): explicit
+- [`native_geometry_allocation.h`](../src/render/native_geometry_allocation.h): explicit
   ring arithmetic and a resumable allocation transaction, including direct
   addresses, global fallback, conditional-store retries, consumer waits and
   interrupt restoration. Complete 128-byte shared lines and 32-byte result
   records preserve fields the typed arithmetic does not change.
-- [`native_geometry_export.h`](../native_geometry_export.h): owns complete
+- [`native_geometry_export.h`](../src/render/native_geometry_export.h): owns complete
   payload bytes, prepares ordered transfers of at most 16 KiB, publishes
   index/vertex bindings, advances cursors and preserves interrupt/marker order.
-- [`native_geometry_commands.h`](../native_geometry_commands.h): builds final
+- [`native_geometry_commands.h`](../src/render/native_geometry_commands.h): builds final
   vertex/index bindings, draws and ring-release commands, splits method packets
   at 128-byte boundaries, fills unused packet bytes, and submits an explicitly
   fenced packet after the payloads.
@@ -1060,7 +1060,7 @@ the desktop executable, preferences and save are unchanged.
 
 ## Typed input and job coordinator
 
-[`native_geometry_input.h`](../native_geometry_input.h) now constructs owned
+[`native_geometry_input.h`](../src/render/native_geometry_input.h) now constructs owned
 geometry inputs from an original descriptor, nineteen completed source spans
 and explicit platform facts. Its constructor plan derives compatibility
 coordinates from the original descriptor/header, without reading a register
@@ -1079,7 +1079,7 @@ original geometry-stage comparisons. Public regressions cover 16 authored
 success scenarios, 46 unchanged adapter declines, 21 unchanged constructor
 declines and a policy exception before output commit.
 
-[`native_geometry_job.h`](../native_geometry_job.h) connects preparation,
+[`native_geometry_job.h`](../src/render/native_geometry_job.h) connects preparation,
 allocation, index/vertex export, the optional location-0 fenced read and final
 command publication. It owns all output buffers and cannot be copied or moved.
 Preparation does no external work. Once allocation operations begin, a failure
@@ -1124,7 +1124,7 @@ failure tests, without proving broader gameplay or asynchronous scheduling.
 
 ## Opt-in live geometry job
 
-[`native_geometry_runtime.cpp`](../native_geometry_runtime.cpp) and its header
+[`native_geometry_runtime.cpp`](../src/render/native_geometry_runtime.cpp) and its header
 are built into the player and initialized from `main.cpp`. Setting
 `WKC_NATIVE_GEOMETRY_JOB=1` registers the supported host-mode image-19 whole-job
 route and admitted image-23 visibility modes 1–4 before original SPURS input staging.
@@ -1241,7 +1241,7 @@ serial; overlapping preparation needs proof of external read/write dependencies.
 
 ### Authored host arithmetic connected
 
-[`native_geometry_host_math.h`](../native_geometry_host_math.h) now supplies
+[`native_geometry_host_math.h`](../src/render/native_geometry_host_math.h) now supplies
 multiply, fused multiply-add/subtract, add/subtract, greater-than and magnitude
 equality to the live whole job. These typed operations have no SDK register
 packing or per-operation mode dispatch. Ordered position/cofactor policies use
@@ -1369,10 +1369,10 @@ image domains remain on compiled execution; complete-image removal is unproven.
 This initial modes-2/3 milestone is extended by
 [frustum and interval selection](#frustum-and-interval-selection) below.
 
-[`native_occlusion.h`](../native_occlusion.h) and
-[`native_visibility.h`](../native_visibility.h) implement two complete supported
+[`native_occlusion.h`](../src/render/native_occlusion.h) and
+[`native_visibility.h`](../src/render/native_visibility.h) implement two complete supported
 image-23 request modes. The existing `-NativeGeometryJob` player switch enables
-them through [`native_geometry_runtime.cpp`](../native_geometry_runtime.cpp).
+them through [`native_geometry_runtime.cpp`](../src/render/native_geometry_runtime.cpp).
 The algorithms accept owned typed values, without an SPU context, register file
 or local store.
 
@@ -1448,8 +1448,8 @@ keeps the FPS overlay visible and still shows the crowded-street lag.
 ## Frustum and interval selection
 
 The opt-in runtime now connects all four known image-23 selection modes for
-admitted constructors. New [frustum](../native_frustum.h) and
-[interval](../native_visibility_interval.h) algorithms use owned typed matrices,
+admitted constructors. New [frustum](../src/render/native_frustum.h) and
+[interval](../src/render/native_visibility_interval.h) algorithms use owned typed matrices,
 box bounds and prepared planes/axis. They share the ordered-record/header,
 pre-effect admission, coherent publication and thread-local completion contract.
 
@@ -1495,7 +1495,7 @@ removal and future platforms remain. No complete SPU image or FPS gain is claime
 
 ## Owned extended negative-product arithmetic
 
-[`native_geometry_negative_product.h`](../native_geometry_negative_product.h)
+[`native_geometry_negative_product.h`](../src/render/native_geometry_negative_product.h)
 now supplies the extended `c-a*b` operation to the supported image-19 whole-job
 policy and image-23 floating-point visibility policies. Those routes no longer
 pack an SDK register or call its FNMS helper for this operation. The readable
@@ -1717,8 +1717,8 @@ Image 21 (`zz_raw_job_012A1980`, 35 lifted functions) is Sony's SPU-side
 4. sends a no-reply SPU thread event on the flag's port to wake the PPU
    waiter, and signals each released SPU task.
 
-[`native_event_flag.h`](../native_event_flag.h) holds the update rules as a
-pure function on the line; [`native_event_flag.cpp`](../native_event_flag.cpp)
+[`native_event_flag.h`](../src/core/native_event_flag.h) holds the update rules as a
+pure function on the line; [`native_event_flag.cpp`](../src/core/native_event_flag.cpp)
 runs the reservation loop through the patch-0125 native line operations and
 delivers the PPU event exactly as the runtime does for a SPURS job's mailbox.
 The C++ route is on with `WKC_NATIVE_GEOMETRY_JOB=1`;
@@ -1767,7 +1767,7 @@ the halfword at +2 holds the count shifted left by 4 and is copied to +6, the
 word at +8 is the first slot, and entries follow the 16-byte header. They are
 copied to `state + 0xB40 + slot * 16`, re-reading the count at +6 after each
 entry, and a byte at `state + 0xAD0` marks the table dirty.
-[`native_render_commands.cpp`](../native_render_commands.cpp) does this on
+[`native_render_commands.cpp`](../src/render/native_render_commands.cpp) does this on
 the job's local store with the SPU's quad addressing. It reproduces the
 callee's stack saves and restores, then returns to the interpreter loop.
 [`tools/apply_native_render_commands.py`](../tools/apply_native_render_commands.py)
@@ -1781,7 +1781,7 @@ All 96 captured jobs replay byte-exact with it on and off. Alternating
 per-command work above stays compiled. A crowded-street route renders normally
 with it, at 17.2 ms of image 20 per frame.
 
-**Interpreter loop in C++.** [`native_render_loop.cpp`](../native_render_loop.cpp)
+**Interpreter loop in C++.** [`native_render_loop.cpp`](../src/render/native_render_loop.cpp)
 now runs the loop: the output-space check after each command (0xFF0/0xFC0),
 recording the command id, the fetch through the 2 KB ring (refilling it from
 the display list and starting each command's payload reads) and the table
@@ -1816,7 +1816,7 @@ the cost.
 
 **Command 12 in C++.** Command 12 (handler 0x1AE0) calls two routines, and
 both now run in C++ in
-[`native_render_commands.cpp`](../native_render_commands.cpp):
+[`native_render_commands.cpp`](../src/render/native_render_commands.cpp):
 
 - **0xAD50, the dirty-state flush**, which also runs before four other
   commands. It waits for DMA tag 7 and, with S = state + 720, refreshes each

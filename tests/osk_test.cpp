@@ -1,6 +1,6 @@
 #include "ppu_recomp.h"
 #include "ps3emu/nid.h"
-#include "../osk.hpp"
+#include "../src/pc/osk.hpp"
 #include <array>
 #include <cassert>
 #include <cstdio>

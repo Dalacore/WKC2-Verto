@@ -1,5 +1,5 @@
 // Synthetic checks of the image-21 event-flag update rules (no game data).
-#include "../native_event_flag.h"
+#include "../src/core/native_event_flag.h"
 #include <cassert>
 #include <cstdio>
 #include <cstring>

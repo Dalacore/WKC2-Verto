@@ -73,6 +73,22 @@ For maintainers: raise `version` in `release.json`, then publish a GitHub Releas
 `v` in front (`release.json` 1.1.0 → tag `v1.1.0`). The release notes are what players see under What's new. The
 updater refuses a release whose `release.json` does not match its tag.
 
+## What's where
+
+| Folder | What it holds |
+|---|---|
+| `src/core` | Start-up, the player settings, threads and diagnostics |
+| `src/render` | The native renderer: geometry, skinning, render commands, graphics settings, the overlay |
+| `src/pc` | PC controls: keyboard/mouse, hotbars, the HUD editor, save screens, on-screen keyboard |
+| `src/online` | GeoNet: sign-in window, PSN/HTTP, the update check |
+| `src/dlc` | DLC & Extras |
+| `src/media` | Movies and sound (video/audio decoders, demuxer, JPEG) |
+| `player/` | Setup wizard, installer, launcher and updater scripts |
+| `tools/` | The build pipeline (`build_v101.ps1`, `prepare_workspace.ps1`) and its helpers |
+| `patches/` | The PS3Recomp SDK patch stack (WK2D's 0001–0136 + this project's 0137–0138) |
+| `tests/` | Regression checks (`ctest`) |
+| `docs/`, `verification/` | WK2D's documentation and verification records |
+
 ## How the build works
 
 - `tools/build_v101.ps1` checks your EBOOT.elf (SHA-256 `a88f20b4…`), applies the SDK patch stack (WK2D's

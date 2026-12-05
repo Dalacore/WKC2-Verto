@@ -1,6 +1,6 @@
 // WKC local (hotbar P4): test for hotbar_assets (icon atlas + game text from the real files).
 // Plain main(); prints PASS/FAIL lines; non-zero exit on failure; SKIP without game files.
-#include "../hotbar_assets.h"
+#include "../src/pc/hotbar_assets.h"
 
 #include <chrono>
 #include <cstdio>

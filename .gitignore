@@ -147,3 +147,4 @@
 !/pgo/
 /pgo/*
 !/pgo/wkc2.profdata
+!/src/

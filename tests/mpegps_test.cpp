@@ -1,4 +1,4 @@
-#include "../mpegps.hpp"
+#include "../src/media/mpegps.hpp"
 #include <cassert>
 #include <cstdio>
 #include <fstream>

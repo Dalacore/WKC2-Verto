@@ -4,6 +4,15 @@ project(WKC2Native
     LANGUAGES C CXX
     DESCRIPTION "White Knight Chronicles II native C/C++ recompilation research"
 )
+# WKC2 Verto: the game's source lives in src/<group>/ and includes its headers by name
+include_directories(
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/core"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/media"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/render"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/pc"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/online"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/dlc"
+)
 
 # ---------------------------------------------------------------------------
 # Standards
@@ -70,7 +79,7 @@ set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
     COMPILE_DEFINITIONS PPU_RECOMP_INLINE_MEMORY=1)
 message(STATUS "Lifted sources:  ${RECOMP_SOURCE_COUNT} file(s)")
 
-# WKC local: native C++ for hot lifted PPU functions (native_ppu_render.cpp). Only when the
+# WKC local: native C++ for hot lifted PPU functions (src/render/native_ppu_render.cpp). Only when the
 # lifted bodies match their pins (tools/native_ppu_pins.py, BLUS30784 v1.01 lift): each
 # definition is renamed to <name>_lifted in its own TU and the C++ file defines <name>.
 set(WKC_NATIVE_PPU_SOURCES "")
@@ -90,7 +99,7 @@ if(Python3_EXECUTABLE)
             list(GET parts 1 tu)
             set_property(SOURCE "${RECOMP_DIR}/${tu}" APPEND PROPERTY COMPILE_DEFINITIONS "${fn}=${fn}_lifted")
         endforeach()
-        set(WKC_NATIVE_PPU_SOURCES native_ppu_render.cpp)
+        set(WKC_NATIVE_PPU_SOURCES src/render/native_ppu_render.cpp)
         message(STATUS "Native PPU:      ${WKC_NATIVE_PPU_LINES}")
     else()
         message(STATUS "Native PPU:      off (${WKC_NATIVE_PPU_ERR})")
@@ -208,55 +217,55 @@ file(GLOB_RECURSE PLAY_ENV_SDK_SOURCES CONFIGURE_DEPENDS
     "${PS3RECOMP_DIR}/runtime/*.h" "${PS3RECOMP_DIR}/runtime/*.hpp"
     "${PS3RECOMP_DIR}/libs/*.c" "${PS3RECOMP_DIR}/libs/*.cpp"
     "${PS3RECOMP_DIR}/libs/*.h" "${PS3RECOMP_DIR}/libs/*.hpp")
-file(GLOB PLAY_ENV_PROJECT_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/*.h")
+file(GLOB_RECURSE PLAY_ENV_PROJECT_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/src/*.h")
 set(PLAY_ENV_NAMES "${CMAKE_CURRENT_BINARY_DIR}/play_environment_names.h")
 add_custom_command(OUTPUT "${PLAY_ENV_NAMES}"
     COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tools/gen_play_environment.py"
         --sdk "${PS3RECOMP_DIR}" --project "${CMAKE_CURRENT_SOURCE_DIR}" --out "${PLAY_ENV_NAMES}"
     DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/tools/gen_play_environment.py" ${PLAY_ENV_SDK_SOURCES} ${PLAY_ENV_PROJECT_SOURCES}
     COMMENT "Generating clean-play environment guard")
-set_source_files_properties(play_environment.cpp PROPERTIES INCLUDE_DIRECTORIES "${CMAKE_CURRENT_BINARY_DIR}")
+set_source_files_properties(src/core/play_environment.cpp PROPERTIES INCLUDE_DIRECTORIES "${CMAKE_CURRENT_BINARY_DIR}")
 add_executable(${PROJECT_NAME}
-    main.cpp
-    graphics_settings.cpp
-    graphics_menu.cpp
-    graphics_timing.cpp
-    graphics_readback.cpp
-    stubs.cpp
-    lwcond.cpp
-    lfqueue.cpp
-    pamf.cpp
-    dmux.cpp
-    vpost.cpp
-    vdec.cpp
-    adec.cpp
-    osk.cpp
-    geonet_np.cpp
-    dlc_settings.cpp   # WKC local (dlc extras)
-    dlc_extras.cpp     # WKC local (dlc extras)
-    geonet_login_win32.cpp
-    geonet_tus.cpp
-    jpgdec_hle.cpp
-    jpgenc_hle.cpp
-    l10n.cpp
-    thread_diagnostics.cpp
-    graphics_diagnostics.cpp
-    graphics_view.cpp
-    pc_input_hooks.cpp
-    mouse_hooks.cpp   # WKC local (hotbar P3): mouse clicks on menu rows and targets
-    hotbar_hooks.cpp  # WKC local (hotbar P4): the hotbar engine (game thread)
-    hud_hooks.cpp     # WKC local (hotbar P6): the HUD editor (element scopes, the 2D transform, game options)
-    hotbar_assets.cpp # WKC local (hotbar P4): the game's own icons / text, read from the player's game files
-    spu_job_diagnostics.cpp
-    native_skinning_bridge.cpp
-    native_skinning_stream_bridge.cpp
-    native_geometry_runtime.cpp
-    job_capture.cpp
-    native_event_flag.cpp
-    native_render_commands.cpp
-    native_render_loop.cpp
+    src/core/main.cpp
+    src/render/graphics_settings.cpp
+    src/render/graphics_menu.cpp
+    src/render/graphics_timing.cpp
+    src/render/graphics_readback.cpp
+    src/core/stubs.cpp
+    src/core/lwcond.cpp
+    src/core/lfqueue.cpp
+    src/media/pamf.cpp
+    src/media/dmux.cpp
+    src/media/vpost.cpp
+    src/media/vdec.cpp
+    src/media/adec.cpp
+    src/pc/osk.cpp
+    src/online/geonet_np.cpp
+    src/dlc/dlc_settings.cpp   # WKC local (dlc extras)
+    src/dlc/dlc_extras.cpp     # WKC local (dlc extras)
+    src/online/geonet_login_win32.cpp
+    src/online/geonet_tus.cpp
+    src/media/jpgdec_hle.cpp
+    src/media/jpgenc_hle.cpp
+    src/core/l10n.cpp
+    src/core/thread_diagnostics.cpp
+    src/render/graphics_diagnostics.cpp
+    src/render/graphics_view.cpp
+    src/pc/pc_input_hooks.cpp
+    src/pc/mouse_hooks.cpp   # WKC local (hotbar P3): mouse clicks on menu rows and targets
+    src/pc/hotbar_hooks.cpp  # WKC local (hotbar P4): the hotbar engine (game thread)
+    src/pc/hud_hooks.cpp     # WKC local (hotbar P6): the HUD editor (element scopes, the 2D transform, game options)
+    src/pc/hotbar_assets.cpp # WKC local (hotbar P4): the game's own icons / text, read from the player's game files
+    src/core/spu_job_diagnostics.cpp
+    src/render/native_skinning_bridge.cpp
+    src/render/native_skinning_stream_bridge.cpp
+    src/render/native_geometry_runtime.cpp
+    src/core/job_capture.cpp
+    src/core/native_event_flag.cpp
+    src/render/native_render_commands.cpp
+    src/render/native_render_loop.cpp
     ${WKC_NATIVE_PPU_SOURCES}
-    play_environment.cpp
+    src/core/play_environment.cpp
     ${PLAY_ENV_NAMES}
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
@@ -265,7 +274,7 @@ add_executable(${PROJECT_NAME}
 )
 
 if(WIN32)
-    target_sources(${PROJECT_NAME} PRIVATE osk_win32.cpp)
+    target_sources(${PROJECT_NAME} PRIVATE src/pc/osk_win32.cpp)
     target_link_libraries(${PROJECT_NAME} PRIVATE user32 gdi32)
 endif()
 
@@ -288,41 +297,41 @@ endif()
 
 # WKC local (hotbar P1): the PC controls header for the three TUs that use it (not target-wide: that
 # would change every lifted TU's compile command and rebuild them all).
-set_property(SOURCE main.cpp graphics_menu.cpp pc_input_hooks.cpp mouse_hooks.cpp hotbar_hooks.cpp hud_hooks.cpp APPEND PROPERTY INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/input")   # WKC local (hotbar P3): + mouse_hooks.cpp; P4: + hotbar_hooks.cpp
+set_property(SOURCE src/core/main.cpp src/render/graphics_menu.cpp src/pc/pc_input_hooks.cpp src/pc/mouse_hooks.cpp src/pc/hotbar_hooks.cpp src/pc/hud_hooks.cpp APPEND PROPERTY INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/input")   # WKC local (hotbar P3): + src/pc/mouse_hooks.cpp; P4: + src/pc/hotbar_hooks.cpp
 # WKC local (hotbar P2): the overlay's screens (Controls & Settings, FPS readout, start-up hint): Dear ImGui from the
 # SDK's third_party/imgui (compiled into ps3recomp_runtime with the overlay core). Per-source includes only.
 set(WKC_OVERLAY_UI_INCLUDES "${PS3RECOMP_DIR}/third_party/imgui" "${PS3RECOMP_DIR}/libs/video" "${PS3RECOMP_DIR}/libs/input"
     "${PS3RECOMP_VULKAN_INCLUDE_DIR}")
 if(WIN32 AND PS3RECOMP_RSX_VULKAN)
-    target_sources(${PROJECT_NAME} PRIVATE overlay_ui.cpp hotbar_ui.cpp hud_ui.cpp savedata_ui.cpp)   # WKC local (hotbar P4): + hotbar_ui.cpp; P6: + hud_ui.cpp; save fix: + savedata_ui.cpp
-    set_property(SOURCE overlay_ui.cpp hotbar_ui.cpp hud_ui.cpp savedata_ui.cpp APPEND PROPERTY INCLUDE_DIRECTORIES ${WKC_OVERLAY_UI_INCLUDES})
-    set_property(SOURCE savedata_ui.cpp APPEND PROPERTY INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/system" "${PS3RECOMP_DIR}/libs/codec")   # WKC local (save fix)
-    set_property(SOURCE overlay_ui.cpp hotbar_ui.cpp hud_ui.cpp savedata_ui.cpp APPEND PROPERTY COMPILE_DEFINITIONS VK_NO_PROTOTYPES)
+    target_sources(${PROJECT_NAME} PRIVATE src/render/overlay_ui.cpp src/pc/hotbar_ui.cpp src/pc/hud_ui.cpp src/pc/savedata_ui.cpp)   # WKC local (hotbar P4): + src/pc/hotbar_ui.cpp; P6: + src/pc/hud_ui.cpp; save fix: + src/pc/savedata_ui.cpp
+    set_property(SOURCE src/render/overlay_ui.cpp src/pc/hotbar_ui.cpp src/pc/hud_ui.cpp src/pc/savedata_ui.cpp APPEND PROPERTY INCLUDE_DIRECTORIES ${WKC_OVERLAY_UI_INCLUDES})
+    set_property(SOURCE src/pc/savedata_ui.cpp APPEND PROPERTY INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/system" "${PS3RECOMP_DIR}/libs/codec")   # WKC local (save fix)
+    set_property(SOURCE src/render/overlay_ui.cpp src/pc/hotbar_ui.cpp src/pc/hud_ui.cpp src/pc/savedata_ui.cpp APPEND PROPERTY COMPILE_DEFINITIONS VK_NO_PROTOTYPES)
 endif()
-set_source_files_properties(spu_job_diagnostics.cpp PROPERTIES
+set_source_files_properties(src/core/spu_job_diagnostics.cpp PROPERTIES
     INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/runtime/spu")
 
 # The owned geometry job catches allocation/admission failures before crossing
 # its C dispatch boundary. Keep the measured host arithmetic evaluation order.
 if(MSVC)
-    set_property(SOURCE native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /EHsc)
+    set_property(SOURCE src/render/native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /EHsc)
     # WKC local (2026-11-26): full debug info for this one TU (its functions are mostly in an
     # anonymous namespace, which the Release PDB otherwise leaves unnamed) so host profiles of the
     # image-19 chain thread resolve. Debug info only; code generation is unchanged.
-    set_property(SOURCE native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /Z7)
-    # The host frame-clock / RSX thread loop lives in main.cpp: same reason, same debug-info-only flag.
-    set_property(SOURCE main.cpp APPEND PROPERTY COMPILE_OPTIONS /Z7)
+    set_property(SOURCE src/render/native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /Z7)
+    # The host frame-clock / RSX thread loop lives in src/core/main.cpp: same reason, same debug-info-only flag.
+    set_property(SOURCE src/core/main.cpp APPEND PROPERTY COMPILE_OPTIONS /Z7)
 endif()
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
-    set_property(SOURCE native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS -ffp-contract=off)
+    set_property(SOURCE src/render/native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS -ffp-contract=off)
 elseif(MSVC)
-    set_property(SOURCE native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /fp:strict)
+    set_property(SOURCE src/render/native_geometry_runtime.cpp APPEND PROPERTY COMPILE_OPTIONS /fp:strict)
 endif()
 # WKC local (r36): PGO training builds (build_v101.ps1 -Pgo gen) leave the owned geometry / visibility TUs without
 # counters: the per-lane branch counters in their host SIMD math kept those loops scalar and the instrumented exe at
 # ~2 fps with the geometry and visibility workers saturated (r36 probe). Set only by -Pgo gen; no other build sees it.
 if(WKC_PGO_GEN_NOINSTR)
-    set_property(SOURCE native_geometry_runtime.cpp native_skinning_bridge.cpp native_skinning_stream_bridge.cpp
+    set_property(SOURCE src/render/native_geometry_runtime.cpp src/render/native_skinning_bridge.cpp src/render/native_skinning_stream_bridge.cpp
                  APPEND PROPERTY COMPILE_OPTIONS /clang:-fno-profile-instr-generate)
 endif()
 
@@ -330,9 +339,9 @@ endif()
 # icon resource for the game window; Explorer uses it for the executable.
 if(WIN32)
     enable_language(RC)
-    set_source_files_properties(app.rc PROPERTIES
+    set_source_files_properties(src/core/app.rc PROPERTIES
         OBJECT_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/assets/wkcii.ico")
-    target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
+    target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src/core/app.rc")
 endif()
 
 target_include_directories(${PROJECT_NAME} PRIVATE
@@ -361,7 +370,7 @@ set_target_properties(${PROJECT_NAME} PROPERTIES LINKER_LANGUAGE CXX)
 # anything a POSIX linker can find; the D3D12 backend's own imports come in
 # through the #pragma comment(lib) in libs/video/rsx_d3d12_backend.c.
 if(WIN32)
-    target_sources(${PROJECT_NAME} PRIVATE windows_guids.c)
+    target_sources(${PROJECT_NAME} PRIVATE src/core/windows_guids.c)
     target_link_libraries(${PROJECT_NAME} PRIVATE
         dbghelp
         user32
@@ -403,13 +412,13 @@ endif()
 #     default; a PPC fmadd is spelt as one where the lifter means one.
 #   - /bigobj on MSVC. A single lifted file routinely passes the 65,536-section
 #     limit of the default object format.
-set_source_files_properties(vdec.cpp PROPERTIES INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/codec")
-set_source_files_properties(adec.cpp PROPERTIES
+set_source_files_properties(src/media/vdec.cpp PROPERTIES INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/codec")
+set_source_files_properties(src/media/adec.cpp PROPERTIES
     INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/libs/codec;${PS3RECOMP_FFMPEG_INCLUDE_DIR}"
     COMPILE_DEFINITIONS PS3RECOMP_FFMPEG_RUNTIME)
 
 if(MSVC)
-    set_source_files_properties(dmux.cpp PROPERTIES COMPILE_OPTIONS "/EHsc")
+    set_source_files_properties(src/media/dmux.cpp PROPERTIES COMPILE_OPTIONS "/EHsc")
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
         COMPILE_OPTIONS "/w;/bigobj")
 else()
@@ -429,7 +438,7 @@ if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/release.json")
     file(READ "${CMAKE_CURRENT_SOURCE_DIR}/release.json" WKC2_RELEASE_JSON)
     string(JSON WKC2_PC_VERSION GET "${WKC2_RELEASE_JSON}" version)
     string(JSON WKC2_UPDATE_REPO GET "${WKC2_RELEASE_JSON}" repo)
-    set_property(SOURCE geonet_login_win32.cpp APPEND PROPERTY COMPILE_DEFINITIONS
+    set_property(SOURCE src/online/geonet_login_win32.cpp APPEND PROPERTY COMPILE_DEFINITIONS
         "WKC2_PC_VERSION=\"${WKC2_PC_VERSION}\"" "WKC2_UPDATE_REPO=\"${WKC2_UPDATE_REPO}\"")
     message(STATUS "WKC2 PC version ${WKC2_PC_VERSION}, updates from github.com/${WKC2_UPDATE_REPO}")
 endif()
@@ -468,7 +477,7 @@ if(WKC2_BUILD_TESTS)
         INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/runtime/spu")
     set_source_files_properties(tests/pad_file_test.c PROPERTIES
         INCLUDE_DIRECTORIES "${PS3RECOMP_DIR}/runtime/spu;${PS3RECOMP_DIR}/libs/input")
-    set_property(SOURCE main.cpp APPEND PROPERTY COMPILE_DEFINITIONS WKC2_BUILD_SELF_TESTS)
+    set_property(SOURCE src/core/main.cpp APPEND PROPERTY COMPILE_DEFINITIONS WKC2_BUILD_SELF_TESTS)
     add_executable(wkc2_pad_stick_test tests/pad_stick_test.c)
     target_include_directories(wkc2_pad_stick_test PRIVATE "${PS3RECOMP_DIR}/libs/input")
     if(NOT MSVC)
@@ -476,7 +485,7 @@ if(WKC2_BUILD_TESTS)
     endif()
     add_test(NAME wkc2_pad_stick COMMAND wkc2_pad_stick_test)
     set_tests_properties(wkc2_pad_stick PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_graphics_menu_test tests/graphics_menu_test.cpp graphics_menu.cpp graphics_settings.cpp dlc_settings.cpp
+    add_executable(wkc2_graphics_menu_test tests/graphics_menu_test.cpp src/render/graphics_menu.cpp src/render/graphics_settings.cpp src/dlc/dlc_settings.cpp
         "${PS3RECOMP_DIR}/libs/input/pc_input.c" "${PS3RECOMP_DIR}/libs/input/pc_hotbar.c")   # WKC local (hotbar P1): Controls & HUD page (P4: + pc_hotbar.c)
     target_include_directories(wkc2_graphics_menu_test PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include" "${PS3RECOMP_DIR}/runtime/ppu"
         "${PS3RECOMP_DIR}/libs/input")
@@ -515,14 +524,14 @@ if(WKC2_BUILD_TESTS)
     set_tests_properties(wkc2_assign_buttons PROPERTIES TIMEOUT 10)
     # WKC local (remember sign-in): the GeoNet sign-in window on its own (a manual / picture tool, not a ctest)
     if(WIN32)
-        add_executable(wkc2_login_window tools/login_window_main.cpp geonet_login_win32.cpp)
+        add_executable(wkc2_login_window tools/login_window_main.cpp src/online/geonet_login_win32.cpp)
     endif()
     # WKC local (hotbar P6): the HUD layout -- transform, ini, editor maths, undo, controller editing, runtime exchange
     add_executable(wkc2_pc_hud_test tests/pc_hud_test.cpp "${PS3RECOMP_DIR}/libs/input/pc_hud.c")
     target_include_directories(wkc2_pc_hud_test PRIVATE "${PS3RECOMP_DIR}/libs/input")
     add_test(NAME wkc2_pc_hud COMMAND wkc2_pc_hud_test)
     set_tests_properties(wkc2_pc_hud PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_hotbar_assets_test tests/hotbar_assets_test.cpp hotbar_assets.cpp)
+    add_executable(wkc2_hotbar_assets_test tests/hotbar_assets_test.cpp src/pc/hotbar_assets.cpp)
     add_test(NAME wkc2_hotbar_assets COMMAND wkc2_hotbar_assets_test)
     set_tests_properties(wkc2_hotbar_assets PROPERTIES TIMEOUT 30)
     add_executable(wkc2_pc_bindings_test tests/pc_bindings_test.cpp "${PS3RECOMP_DIR}/libs/input/pc_input.c" "${PS3RECOMP_DIR}/libs/input/pc_hotbar.c"   # WKC local (hotbar P4): + pc_hotbar.c
@@ -532,26 +541,26 @@ if(WKC2_BUILD_TESTS)
     set_tests_properties(wkc2_pc_bindings PROPERTIES TIMEOUT 10)
     add_test(NAME wkc2_graphics_menu COMMAND wkc2_graphics_menu_test)
     set_tests_properties(wkc2_graphics_menu PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_graphics_timing_test tests/graphics_timing_test.cpp graphics_timing.cpp graphics_settings.cpp)
+    add_executable(wkc2_graphics_timing_test tests/graphics_timing_test.cpp src/render/graphics_timing.cpp src/render/graphics_settings.cpp)
     target_include_directories(wkc2_graphics_timing_test PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include" "${PS3RECOMP_DIR}/runtime/ppu")
     add_test(NAME wkc2_graphics_timing COMMAND wkc2_graphics_timing_test)
     set_tests_properties(wkc2_graphics_timing PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_graphics_readback_test tests/graphics_readback_test.cpp graphics_readback.cpp)
+    add_executable(wkc2_graphics_readback_test tests/graphics_readback_test.cpp src/render/graphics_readback.cpp)
     target_include_directories(wkc2_graphics_readback_test PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include" "${PS3RECOMP_DIR}/runtime/ppu")
     add_test(NAME wkc2_graphics_readback COMMAND wkc2_graphics_readback_test)
     set_tests_properties(wkc2_graphics_readback PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_graphics_settings_test tests/graphics_settings_test.cpp graphics_settings.cpp)
+    add_executable(wkc2_graphics_settings_test tests/graphics_settings_test.cpp src/render/graphics_settings.cpp)
     target_include_directories(wkc2_graphics_settings_test PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
     add_test(NAME wkc2_graphics_settings COMMAND wkc2_graphics_settings_test)
     set_tests_properties(wkc2_graphics_settings PROPERTIES TIMEOUT 10)
-    # WKC local (world distance fix): World / NPC Distance scaling direction (graphics_view_math.h)
+    # WKC local (world distance fix): World / NPC Distance scaling direction (src/render/graphics_view_math.h)
     # WKC local (save fix): the system's save screens -- dialog model, focus, sort, dates, the guest / overlay hand-off
     add_executable(wkc2_savedata_ui_test tests/savedata_ui_test.cpp "${PS3RECOMP_DIR}/libs/system/savedata_ui.c")
     target_include_directories(wkc2_savedata_ui_test PRIVATE "${PS3RECOMP_DIR}/libs/system")
     add_test(NAME wkc2_savedata_ui COMMAND wkc2_savedata_ui_test)
     set_tests_properties(wkc2_savedata_ui PROPERTIES TIMEOUT 30)
-    # WKC local (dlc extras): the DLC & Extras table, switches and decisions (dlc_settings.cpp).
-    add_executable(wkc2_dlc_extras_test tests/dlc_extras_test.cpp dlc_settings.cpp)
+    # WKC local (dlc extras): the DLC & Extras table, switches and decisions (src/dlc/dlc_settings.cpp).
+    add_executable(wkc2_dlc_extras_test tests/dlc_extras_test.cpp src/dlc/dlc_settings.cpp)
     target_include_directories(wkc2_dlc_extras_test PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
     add_test(NAME wkc2_dlc_extras COMMAND wkc2_dlc_extras_test)
     set_tests_properties(wkc2_dlc_extras PROPERTIES TIMEOUT 10)
@@ -616,13 +625,13 @@ if(WKC2_BUILD_TESTS)
         COMMAND ${PROJECT_NAME} --test-pad-file "${CMAKE_BINARY_DIR}/pad-input-fixture.txt")
     set_tests_properties(wkc2_pad_file PROPERTIES TIMEOUT 10)
     find_package(Threads REQUIRED)
-    add_executable(wkc2_osk_test tests/osk_test.cpp osk.cpp)
+    add_executable(wkc2_osk_test tests/osk_test.cpp src/pc/osk.cpp)
     target_include_directories(wkc2_osk_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     target_compile_definitions(wkc2_osk_test PRIVATE WKC2_OSK_TEST_BACKEND)
     target_link_libraries(wkc2_osk_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_osk COMMAND wkc2_osk_test "${CMAKE_BINARY_DIR}/osk-input-fixture.txt")
     set_tests_properties(wkc2_osk PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_l10n_test tests/l10n_test.cpp l10n.cpp)
+    add_executable(wkc2_l10n_test tests/l10n_test.cpp src/core/l10n.cpp)
     target_include_directories(wkc2_l10n_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     add_test(NAME wkc2_l10n COMMAND wkc2_l10n_test)
     add_executable(wkc2_vertex_fetch_test tests/vertex_fetch_test.c
@@ -1250,7 +1259,7 @@ if(WKC2_BUILD_TESTS)
         target_link_libraries(wkc2_overlay_composite_gpu_test PRIVATE ps3recomp_runtime)
         add_test(NAME wkc2_overlay_composite_gpu COMMAND wkc2_overlay_composite_gpu_test)
         set_tests_properties(wkc2_overlay_composite_gpu PROPERTIES TIMEOUT 30)
-        add_executable(wkc2_overlay_render_gpu_test tests/overlay_render_gpu_test.cpp overlay_ui.cpp hotbar_ui.cpp hud_ui.cpp savedata_ui.cpp hotbar_assets.cpp "${OVERLAY_FIXTURE}")   # WKC local (save fix): + savedata_ui.cpp   # WKC local (hotbar P4): + hotbar_ui / hotbar_assets; P6: + hud_ui
+        add_executable(wkc2_overlay_render_gpu_test tests/overlay_render_gpu_test.cpp src/render/overlay_ui.cpp src/pc/hotbar_ui.cpp src/pc/hud_ui.cpp src/pc/savedata_ui.cpp src/pc/hotbar_assets.cpp "${OVERLAY_FIXTURE}")   # WKC local (save fix): + src/pc/savedata_ui.cpp   # WKC local (hotbar P4): + hotbar_ui / hotbar_assets; P6: + hud_ui
         target_include_directories(wkc2_overlay_render_gpu_test PRIVATE
             "${CMAKE_CURRENT_BINARY_DIR}" "${PS3RECOMP_DIR}/include" ${WKC_OVERLAY_UI_INCLUDES})
         target_compile_definitions(wkc2_overlay_render_gpu_test PRIVATE VK_NO_PROTOTYPES)
@@ -1336,7 +1345,7 @@ if(WKC2_BUILD_TESTS)
         set_tests_properties(wkc2_vdec_decode PROPERTIES TIMEOUT 20 SKIP_RETURN_CODE 77)
         add_test(NAME wkc2_vdec_timing COMMAND wkc2_vdec_decode_test timing "${CODEC_FIXTURE}.m2v" 30 1)
         set_tests_properties(wkc2_vdec_timing PROPERTIES TIMEOUT 20 SKIP_RETURN_CODE 77)
-        add_executable(wkc2_async_vdec_test tests/vdec_test.cpp vdec.cpp
+        add_executable(wkc2_async_vdec_test tests/vdec_test.cpp src/media/vdec.cpp
             "${PS3RECOMP_DIR}/libs/codec/vdec_ffmpeg.c"
             "${PS3RECOMP_DIR}/libs/codec/ffmpeg_runtime.c")
         add_dependencies(wkc2_async_vdec_test wkc2_codec_fixture)
@@ -1348,7 +1357,7 @@ if(WKC2_BUILD_TESTS)
         set_tests_properties(wkc2_async_vdec PROPERTIES TIMEOUT 30 SKIP_RETURN_CODE 77)
 
     endif()
-    add_executable(wkc2_adec_test tests/adec_test.cpp adec.cpp "${PS3RECOMP_DIR}/libs/codec/ffmpeg_runtime.c")
+    add_executable(wkc2_adec_test tests/adec_test.cpp src/media/adec.cpp "${PS3RECOMP_DIR}/libs/codec/ffmpeg_runtime.c")
     target_include_directories(wkc2_adec_test PRIVATE "${PS3RECOMP_FFMPEG_INCLUDE_DIR}")
     target_compile_definitions(wkc2_adec_test PRIVATE PS3RECOMP_FFMPEG_RUNTIME)
     target_include_directories(wkc2_adec_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
@@ -1367,7 +1376,7 @@ if(WKC2_BUILD_TESTS)
         set_tests_properties(wkc2_ac3_stereo wkc2_ac3_surround PROPERTIES TIMEOUT 20 SKIP_RETURN_CODE 77)
     endif()
 
-    add_executable(wkc2_vpost_test tests/vpost_test.cpp vpost.cpp)
+    add_executable(wkc2_vpost_test tests/vpost_test.cpp src/media/vpost.cpp)
     target_include_directories(wkc2_vpost_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     target_link_libraries(wkc2_vpost_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_vpost COMMAND wkc2_vpost_test)
@@ -1377,7 +1386,7 @@ if(WKC2_BUILD_TESTS)
     target_link_libraries(wkc2_callback_stack_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_callback_stack COMMAND wkc2_callback_stack_test)
     set_tests_properties(wkc2_callback_stack PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_dmux_test tests/dmux_test.cpp dmux.cpp)
+    add_executable(wkc2_dmux_test tests/dmux_test.cpp src/media/dmux.cpp)
     target_include_directories(wkc2_dmux_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     target_link_libraries(wkc2_dmux_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_dmux COMMAND wkc2_dmux_test)
@@ -1388,11 +1397,11 @@ if(WKC2_BUILD_TESTS)
     endif()
     add_test(NAME wkc2_mpegps COMMAND wkc2_mpegps_test)
     set_tests_properties(wkc2_mpegps PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_pamf_test tests/pamf_test.cpp pamf.cpp)
+    add_executable(wkc2_pamf_test tests/pamf_test.cpp src/media/pamf.cpp)
     target_include_directories(wkc2_pamf_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     add_test(NAME wkc2_pamf COMMAND wkc2_pamf_test)
     set_tests_properties(wkc2_pamf PROPERTIES TIMEOUT 10)
-    add_executable(wkc2_lwcond_test tests/lwcond_test.cpp lwcond.cpp)
+    add_executable(wkc2_lwcond_test tests/lwcond_test.cpp src/core/lwcond.cpp)
     target_include_directories(wkc2_lwcond_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     target_link_libraries(wkc2_lwcond_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_lwcond COMMAND wkc2_lwcond_test)
@@ -1404,7 +1413,7 @@ if(WKC2_BUILD_TESTS)
         DEPENDS "${PS3RECOMP_DIR}/runtime/ppu/ppu_sysprx.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/tools/prepare_lwmutex_fixture.py"
         VERBATIM)
-    add_executable(wkc2_lwmutex_test tests/lwmutex_test.cpp lwcond.cpp "${LWMUTEX_FIXTURE}")
+    add_executable(wkc2_lwmutex_test tests/lwmutex_test.cpp src/core/lwcond.cpp "${LWMUTEX_FIXTURE}")
     target_include_directories(wkc2_lwmutex_test PRIVATE
         "${CMAKE_CURRENT_BINARY_DIR}" "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include"
         "${PS3RECOMP_DIR}/runtime/ppu" "${PS3RECOMP_DIR}/runtime/platform")
@@ -1453,7 +1462,7 @@ if(WKC2_BUILD_TESTS)
     endif()
     add_test(NAME wkc2_spu_async_lifetime COMMAND wkc2_spu_async_lifetime_test)
     set_tests_properties(wkc2_spu_async_lifetime PROPERTIES TIMEOUT 15)
-    add_executable(wkc2_lfqueue_test tests/lfqueue_test.cpp lfqueue.cpp)
+    add_executable(wkc2_lfqueue_test tests/lfqueue_test.cpp src/core/lfqueue.cpp)
     target_include_directories(wkc2_lfqueue_test PRIVATE "${RECOMP_DIR}" "${PS3RECOMP_DIR}/include")
     target_link_libraries(wkc2_lfqueue_test PRIVATE Threads::Threads)
     add_test(NAME wkc2_lfqueue COMMAND wkc2_lfqueue_test)

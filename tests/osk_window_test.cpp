@@ -8,7 +8,7 @@
 // Keep test windows hidden; all other production window/control code is used.
 static BOOL hidden_show(HWND window,int) { return ShowWindow(window,SW_HIDE); }
 #define ShowWindow hidden_show
-#include "../osk_win32.cpp"
+#include "../src/pc/osk_win32.cpp"
 #undef ShowWindow
 static std::mutex test_mutex;
 static unsigned completed=0;
