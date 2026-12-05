@@ -1,0 +1,973 @@
+{
+ "title": "BLUS30784",
+ "version": "01.01",
+ "about": "Fingerprints of the game files the PC build reads: the disc (v01.00) and the four files update 1.01 adds. Names, sizes and SHA-256 only; no game data. The game writes its own HDD install on its first start.",
+ "files": [
+  {
+   "path": "PS3_DISC.SFB",
+   "size": 1536,
+   "sha256": "c5fb2f77c80b745346a940f4c5e9777742729a80d2ae227db2177c4efe58a516",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/ICON0.PNG",
+   "size": 80187,
+   "sha256": "067e0bbde1282a619a10e572f276d3f0448cc3779f2f2868201b9997ca0fc3c9",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/LICDIR/LIC.DAT",
+   "size": 65536,
+   "sha256": "42e5de05e5f42c03c06c57d2dd3fcfbeecfa768e1abec535bd2e6f9dce5313be",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/PARAM.SFO",
+   "size": 1468,
+   "sha256": "a4904d03a50bd417a4bba2af6a4dfa3f627940c413c42dd536bcc0953704c9e6",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/PIC0.PNG",
+   "size": 189825,
+   "sha256": "037048f144866d79e05cdd30a03f9edf36621d479bb56ec7fd764f79584e5d26",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/PIC1.PNG",
+   "size": 2013497,
+   "sha256": "88dfb3244421c3d3aecf63e5ed1466a21e0eccae75dad883de0733da92dc2bac",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/PIC2.PNG",
+   "size": 52563,
+   "sha256": "a0b98b0ac48abeb243c2a05caf743bcc82fb14fc5ecf50fb48a0727c0974ce41",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/PS3LOGO.DAT",
+   "size": 5120,
+   "sha256": "e08430957ac3f4ee719dc2ed04d3443c395dd3b997d8f34f68a1b5c37d92f425",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/SND0.AT3",
+   "size": 3056944,
+   "sha256": "2d8808fb03cea2d54d8aca4dff0dd22cd0d1c92becb4ad1486e317184e67b8b8",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/TROPDIR/NPWR01681_00/TROPHY.TRP",
+   "size": 1634832,
+   "sha256": "b0f13475c267cbd32651d4836c56361dfb6c7cb7da02aed079f8c2d76ca376fa",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/EBOOT.BIN",
+   "size": 8534240,
+   "sha256": "3088d72c72d771e2cf040370abebf2aff482e1b86fe693fc10a91f9ab28d8027",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/d00h.psarc.sdat",
+   "size": 2323353520,
+   "sha256": "b0617cd3d46f63bbe4584108994c4cd09054cc96210d86a44a1dde3ec0a693e1",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/d01h.psarc.sdat",
+   "size": 132798928,
+   "sha256": "cc134e9054b79838456ea8c64d5a468aebb2b879669fee7d7152d198fb3a877c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/d02b.psarc.sdat",
+   "size": 759811712,
+   "sha256": "f6eb2424be0ab57488ce57be7622b6897a58fc7f4dab2c9166b0eb1abd635acc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/d03b.psarc",
+   "size": 700618110,
+   "sha256": "7d6ea99309f75ca61fa4101ab122fae2a6bf4681ad0676ecf57d5469ce785023",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/d04h.psarc",
+   "size": 1913106828,
+   "sha256": "c70db0c09c6cab2e1f5dded4a28af5f0f5ceb16e80b19d50a14dfe774fec6550",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/game_system_setting.cfg.sdat",
+   "size": 2224,
+   "sha256": "ce709fb2d66d28ac1c84e68e9b7dac6e774a8ff667024f9947770ebfa9c6e324",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/D3PLogo.pam",
+   "size": 17922048,
+   "sha256": "d55bdd4fb5f19723e9ff6c115d9acb1c86a43d8d952169ad5663e15d5a5b725b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0010.pam",
+   "size": 102203392,
+   "sha256": "cd552676705eb127b20131d41f28bc63c9c093ef0fa66d0c3420d8ba18b53a50",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0020.pam",
+   "size": 134770688,
+   "sha256": "d81783c481a1744d69d71bc62714f57e3dcd96815eaa6e55fdb900ee10d504f5",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0030.pam",
+   "size": 354633728,
+   "sha256": "78f1fa3cf2a255643c12c639c9f8d6908389cd7f7d067198f8e9c3fe0b0d67c8",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0040.pam",
+   "size": 238977024,
+   "sha256": "e75058c5875fd2371592993e8a5b67fd90eacc64a7b1c7f34cf2c425d0c90672",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0140_cut01_04.pam",
+   "size": 46071808,
+   "sha256": "01351324b51ec9364e32a56e39e62b9a1d570391b0b3e587e378a94e66316c9b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0140_cut07_14.pam",
+   "size": 60442624,
+   "sha256": "2fab1a26e1028aaa4a39aa616e552b6b69719370ae753888e2499503ff0e0eb6",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0160.pam",
+   "size": 87111680,
+   "sha256": "f450eba18bb609229d2dee5d2e5c97f471d2d6ccfaa88c5b949bd542cca84941",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0180.pam",
+   "size": 203792384,
+   "sha256": "e4a597793e22084cc72042c908cd5205b61e37e0afa06523a4b03ce1e5a712cb",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0200.pam",
+   "size": 95000576,
+   "sha256": "9cb4744ee1dfb96e7c250e9ed188667290c06f84b5982d5a62742d358bf16b53",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev01/ev01_0211.pam",
+   "size": 69918720,
+   "sha256": "9a3c06635e013310875cefb32784fdb0ef106f9254c9efdcce016ace0b6ad174",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0030.pam",
+   "size": 181911552,
+   "sha256": "c9e0fbf33e44d50c13af8a7be130f6e950711752d5e2922151d0b103159d0c73",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0080.pam",
+   "size": 214910976,
+   "sha256": "545065955b172ccdae6790d1a9d9955b56af8d50c585dc82cb151cb13189137b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0110.pam",
+   "size": 117303296,
+   "sha256": "c4bc942fb25e9e6e18cefda5e056279fb50716f1ec0f00d8aadfd8e50bf4c4fe",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0120.pam",
+   "size": 143712256,
+   "sha256": "8549b8fadcb4554d9cd2961fe1f6d4b1732d81390cb3a2450b3a93e5a5e0d82f",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0130.pam",
+   "size": 281391104,
+   "sha256": "f00d55b4ca43beb4a3099d4e19d5cd4eb414fef864473f6f2fc2373402560d21",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0180cap.pam",
+   "size": 104124416,
+   "sha256": "694415c7885f3c40719cc3f32f7e0d8b1518a90b157794dfd814580fef52927a",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev02/ev02_0200.pam",
+   "size": 103161856,
+   "sha256": "55ca7647a8911262e4c3161e9bb89fca60fa421e6c22781415b97ef6efd0531b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev04/ev04_0020.pam",
+   "size": 41869312,
+   "sha256": "23f2f6f4fc0297c6c8a017188e02ee89e5d63f76c0acdf03d219a8b82b4bf283",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev04/ev04_0260.pam",
+   "size": 44738560,
+   "sha256": "3dac4aedc43794f10bd8264a676cddacfe3060f0f9072ac26c70dcddd5ec9245",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev04/ev04_0400.pam",
+   "size": 165318656,
+   "sha256": "6e4cc080bb49612178ca62186509cb8f26cf240cdc4c59b8355d2c7f04253e3f",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev05/ev05_0140.pam",
+   "size": 220188672,
+   "sha256": "c05cd0a1b2d9af9b7e7132a7b85c9ba65d8d3d17518513b362e43a4e96531a16",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev05/ev05_0150.pam",
+   "size": 125325312,
+   "sha256": "875db14a6d8a63be1f84b67ab3c3906d7587be206ab1830e05b759efde60496c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0110.pam",
+   "size": 262189056,
+   "sha256": "44bc62ca9c1471fa5727ab65ca9976e1be50cc146355dea87801c8c943f7020a",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0120.pam",
+   "size": 124256256,
+   "sha256": "3b987cf9f05b879b397d753e844552d400f5620c164971110aa7a67651de6233",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0190cut01_01b.pam",
+   "size": 15187968,
+   "sha256": "7ac82964901aa1e1ca510c36e8680134bdda54612e3ff47012b6bc62c3a28fd9",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0190cut04_09.pam",
+   "size": 66379776,
+   "sha256": "b016346fa5d6064b1131ee2c9bb0ee3e345005dfd6df6a70e91b318dd1f3724b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0190cut13_14.pam",
+   "size": 33857536,
+   "sha256": "8869e7c7a17e428225bb1b8c23f400de8f815c4d054725d925d7495c2b72abce",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev07/ev07_0200.pam",
+   "size": 32708608,
+   "sha256": "605891771a714288e90645824be6cf4731fa3d2348427570e7acb798ec900558",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0010_0020.pam",
+   "size": 473870336,
+   "sha256": "68c824f3fbbc1f6aa1f0d70958e60677dcd9649d1fe73c8afac5fd24ea79dc2f",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0050.pam",
+   "size": 272934912,
+   "sha256": "304dedf940bf92958bc3024bc762b5769cca77fcfd4f44cacd33ca87159dd6c1",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0070_c01_05.pam",
+   "size": 55609344,
+   "sha256": "75c9d544202ab1c04ea9194bffdf2ff614a9dcba6e8b69886ef27fc582b7a4e7",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0070_c12.pam",
+   "size": 15648768,
+   "sha256": "318673f96d3e3eaf7220864a087d53068afc6071667cb3793a2b383dfcd490d2",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0070_c19_27.pam",
+   "size": 35500032,
+   "sha256": "89eb669475683aba321bf3677e77fa57ed7d356b32a28d767c41c36e3288431c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0160.pam",
+   "size": 6522880,
+   "sha256": "6ecc626fe3b399cf15576bf468e6b5b60b76bf365f9eebee75a7b61d21e5f722",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0210.pam",
+   "size": 124893184,
+   "sha256": "5c0b82ecc1968614686720773b85ed3c1f8908295fd89cce5ab6f6e414440de0",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev08/ev08_0310.pam",
+   "size": 84117504,
+   "sha256": "f9f2bfe0ac469b3f686eb856cd04172788b67de806bcee004e88a73592c3f7ce",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0010.pam",
+   "size": 92672000,
+   "sha256": "977790e4d7e2b8a077966a95d8f373462bb3b3385eef2d1b04abcfa1636237dc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0020.pam",
+   "size": 13492224,
+   "sha256": "cc6f97eeffbcada0508160a3a7166be5844afd32fbfe36bae1b64e7cc408b741",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0120.pam",
+   "size": 8220672,
+   "sha256": "3c3277906f618b7dc06f876a91737da32e82faf790d7815292bc39b76f746e97",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0140.pam",
+   "size": 9523200,
+   "sha256": "9ef95607577a0a4b3350644a1e0d05c2adb28e6d4ae24cc67ea3d498487207b3",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0260.pam",
+   "size": 335521792,
+   "sha256": "5ce4adada066c3a0b85d21722e1de7310b4ce46cfabb2401be08dc391e0efbbc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev09/ev09_0320.pam",
+   "size": 12718080,
+   "sha256": "cf613f992625c85f9ae077c3c3b97bd4a29fc7d7a546a61994e988d0b4c0450d",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev10/ev10_0110.pam",
+   "size": 50655232,
+   "sha256": "b2de390a816d2434f22790f3f6652cd2987314e122ccf410cb03e80d54b0aced",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev10/ev10_0140.pam",
+   "size": 147107840,
+   "sha256": "69867e34852e996f9026b35f89d19180786cae94b0eaa9914e3ec3fe646ed978",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev10/ev10_0150.pam",
+   "size": 111187968,
+   "sha256": "6759cb19106bf3811b3a39d5c7177553fa0884b52b1b02d671477b03d9b34c19",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev10/ev10_0330.pam",
+   "size": 372809728,
+   "sha256": "42e313428f5cfbf851b97d3bcd2d47e02876c441070f542caf083b5c0433e06b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev11/ev11_0020.pam",
+   "size": 124952576,
+   "sha256": "261d6a2696e6d5b54e0e2ca9d2e781bd16edf907ee2365e627c59df43485de36",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev11/ev11_0110.pam",
+   "size": 44728320,
+   "sha256": "c3a4d53af312c26166d0a51756443a2d079d8c865e29dbf2397de5845ab14efc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev11/ev11_0150.pam",
+   "size": 175611904,
+   "sha256": "332a5017ffab410ba39db7c5eb1c06fc99734e54d66a6b5fe3f96d50844b079c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev11/ev11_0190.pam",
+   "size": 293447680,
+   "sha256": "c74a57e3bffc613de54d0dda4c0caa13b0226f45f7c3a5482b860f045b48e5cb",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0080.pam",
+   "size": 63850496,
+   "sha256": "3a01cfde6491029aa73586fd3a5515b2990033134ae63102163e68ec58111675",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0090.pam",
+   "size": 18462720,
+   "sha256": "242a9495f2bad097851d4c83099a6a2615f8bd40352563c4a15dbbc8a3181b95",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0130.pam",
+   "size": 58247168,
+   "sha256": "dbe3c615fede1bb4714a4064939430bf47a5d9b22a814d6f1948ce07c65898cb",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0200.pam",
+   "size": 45946880,
+   "sha256": "092bf786b2c4d7d38149d0dfade6b59d11c5ef4ad1d52ba0afd7e94a5318dab6",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0310_0320.pam",
+   "size": 67418112,
+   "sha256": "4a8620b9987f57000a7ba90078d20d6549f914d02e4933203b036cb13a1318ec",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_0350.pam",
+   "size": 22126592,
+   "sha256": "cfe2c457b66b34ad75ee3578395a955c6dff5ee0e73c2648861301a765057587",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/ev12/ev12_1010_s110.pam",
+   "size": 145393664,
+   "sha256": "a45080c3d466322c0034a076a893698882e0312b20b14340a388facd07e86638",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s07b.pam",
+   "size": 89579520,
+   "sha256": "362306ae30dabd4c7a0c54e1b7b22ec0eccb086354c8bcef7554ae336213cbb3",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s07c.pam",
+   "size": 50204672,
+   "sha256": "956b3e21b3281037eaa202a7e0248227890734021e71bcc21403b44ca2baa272",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s101.pam",
+   "size": 56324096,
+   "sha256": "bac6e625689de6c9298f2d9dd1fefb7730d14de083ddf3969ef6edc2127c784c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s401.pam",
+   "size": 91885568,
+   "sha256": "295ca5c812eca023ad1df845da0498d93d9e156642575bf170702683115ef774",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s402.pam",
+   "size": 46137344,
+   "sha256": "f884fc7263b33485fbec93117fe901f8e7e8d88053883ce83d901de087dd6b96",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s403.pam",
+   "size": 54695936,
+   "sha256": "e15843538a2a6bd2122553dec57dc8f5270442893471f5001edbe2acc7bc6c4c",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s601.pam",
+   "size": 193632256,
+   "sha256": "0e8a83151ad661fd5b69c6ac86bf9e50ae96bd1ccc3783cc61d0d26e38ab3530",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s602.pam",
+   "size": 87306240,
+   "sha256": "0d1e08c2e3c78ad0027dbc5fb254fe33c4971f3c46e592c6eb262cdc058235f6",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s603.pam",
+   "size": 43358208,
+   "sha256": "904c58c2336099417ac6adb5ca02a6fe20c2a4a2b09c683b46437af0d8b84bea",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s700.pam",
+   "size": 211795968,
+   "sha256": "01e337c27fb49b9c661e92caa4e7b1abecda3935cbb7128cf5450db9c3554c14",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s901.pam",
+   "size": 54108160,
+   "sha256": "660502e72ee688f52bb8b0a4674fa559c53d70810ac246ffa3064b8a1fa1af75",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s902.pam",
+   "size": 63074304,
+   "sha256": "870f0ac936823d746ed6cee1dda47f0374132e05e80e3ca6c6b06efffd413ddf",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s903a.pam",
+   "size": 71616512,
+   "sha256": "06ff75732ffca7e365cdca7016224287161e024aeb4616392071c76b795a13b5",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s903b.pam",
+   "size": 32966656,
+   "sha256": "3e5bfd3ffb6a5a75cfb705704b611676182bca2d3d69de135ea98660cdc0f038",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s904a.pam",
+   "size": 61636608,
+   "sha256": "5319fec79f04ab0c243f26d7eed08bc0c8a173f35a4fab1d997bda44fc1e0987",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s904b.pam",
+   "size": 7864320,
+   "sha256": "925be5dc0f0937224d3cc2f4761a37ea3104f36ada4b88ed0d9e56958ab34a7d",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s905.pam",
+   "size": 85874688,
+   "sha256": "e6ef1d82b4ef7851cc71415af81313fc69067e680222b9ad20c2f61d3cfc5411",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s906.pam",
+   "size": 57212928,
+   "sha256": "b3f6d6e3ecf341c08d1dcab4a368e2dabe71a4b6acda5901dc2a3317982e596e",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s907a.pam",
+   "size": 34674688,
+   "sha256": "1d79fde448432c0e886e9b65a8faad349b71bc63b4943199a4cb072d6ac84fe1",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s907b.pam",
+   "size": 43186176,
+   "sha256": "af94911b4d98f09cca69dc7f845f9c0cd82489843806bae039c24799fcfe4e7a",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s908.pam",
+   "size": 67078144,
+   "sha256": "483a75871114a36b757200ae1184dbabb93cfaf50b1a34ebff48f6515c7aa833",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s909b.pam",
+   "size": 67895296,
+   "sha256": "865b8f42f1b8d0ee360c601f532b4d9b92415325bbffb5680f1d584d9bdd77e6",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/hm/s910.pam",
+   "size": 46954496,
+   "sha256": "74d8bba5a0eda7ddcb0757d5f49ef3e5a2d7a8df007c1c8bc8046c4e69a7e765",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/l5_ci.pam",
+   "size": 14237696,
+   "sha256": "4f124c96aa178ea0a7e56f4e96c71d64023d486657e0af27bce4dc4dc82d3d19",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/l5ci.pam",
+   "size": 2822144,
+   "sha256": "980438834a926fb48f713e61e6144589397610ed6b31113564db9cadf5492bde",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/monolog.pam",
+   "size": 16062464,
+   "sha256": "2c2d30b185670aa133b801aff87a4891f4e202d57a87b9eee69da494d2632de3",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/opening.pam",
+   "size": 359350272,
+   "sha256": "d6fb0fc3dadb2eb67088b25bb37ad329943ab4824e47d31ea7d048d38d65256e",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/opening02.pam",
+   "size": 495187968,
+   "sha256": "f2992103e9c754ca5cb31f9005b285927d4fb7b10a126139177afb17301b8cad",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/staff_roll.pam",
+   "size": 752267264,
+   "sha256": "280c54a371c2ff5a556c648c75bc52d24c6c1894386bcc88bae96ea45487c9e0",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/studiologo.pam",
+   "size": 1372160,
+   "sha256": "b81aa8bbba063a49eed638bafc158301a6e10a76de1a9d61e78dc60ad500af44",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/title.pam",
+   "size": 41897984,
+   "sha256": "ff4f71aec7602751574c235b311d61795b5a1acb2f2bdc0d72a5a166dfe076dc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/title02.pam",
+   "size": 89028608,
+   "sha256": "f1e0d6760ce19bc123b5750e6ada61c878b86a4c44841d2e3c871fbb784fbe71",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_1.pam",
+   "size": 23906304,
+   "sha256": "3b99b6c95e7ee7f126d7d5490df863bb1074de5ec206ece52e13cd50d8149733",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_1_en.pam",
+   "size": 38983680,
+   "sha256": "5e529538bec9482d9ddaaf68faf3f1fd93232f24e3e44bbe02967b790750500e",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_2.pam",
+   "size": 51554304,
+   "sha256": "ae084cec29a88cfa760e535ad48303141d148d3d3c6a369e5e26bf9db472a343",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_2_en.pam",
+   "size": 68802560,
+   "sha256": "4909f9c7f4620d0b1badc38c79ad3cf60839590aecb6f2603fa5de1ef13f6d6d",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_3.pam",
+   "size": 34254848,
+   "sha256": "d13f7c31edcc1d50d0d9f49a1b1416c75000c04e94d5ac34ddc6ee48681970cc",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial1_3_en.pam",
+   "size": 45606912,
+   "sha256": "f204af5838ff8766c88841ac31c92a6574a460145695cc727770f4f1d4ecf368",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_1.pam",
+   "size": 23566336,
+   "sha256": "e2d15a92947d63fc65b84fa2c166023f7804eee6929d21ba83205d74ac5fb5f7",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_1_en.pam",
+   "size": 23083008,
+   "sha256": "2605bcdb5c50c8dbf63185b4bcfb7b4e1a4256407206dbfee9af9306194bd612",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_2.pam",
+   "size": 29419520,
+   "sha256": "78ca9a6156210f4ea54843bfcb5c6dd7657974d5cff0166c1cb62eabfb007504",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_2_en.pam",
+   "size": 29296640,
+   "sha256": "43270a9df27b3489c501696cebcd216a95c105d1ade42e2613e0dc8fcbea3204",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_3.pam",
+   "size": 18515968,
+   "sha256": "e92ff42e117b5b79d8c6ffa1a81e5d148af0ed9b696020b3ac62dc791a5a7c02",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_3_en.pam",
+   "size": 18137088,
+   "sha256": "f5bdbceb311b6b1dea9fb6cac51a9f63d190d101620d462ed30187b277090b0e",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_4.pam",
+   "size": 55132160,
+   "sha256": "f5811b338b3898e5c362b22271ca8c98b05be113c247a863bc743db51c834c59",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_4_en.pam",
+   "size": 55132160,
+   "sha256": "d6a80628ded2c92bce53246b88fa040c0ce7c6299329aa71beec5cbcc4491e4b",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_5.pam",
+   "size": 58087424,
+   "sha256": "6a0dcee0237a7c65945fe2314655e22c02561b6b7bd90a4d4cda42a10ae982b3",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial2_5_en.pam",
+   "size": 57223168,
+   "sha256": "156ca498c315358d4c3a0b25d7939a786f15d4efd895651370768b17f9d3a7eb",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial3_1.pam",
+   "size": 28139520,
+   "sha256": "83083af4c40b192833e3eaf56d26ea643547d64179f83dbd4950e8d70a9f1b83",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial3_1_en.pam",
+   "size": 28002304,
+   "sha256": "27ee52ddb97d060e331654c5fe478908dd5ccf9538f9b7b495389bac9f379bcf",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial3_2.pam",
+   "size": 64430080,
+   "sha256": "a1de817660c8f4a59887be6472ec21e680883fe77aeb1ce483a6e36bb6edc806",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/tutorial3_2_en.pam",
+   "size": 62537728,
+   "sha256": "654390bec77f5021ffefff8d46308b3b26a5963f9a8d654158544f03dff387c0",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/wk2rush.pam",
+   "size": 479821824,
+   "sha256": "776dc2c8c8d8c01edaff1aded27a2daf60d0e4454e1a78bf0ba3f8e03b58bdf0",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/en/wkpv.pam",
+   "size": 429961216,
+   "sha256": "2172cf826d2befff3b21f29293e0d4d45153619c6abe58c2962c159f1ee3fd53",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/ev08/ev08_0160.pam",
+   "size": 6166528,
+   "sha256": "5763460cc78ef0669a26e4247e641a0f26e9a3ea72e6ed502c597dc49ff28c4d",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/ev09/ev09_0020.pam",
+   "size": 13129728,
+   "sha256": "b3bdf4431fe95a30fbdf16312922f50c5ea56f4e3bd39cff3d693021b27a877a",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/ev09/ev09_0120.pam",
+   "size": 8337408,
+   "sha256": "5c2ff36a1cb108ae5b86cd66acde061cd1ecbde671ab45a98f45e81fcdf3c943",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/monolog.pam",
+   "size": 15919104,
+   "sha256": "f893c65cd8a3502af9caa682bcba13dd808def82a2601b15bee4dc41c3158ffb",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial1_1_es.pam",
+   "size": 38983680,
+   "sha256": "04e97667ac68f380d38479a3d0756efe466c53b59f25882bf9824ef0ba01035a",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial1_2_es.pam",
+   "size": 69902336,
+   "sha256": "cd9955c0dc224f26936295d7cac2f70a4b87548213e00d134a5b0b1781d682c3",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial1_3_es.pam",
+   "size": 46661632,
+   "sha256": "0b0bba8db85423caf217e27e288fa7760a3713e2d9f5006e075fb4dcdd10a2da",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial2_1_es.pam",
+   "size": 23134208,
+   "sha256": "99a28f56f71c11ac6f53d6f30a183225146969271c7a17aae4dede4e29d801cd",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial2_2_es.pam",
+   "size": 28813312,
+   "sha256": "1c84b6435b5e7f4a313b4f5bf4ab85e0ac34fb796d06cabb41cfd162b7ca8a8f",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial2_3_es.pam",
+   "size": 18556928,
+   "sha256": "57abd8ee4abc4f9301ade993260935a7101e30032a597b05c9497149257ccb68",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial2_4_es.pam",
+   "size": 55928832,
+   "sha256": "9da8a35a96f700e428273be3fe89c45ab21573cfa5953a43ace81b01318f5a95",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial2_5_es.pam",
+   "size": 57704448,
+   "sha256": "b9bb82f11d2c9d9720c085edd422f7da1a3ddc3169e2f1d4a66040d4d76c6cf5",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial3_1_es.pam",
+   "size": 27996160,
+   "sha256": "9ef3c0483edf53dc2af499740584345b3dfbf530f1914bd5ccbd73e64ca47d8d",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/es/tutorial3_2_es.pam",
+   "size": 62308352,
+   "sha256": "32e4283f946ee66c18b8d27cfcd70cabfb57219978012d5e561532053958d7b9",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/ev08/ev08_0160.pam",
+   "size": 6572032,
+   "sha256": "39d8a604331fa98f86ecf5cc39e94662335f0f9aad43687b7688a22181ad0c04",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/ev09/ev09_0020.pam",
+   "size": 12595200,
+   "sha256": "2d80ac5f29528463a216b4a58aaca8ed18db5005ac385f0e980d9a5f1cfbcb72",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/ev09/ev09_0120.pam",
+   "size": 8226816,
+   "sha256": "7bfc30d88d0cd937d9bf1296ad0ebb9a2a25b4d92f30a6a88cf2f703a8ea00be",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/monolog.pam",
+   "size": 16316416,
+   "sha256": "d30ec51f7e8c152cd979046962725b09e015a27a890ce11c4e803020838b0f43",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial1_1_fr.pam",
+   "size": 39163904,
+   "sha256": "42b74f657cfa75a0cc1bac20aff2ffdce1843e5027b7eb611b8c6982090f39a0",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial1_2_fr.pam",
+   "size": 70651904,
+   "sha256": "1cfaae5bd1486a22171a82ffe60fe2972b487bb1f41ea1791112c2e1a5d5b686",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial1_3_fr.pam",
+   "size": 46432256,
+   "sha256": "65268a44eb181e3e58ce5d62f848b377ee75ff2fae628cf09a9da3e593db99c7",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial2_1_fr.pam",
+   "size": 22769664,
+   "sha256": "0a487c31a530897be601dfb10cc354a92f32bddf08cf2ad3313c9fc70121b793",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial2_2_fr.pam",
+   "size": 28887040,
+   "sha256": "0716179044d9b75198abf789e7f25ebd94b5d24eb59cbf9e90533b4667a90b33",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial2_3_fr.pam",
+   "size": 18354176,
+   "sha256": "0cf9c76d52090d9e2537b6157a019c8e7e6d11c05811687aec3ce0929fdff538",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial2_4_fr.pam",
+   "size": 56748032,
+   "sha256": "36b8a06e2dec0ea6c885f3e473bc0d76c883961728617183e10e2ebc96a784bd",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial2_5_fr.pam",
+   "size": 57735168,
+   "sha256": "d842f225316efaaf2c885551b598d475b8abaf861f478311d9f683d7fcc07b74",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial3_1_fr.pam",
+   "size": 28020736,
+   "sha256": "76bc0f7c8b9c22673bdf2bd0015753232395e7f09c31fa906105f225105af187",
+   "from": "disc"
+  },
+  {
+   "path": "PS3_GAME/USRDIR/data/movie/fr/tutorial3_2_fr.pam",
+   "size": 62525440,
+   "sha256": "9140dbedf63c94bf885e72b9cd8daea432eea895feba92995419e3f79ca778cd",
+   "from": "disc"
+  },
+  {
+   "path": "game/BLUS30784/PARAM.SFO",
+   "size": 840,
+   "sha256": "e37644e8a1c082cf70ff3abc2fb84bcbfe725b0393cb636bccdb35fac52d1125",
+   "from": "update"
+  },
+  {
+   "path": "game/BLUS30784/USRDIR/EBOOT.BIN",
+   "size": 8820752,
+   "sha256": "c9c559759f7043786c13a91b271c53e18f84a56617a6b8dd2d27a1ad0040b591",
+   "from": "update"
+  },
+  {
+   "path": "game/BLUS30784/USRDIR/data/game_patch_setting.cfg.sdat",
+   "size": 152,
+   "sha256": "e349c74e6a5385a3d9c0777cd07481a81a99b5e0ee31b16ebf20200aad8fa02b",
+   "from": "update"
+  },
+  {
+   "path": "game/BLUS30784/USRDIR/p0101h.psarc.sdat",
+   "size": 198748218,
+   "sha256": "37082ca61874ee3cce01b1f02c5a18ab9f2b93ef1085e1c5c0df725ce9238f28",
+   "from": "update"
+  }
+ ]
+}

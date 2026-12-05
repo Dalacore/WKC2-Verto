@@ -1,0 +1,4756 @@
+{
+  "title_id": "BLUS30784",
+  "app_version": "01.00",
+  "date": "2026-10-17",
+  "scene": "Hidden-window initial WKC1 town view after dismissing the party and Travelogue dialogs",
+  "measurement_scope_correction_date": "2026-10-18",
+  "measurement_scope": "Hidden-window diagnostic benchmarks; relative comparisons share this condition and do not establish visible gameplay FPS or character-rotation smoothness",
+  "conditions": {
+    "platform": "Windows x86-64",
+    "renderer": "Vulkan",
+    "window_visible": false,
+    "visibility_evidence": "The private launcher omitted the public probe ShowWindow option; hidden window state was confirmed through Windows IsWindowVisible",
+    "presented_surface_size": [
+      1920,
+      1080
+    ],
+    "optimization": "/O2 /Ob2 /arch:AVX2",
+    "runtime_abi": "Per-sample: optimized Debug /MDd baseline; isolated Release /MD comparison",
+    "secondary_bone_physics_enabled": true,
+    "stdout_stderr_to_NUL": true,
+    "sampling_profiler_enabled": true,
+    "gpu_readback_interval_seconds": 5,
+    "movement_or_camera_input_during_samples": false,
+    "moving_NPCs": true,
+    "frame_counter": "Independent read-only samples of ppu_boot_frames_presented backing counter",
+    "fifo_kick_wait_ms": 4,
+    "producer_profile_switch": "Enabled for the private overlap-only wake experiment and patch 0064; unavailable in earlier builds."
+  },
+  "samples": [
+    {
+      "sdk_patch_count": 58,
+      "probe": "20261017-210227",
+      "sample": 1,
+      "seconds": 60.00036,
+      "presented_frames": 500,
+      "average_fps": 8.333283,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "f9235c3527d6c01050e2fdf7d7e568f31249b63d45132f0e39dc2f8cc666ec6b",
+      "runtime_abi": "Debug /MDd"
+    },
+    {
+      "sdk_patch_count": 58,
+      "probe": "20261017-210227",
+      "sample": 2,
+      "seconds": 60.00026,
+      "presented_frames": 487,
+      "average_fps": 8.116631,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "631c5635c2cf92e77de535810bb18a86aab90e694a3f06939476b19be8217fe6",
+      "runtime_abi": "Debug /MDd"
+    },
+    {
+      "sdk_patch_count": 59,
+      "probe": "20261017-212432",
+      "sample": 1,
+      "seconds": 60.000201,
+      "presented_frames": 575,
+      "average_fps": 9.583301,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "44f8a1cc277564473bdeac1a86b837d2aa0e6b643735fc7a5777532c1ea9010f",
+      "runtime_abi": "Debug /MDd"
+    },
+    {
+      "sdk_patch_count": 59,
+      "probe": "20261017-212432",
+      "sample": 2,
+      "seconds": 60.000395,
+      "presented_frames": 559,
+      "average_fps": 9.316605,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "7c14a2dab85032b1c7ba50dceccdb8bc5952ed6f01449fd2713ef869373b9ff0",
+      "runtime_abi": "Debug /MDd"
+    },
+    {
+      "sdk_patch_count": 60,
+      "runtime_abi": "Debug /MDd",
+      "probe": "20261017-220742",
+      "sample": 1,
+      "seconds": 60.000497,
+      "presented_frames": 601,
+      "average_fps": 10.016584,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "5203c5369b99d37746dae60fc65f627bcd0076db6301c8d2ec619aeaececdd1a"
+    },
+    {
+      "sdk_patch_count": 60,
+      "runtime_abi": "Debug /MDd",
+      "probe": "20261017-220742",
+      "sample": 2,
+      "seconds": 60.000389,
+      "presented_frames": 595,
+      "average_fps": 9.916602,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "76bf74229b6d551b88482d833b0505a4e9b05e4d73965f0f0e5c69404d5ec941"
+    },
+    {
+      "sdk_patch_count": 60,
+      "runtime_abi": "Release /MD",
+      "probe": "20261017-223143",
+      "sample": 1,
+      "seconds": 60.000281,
+      "presented_frames": 605,
+      "average_fps": 10.083286,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "a142a0d24002e21c8095fa990834ecf5fa15e5194b9544b44b04e4291aa26e8c"
+    },
+    {
+      "sdk_patch_count": 60,
+      "runtime_abi": "Release /MD",
+      "probe": "20261017-223143",
+      "sample": 2,
+      "seconds": 60.000359,
+      "presented_frames": 584,
+      "average_fps": 9.733275,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "0637003c19100af7b9a643db3beeb6c370105b008a6c9cd95871fbbf6a191ada"
+    },
+    {
+      "sdk_patch_count": 61,
+      "runtime_abi": "Release /MD",
+      "probe": "20261017-224857",
+      "sample": 1,
+      "seconds": 60.000288,
+      "presented_frames": 786,
+      "average_fps": 13.099937,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "d2657e57c46a1c4548790c76ed374caca9b011592613692b81a5acfb1cf70b37"
+    },
+    {
+      "sdk_patch_count": 61,
+      "runtime_abi": "Release /MD",
+      "probe": "20261017-224857",
+      "sample": 2,
+      "seconds": 60.000163,
+      "presented_frames": 689,
+      "average_fps": 11.483302,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "c6981f9a9bb06296182b3e75a94ef1d02fac5139548bcf00cb9cf49ac63ccb29"
+    },
+    {
+      "sdk_patch_count": 64,
+      "runtime_abi": "Release /MD",
+      "producer_profile_enabled": true,
+      "probe": "20261017-233136",
+      "sample": 1,
+      "seconds": 60.000414,
+      "presented_frames": 785,
+      "average_fps": 13.083243,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "1d5da1f282a6ac9782b65f3171b5ac89a5e5b970a591e1d93fe1ed1c42fba51b",
+      "producer_parks": 467808,
+      "producer_parks_per_frame": 595.933758,
+      "producer_overlap_signals": 460398,
+      "producer_overlap_signals_per_frame": 586.494268,
+      "producer_unchanged_overlaps": 0,
+      "producer_unchanged_overlaps_per_frame": 0.0,
+      "producer_immediate_retries": 3791,
+      "producer_immediate_retries_per_frame": 4.829299
+    },
+    {
+      "sdk_patch_count": 64,
+      "runtime_abi": "Release /MD",
+      "producer_profile_enabled": true,
+      "probe": "20261017-233136",
+      "sample": 2,
+      "seconds": 60.000304,
+      "presented_frames": 751,
+      "average_fps": 12.516603,
+      "reference_publications": 0,
+      "private_counter_record_sha256": "52f804f158c4039368c67b27c2ea48579f8bff7410a9062b50b2fbbcd62248c5",
+      "producer_parks": 487618,
+      "producer_parks_per_frame": 649.291611,
+      "producer_overlap_signals": 480423,
+      "producer_overlap_signals_per_frame": 639.711052,
+      "producer_unchanged_overlaps": 0,
+      "producer_unchanged_overlaps_per_frame": 0.0,
+      "producer_immediate_retries": 3568,
+      "producer_immediate_retries_per_frame": 4.750999
+    }
+  ],
+  "combined": {
+    "58": {
+      "seconds": 120.00062,
+      "presented_frames": 987,
+      "average_fps": 8.224958
+    },
+    "59": {
+      "seconds": 120.000596,
+      "presented_frames": 1134,
+      "average_fps": 9.449953
+    },
+    "60-MDd": {
+      "runtime_abi": "Debug /MDd",
+      "seconds": 120.000886,
+      "presented_frames": 1196,
+      "average_fps": 9.966593
+    },
+    "60-MD": {
+      "runtime_abi": "Release /MD",
+      "seconds": 120.00064,
+      "presented_frames": 1189,
+      "average_fps": 9.90828
+    },
+    "61-MD": {
+      "runtime_abi": "Release /MD",
+      "seconds": 120.000451,
+      "presented_frames": 1475,
+      "average_fps": 12.29162
+    },
+    "64-MD": {
+      "runtime_abi": "Release /MD",
+      "seconds": 120.000718,
+      "presented_frames": 1536,
+      "average_fps": 12.799923,
+      "producer_parks": 955426,
+      "producer_parks_per_frame": 622.022135,
+      "producer_overlap_signals": 940821,
+      "producer_overlap_signals_per_frame": 612.513672,
+      "producer_unchanged_overlaps": 0,
+      "producer_unchanged_overlaps_per_frame": 0.0,
+      "producer_immediate_retries": 7359,
+      "producer_immediate_retries_per_frame": 4.791016
+    }
+  },
+  "approximate_improvement_percent": 14.89,
+  "validation": {
+    "patch_count": 64,
+    "windows_runtime_checks_passed": 59,
+    "normal_debug_and_optimized_release_crt_suites_passed": true,
+    "native_regression_assertions_active": true,
+    "clean_sdk_apply_files_changed": 58,
+    "upgrade_from_61_files_changed": 3,
+    "repeat_apply_files_changed": 0,
+    "new_checks": 8,
+    "cntb_byte_comparisons": 1114112,
+    "image19_partial_replay_identical_output_pairs": 176,
+    "word_filter_negative_control_failed": true,
+    "depth_history_negative_control_failed": true,
+    "native_reaches_town": true,
+    "short_movement_and_camera_rechecked": true,
+    "long_strips_absent_in_inspected_views": true,
+    "private_reviewed_view_sha256": {
+      "town64-start": "bda4f9e005d2e2119ff722100b72be0209ac531688e6ccde558888649eda38ed",
+      "town64-moved": "fbf2270dc63471c4c06186c3c103a73948eb9e9ab0ca2a463150d6d21297f11f",
+      "town64-camera": "58979ae421dd2f2e0ef8b745248d1ee1760d598a3ff454b01314149162b49080"
+    }
+  },
+  "rejected_experiments": [
+    {
+      "change": "58-patch host idle timeout 4 to 0 ms",
+      "average_fps": 7.65,
+      "kept": false
+    },
+    {
+      "change": "59-patch host idle timeout 4 to 1 ms",
+      "average_fps": 9.3167,
+      "restored_4_ms_average_fps": 9.2666,
+      "kept": false
+    }
+  ],
+  "goals": {
+    "immediate_fps": 30,
+    "later_fps": 60,
+    "steady_30_fps_verified": false,
+    "60_fps_verified": false
+  },
+  "limits": [
+    "The native window was hidden in all recorded patch 0058-0064 profiled town benchmarks; these are not visible-gameplay FPS measurements.",
+    "No timed visible character-creator rotation comparison is established by these records.",
+    "Short input checks and inspected GPU readbacks are untimed visual/control observations.",
+    "One machine and one starting-town view; live NPC workloads differ between windows.",
+    "Profiler and readbacks affect timing. No profiler-off gameplay benchmark.",
+    "A read-only guest-context census also ran during part of the first 59-patch sample.",
+    "No sustained traversal, combat, save/load or full rendering/physics fidelity validation.",
+    "Raw counters, profiles, game data, generated code, host identifiers and local paths remain private.",
+    "The visible 70-patch candidate initially improves, then progressively slows while idle; a short-window gain is not sustained gameplay performance."
+  ],
+  "findings": "../docs/FINDINGS.md#town-performance-after-the-physics-fix",
+  "approximate_improvement_percent_scope": "Historical comparison: patch 0058 to 0059 with Debug /MDd; not the latest patch comparison",
+  "release_crt_comparison": {
+    "sdk_patch_count": 60,
+    "debug_abi_average_fps": 9.966593,
+    "release_abi_average_fps": 9.90828,
+    "meaningful_town_gain_observed": false,
+    "native_regression_assertions_active": true,
+    "windows_checks_passed_each": 51,
+    "public_build_workflow_changed": false,
+    "scope": "Hidden-window diagnostic comparison with isolated matching Release dependencies and host build, same generated game inputs and optimization flags; live NPC workload varies. Visible gameplay FPS is unverified."
+  },
+  "patch_0059_validation": {
+    "windows_runtime_checks_passed": 51,
+    "patch_count": 59,
+    "upgrade_from_58_files_changed": 4,
+    "repeat_apply_files_changed": 0,
+    "native_reaches_town": true,
+    "short_movement_and_camera_rechecked": true,
+    "long_strips_absent_in_inspected_views": true,
+    "six_presence_switch_fixtures_with_value_0_passed": true
+  },
+  "private_experiments": [
+    {
+      "base_published_sdk_patch_count": 61,
+      "variant": "private-overlap-only-wake",
+      "runtime_abi": "Release /MD",
+      "conditions": "Same hidden-window starting-town scene and timing conditions as the published samples; live NPC workloads vary. This is not a visible gameplay FPS measurement.",
+      "samples": [
+        {
+          "probe": "20261017-231349",
+          "sample": 1,
+          "runtime_abi": "Release /MD",
+          "seconds": 60.000437,
+          "presented_frames": 791,
+          "average_fps": 13.183237,
+          "reference_publications": 0,
+          "private_counter_record_sha256": "5937c09150e60688ee081a3bada8c50b4d0246cfd3765d5e845c5f27693da6a2",
+          "producer_parks": 433911,
+          "producer_parks_per_frame": 548.560051,
+          "producer_overlap_signals": 427392,
+          "producer_overlap_signals_per_frame": 540.318584,
+          "producer_immediate_retries": 2880,
+          "producer_immediate_retries_per_frame": 3.640961
+        },
+        {
+          "probe": "20261017-231349",
+          "sample": 2,
+          "runtime_abi": "Release /MD",
+          "seconds": 60.000511,
+          "presented_frames": 705,
+          "average_fps": 11.7499,
+          "reference_publications": 0,
+          "private_counter_record_sha256": "9d2dde845687f8c43372494ed673ee45708cdf91340e20566fd31fbdc7f51d97",
+          "producer_parks": 485104,
+          "producer_parks_per_frame": 688.09078,
+          "producer_overlap_signals": 478330,
+          "producer_overlap_signals_per_frame": 678.48227,
+          "producer_immediate_retries": 3139,
+          "producer_immediate_retries_per_frame": 4.452482
+        }
+      ],
+      "combined": {
+        "seconds": 120.000948,
+        "presented_frames": 1496,
+        "reference_publications": 0,
+        "producer_parks": 919015,
+        "producer_overlap_signals": 905722,
+        "producer_immediate_retries": 6019,
+        "average_fps": 12.466568,
+        "producer_parks_per_frame": 614.31484,
+        "producer_overlap_signals_per_frame": 605.429144,
+        "producer_immediate_retries_per_frame": 4.023396
+      },
+      "comparison_published_61_average_fps": 12.29162,
+      "meaningful_town_gain_observed": false,
+      "unfiltered_code_kept": false,
+      "signal_interpretation": "Producer overlap signals count PUT ranges covering the armed word; they do not establish that the word changed or that the renderer consumed new commands.",
+      "conclusion": "The combined 12.47 FPS does not show a convincing gain over the published patch-61 average of 12.29 FPS within live NPC workload variability. The unfiltered overlap-only implementation was not kept.",
+      "revision_scope": "This private experiment is not the filtered producer-wake revision later prepared as patch 0062; no native result for that revision is recorded here."
+    }
+  ],
+  "patch_0061_validation": {
+    "patch_count": 61,
+    "windows_runtime_checks_passed": 51,
+    "normal_debug_and_optimized_release_crt_suites_passed": true,
+    "native_regression_assertions_active": true,
+    "clean_sdk_apply_files_changed": 58,
+    "upgrade_from_60_files_changed": 6,
+    "repeat_apply_files_changed": 0,
+    "conversion_lane_comparisons": 4308992,
+    "all_256_conversion_immediates_checked": true,
+    "mfc_context_isolation_negative_control_failed_on_60": true,
+    "mfc_concurrent_sdk_fixture_checks_passed": 1193,
+    "native_reaches_town": true,
+    "short_movement_and_camera_rechecked": true,
+    "long_strips_absent_in_inspected_views": true,
+    "private_reviewed_view_sha256": {
+      "town61-start": "ced27199296299852354d7d23bd94fd661b1ee40dfe166bc5f8b6c7421f3ed5a",
+      "town61-moved": "e9f5894093dfc6c821613a9255130f1f25d2f949f450c4637ee501b7a41cc11c",
+      "town61-camera": "9f937ded6d2121efc5076784658f0f50baff4de9048f69ae0d99cb805da238dc"
+    }
+  },
+  "producer_signal_interpretation": "For patch 0064, overlap signals count successful SetEvent calls only after observing a changed parked word; they do not count distinct consumed wakes. Unchanged overlaps are counted separately.",
+  "visible_window_baseline": {
+    "date": "2026-10-18",
+    "sdk_patch_count": 66,
+    "probe": "20261018-043014",
+    "scene": "Initial WKC1 town after dismissing party and Travelogue dialogs",
+    "conditions": {
+      "window_visible": true,
+      "renderer": "Vulkan",
+      "sampling_profiler_enabled": true,
+      "sampling_profiler_interval_ms": 2,
+      "gpu_readback_interval_seconds": 5,
+      "movement_or_camera_input_during_sample": false
+    },
+    "seconds": 60.000045,
+    "presented_frames": 737,
+    "average_presentations_per_second": 12.283324,
+    "private_counter_record_sha256": "f1d67a82fa3b3f1a1811f53be4d594d6c41c7ea5f7a0ff5bb969d67309363717",
+    "scope": "One visible-window diagnostic sample, not distinct animation frames or a profiler-off gameplay benchmark; historical patch58-64 hidden-window timings are not a directly matched comparison"
+  },
+  "candidate_0070_town_comparison": {
+    "sdk_patch_count": 70,
+    "status": "measured_initial_gain_followed_by_progressive_idle_slowdown",
+    "frame_rate_gain_verified": false,
+    "sustained_frame_rate_gain_verified": false,
+    "probe": "20261018-044637",
+    "conditions": {
+      "window_visible": true,
+      "renderer": "Vulkan",
+      "sampling_profiler_enabled": true,
+      "sampling_profiler_interval_ms": 2,
+      "gpu_readback_interval_seconds": 5,
+      "movement_or_camera_input_during_sample": false,
+      "gcm_sema_acquire": 1,
+      "rsx_engine_ztex_gpu": 1
+    },
+    "samples": [
+      {
+        "window": "town70-counters-A",
+        "seconds": 60.000396,
+        "presented_frames": 994,
+        "average_presentations_per_second": 16.566557,
+        "private_counter_record_sha256": "7efb160448958762803f535e55d3f771a03085bbcfe6747392d04b6f705c61d6"
+      },
+      {
+        "window": "town70-counters-B",
+        "seconds": 60.000218000000004,
+        "presented_frames": 759,
+        "average_presentations_per_second": 12.649954,
+        "private_counter_record_sha256": "01cfaaf65fc2b520124ce1e32241f12dfd83d4f6c07ecc3f987958c214dbbf8f"
+      }
+    ],
+    "later_idle_presentations_per_second_approximate": 7,
+    "later_rate_scope": "Observed window-title rate and user report; not another timed one-minute counter sample",
+    "initial_gain_over_baseline_percent_approximate": 34.9,
+    "initial_gain_scope": "First one-minute sample only; combined runtime changes, no per-patch attribution or sustained performance claim",
+    "live_thread_census": {
+      "total": 2702,
+      "asynchronous_spu_worker_entry": 2636,
+      "private_record_sha256": "598915351c457199d46c52e94bf077ac9601cc20040cb69cf99b41e6267bf89b",
+      "fix_verified_in_native_run": false
+    },
+    "foot_shadow_flicker_observed": true,
+    "selected_cutscenes_in_sync_user_report": true,
+    "full_in_engine_audio_sync_verified": false
+  },
+  "candidate_0073_town_comparison": {
+    "sdk_patch_count": 73,
+    "status": "ten_minute_idle_complete_no_worker_accumulation_shadow_regression_observed",
+    "probe": "20261018-051954",
+    "native_binary_sha256": "d3f384daa313346c5fb8bb179dee09fcd8e5b2119a55498e181edd1bf4621c4e",
+    "conditions": {
+      "window_visible": true,
+      "renderer": "Vulkan",
+      "sampling_profiler_enabled": false,
+      "gpu_readback_interval_seconds": 5,
+      "gcm_sema_acquire": 1,
+      "rsx_engine_ztex_gpu": 1,
+      "capture_burst_frames_during_interval": 24
+    },
+    "normal_debug_checks_passed": 63,
+    "normal_debug_checks_elapsed_seconds": 22.79,
+    "optimized_release_checks_passed": 63,
+    "optimized_release_checks_elapsed_seconds": 20.46,
+    "sustained_frame_rate_gain_verified": false,
+    "progressive_idle_slowdown_fixed_verified": false,
+    "foot_shadow_flicker_fixed_verified": false,
+    "comparison_limit": "The 66/70-patch timing samples used the 2 ms sampling profiler; this candidate has it disabled, so a difference cannot be attributed solely to code changes.",
+    "native_town_reached": true,
+    "bright_foot_shadow_regression_observed": true,
+    "black_foot_flicker_observed": true,
+    "seconds": 600.000104,
+    "presented_frames": 8552,
+    "average_presentations_per_second": 14.253331,
+    "worker_accumulation_absent_in_tested_interval": true,
+    "private_counter_record_sha256": "a5c44ba0386985a129bb6df10bc73031eba0ca98d6bd8e5326d62ddbe8b9847f",
+    "private_stability_record_sha256": "dcd9a0c55647736298d892a28f1390a30deae6749aff499f5b6fd22bfa61b2d7",
+    "stability": {
+      "host_thread_count_range": [
+        58,
+        59
+      ],
+      "async_active_start_end": [
+        1,
+        1
+      ],
+      "async_sampled_active_range": [
+        1,
+        2
+      ],
+      "async_process_lifetime_peak": 3,
+      "completed_task_runs_during_interval": 17104,
+      "private_committed_bytes_start_end": [
+        1462337536,
+        1460867072
+      ]
+    },
+    "performance_claim_limit": "Visible idle town only; sampler off unlike 66/70, five-second readbacks and a 24-frame capture burst inside the interval. No matched code-only speedup or pure performance claim."
+  },
+  "candidate_0074_town_comparison": {
+    "sdk_patch_count": 74,
+    "status": "native_normal_shadow_polarity_user_confirmed_black_foot_flicker_remains",
+    "foot_shadow_flicker_fixed_verified": false,
+    "bright_foot_shadow_regression_fixed_verified": true,
+    "probe": "20261018-054301",
+    "native_binary_sha256": "dcdf254b70c944cce2dd9205250d4165a5750c2629b6dea4e9f0d580b011d648",
+    "conditions": {
+      "window_visible": true,
+      "renderer": "Vulkan",
+      "sampling_profiler_enabled": false,
+      "gpu_readback_interval_seconds": 5
+    },
+    "normal_debug_checks_passed": 63,
+    "normal_debug_checks_elapsed_seconds": 22.4,
+    "optimized_release_checks_passed": 63,
+    "optimized_release_checks_elapsed_seconds": 20.34,
+    "normal_shadow_polarity_user_confirmed": true,
+    "black_foot_flicker_observed": true
+  },
+  "vulkan_batch_scheduling_0076": {
+    "date": "2026-10-18",
+    "conditions": {
+      "renderer": "Vulkan",
+      "window_visible": true,
+      "runtime": "Release /MD /O2 /Ob2 /arch:AVX2",
+      "sampling_profiler_enabled": false,
+      "stdout_stderr_to_NUL": true,
+      "gpu_readback_interval_seconds": 5,
+      "scene": "Stationary WKC1 town beside Logic Stone after Continue loads the same saved slot",
+      "controller_and_camera_input_during_samples": false,
+      "other_native_game_processes": 0
+    },
+    "samples": [
+      {
+        "sdk_patch_count": 75,
+        "presented_frames": 1631,
+        "elapsed_seconds": 60.000129,
+        "presentations_per_second": 27.18327488929232,
+        "private_counter_record_sha256": "25a91ff45f9cc54b9f11b5ec7aa11448b260285a1f9f08ae7154a08ce8335e86"
+      },
+      {
+        "sdk_patch_count": 76,
+        "presented_frames": 1682,
+        "elapsed_seconds": 60.000213,
+        "presentations_per_second": 28.033233815353288,
+        "private_counter_record_sha256": "f19b2df8c2934811b75b9be570d14051939121711a454f2b9ed034129064b221"
+      }
+    ],
+    "run_order": "76 candidate, then repeated 75 baseline; each loaded the same saved slot",
+    "relative_average_change_percent": 3.1267716252826094,
+    "batch_flush_time_ms_per_frame_before_approximate": [
+      8,
+      9
+    ],
+    "opportunistic_batch_flush_time_ms_per_frame_after_approximate": [
+      0.15,
+      0.17
+    ],
+    "pool_only_experiment": "Removing pool-triggered submissions alone moved the wait to present and showed no improvement in retained-log diagnostic samples. The final patch also submits small batches only when the spare fence is ready.",
+    "limits": [
+      "One-minute stationary samples; not sustained traversal or combat",
+      "Presentation counts do not establish distinct animation updates or RPCS3 timing equivalence",
+      "Not a verified locked 30 fps",
+      "Retained-log diagnostic runs were around 15 presentations/s and are not comparable with these play-like samples",
+      "The earlier attempted baseline repeat overlapped the test suite and was excluded"
+    ]
+  },
+  "record_scope": "Historical benchmarks retain original conditions and patch counts. graphics_frame_limit_gate contains short timing-control probes, not a matched performance improvement. vulkan_batch_scheduling_0076 remains the latest matched stationary comparison.",
+  "graphics_frame_limit_gate": {
+    "date": "2026-10-18",
+    "measurement_scope": "Separate short saved-scene timing candidate probes; no matched FPS gain comparison",
+    "conditions": {
+      "optimized_release": true,
+      "hidden": true,
+      "muted_audio_mixing_active": true,
+      "file_logging": false,
+      "sampling_profiler": false,
+      "periodic_screenshots": false,
+      "read_only_clock_poll_ms": 2
+    },
+    "samples": [
+      {
+        "limit": 60,
+        "wall_seconds": 12.0022527,
+        "completed_frames": 454,
+        "completed_frames_per_second": 37.82623,
+        "game_clock_seconds": 12.009029,
+        "normalized_30hz_ticks": 360.270874,
+        "vblank_rate": 119.977477
+      },
+      {
+        "limit": "Unlocked",
+        "vsync": false,
+        "wall_seconds": 10.0024719,
+        "completed_frames": 372,
+        "completed_frames_per_second": 37.190804,
+        "game_clock_seconds": 10.018272,
+        "normalized_30hz_ticks": 300.548158
+      }
+    ],
+    "hard_30_ceiling_removed_in_sample": true,
+    "locked_60_verified": false,
+    "unique_animation_per_frame_verified": false,
+    "high_fps_full_game_compatibility_verified": false,
+    "live_menu_application": {
+      "sdk_patches": 82,
+      "input_route": "Graphics Settings: 30 to 40 to 60, then returned to saved scene",
+      "fxaa_enabled": true,
+      "wall_seconds": 10.0023925,
+      "completed_frames": 385,
+      "completed_frames_per_second": 38.490789,
+      "game_clock_seconds": 9.988781,
+      "vblank_rate": 119.971297,
+      "unique_animation_per_frame_verified": false
+    }
+  },
+  "unlocked_callback_scheduling": {
+    "date": "2026-10-18",
+    "sdk_patches": 84,
+    "fix": "Schedule unlocked ticks at new flip boundaries and idle heartbeat, not every FIFO poll",
+    "baseline": {
+      "seconds": 120.187,
+      "host_ticks_per_second": 15424.67155,
+      "delivered_ticks_per_second": 4129.5814
+    },
+    "candidate": {
+      "seconds": 30.14,
+      "host_ticks_per_second": 71.40013,
+      "delivered_ticks_per_second": 71.40013
+    },
+    "conditions": "Hidden and muted, file logging active, another native copy open, different scenes and durations; callback-volume diagnostics only",
+    "fps_gain_claimed": false,
+    "live_vsync_toggles_tested": 10,
+    "tested_candidate_stall_observed": false,
+    "earlier_rare_stall_independently_reproduced": false,
+    "full_game_high_fps_stability_verified": false
+  },
+  "spu_byte_operations_0093": {
+    "date": "2026-10-18",
+    "sdk_patch": 93,
+    "probe": "20261018-201939",
+    "helper_microbenchmark": {
+      "compiler_options": "clang-cl /O2 /MD /arch:AVX2",
+      "passes": 5,
+      "calls_per_case_per_pass": 5000000,
+      "checksums_match": true,
+      "scope": "Synthetic register-count helpers with call/loop/state-update overhead; not game-frame timing",
+      "medians": {
+        "rotqby": {
+          "before_ns_per_call": 9.845,
+          "after_ns_per_call": 5.545,
+          "speedup": 1.775
+        },
+        "rotqbybi": {
+          "before_ns_per_call": 9.92,
+          "after_ns_per_call": 5.494,
+          "speedup": 1.806
+        },
+        "rotqmby": {
+          "before_ns_per_call": 6.443,
+          "after_ns_per_call": 5.468,
+          "speedup": 1.178
+        },
+        "rotqmbybi": {
+          "before_ns_per_call": 6.615,
+          "after_ns_per_call": 5.426,
+          "speedup": 1.219
+        },
+        "shlqby": {
+          "before_ns_per_call": 6.482,
+          "after_ns_per_call": 5.548,
+          "speedup": 1.169
+        },
+        "shlqbybi": {
+          "before_ns_per_call": 6.511,
+          "after_ns_per_call": 5.548,
+          "speedup": 1.174
+        }
+      }
+    },
+    "native_comparison": {
+      "window_visible": false,
+      "muted": true,
+      "renderer": "Vulkan",
+      "frame_limit": "Unlocked",
+      "vsync": true,
+      "anti_aliasing": "FXAA",
+      "same_process": true,
+      "mode_branch_instrumented": true,
+      "exact_old_helper_bodies": true,
+      "sampling_profiler": false,
+      "game_logs": "NUL",
+      "repeated_gpu_capture_during_samples": false,
+      "movement_during_samples": false,
+      "scene": "Saved town after short movement away from the Logic Stone; one NPC visible",
+      "mode_order": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "counter_scope": "Accepted presentations; not unique animation states or display scanout",
+      "phases": [
+        {
+          "phase": 0,
+          "mode": 0,
+          "seconds": 10.00188509997679,
+          "presentations": 188,
+          "presentations_per_second": 18.796456679994883,
+          "interval_count": 188,
+          "observed_interval_p50_ms": 52.70070000551641,
+          "observed_interval_p95_ms": 57.72869999054819,
+          "max_read_gap_ms": 9.778900013770908,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "0": 3979
+          },
+          "helper_path": "exact_previous_loops"
+        },
+        {
+          "phase": 1,
+          "mode": 1,
+          "seconds": 10.00251630001003,
+          "presentations": 203,
+          "presentations_per_second": 20.294893196004736,
+          "interval_count": 203,
+          "observed_interval_p50_ms": 47.69679997116327,
+          "observed_interval_p95_ms": 55.63879996770993,
+          "max_read_gap_ms": 9.267000015825033,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "1": 3974
+          },
+          "helper_path": "SIMD"
+        },
+        {
+          "phase": 2,
+          "mode": 1,
+          "seconds": 10.000215400010347,
+          "presentations": 203,
+          "presentations_per_second": 20.299562747397417,
+          "interval_count": 203,
+          "observed_interval_p50_ms": 48.06669999379665,
+          "observed_interval_p95_ms": 52.77000000933185,
+          "max_read_gap_ms": 12.786100036464632,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "1": 3998
+          },
+          "helper_path": "SIMD"
+        },
+        {
+          "phase": 3,
+          "mode": 0,
+          "seconds": 10.001533000031486,
+          "presentations": 187,
+          "presentations_per_second": 18.697133729340422,
+          "interval_count": 187,
+          "observed_interval_p50_ms": 52.66960000153631,
+          "observed_interval_p95_ms": 57.61899997014552,
+          "max_read_gap_ms": 9.583599981851876,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "0": 4014
+          },
+          "helper_path": "exact_previous_loops"
+        },
+        {
+          "phase": 4,
+          "mode": 0,
+          "seconds": 10.000254900020082,
+          "presentations": 181,
+          "presentations_per_second": 18.09953864272365,
+          "interval_count": 181,
+          "observed_interval_p50_ms": 54.378399974666536,
+          "observed_interval_p95_ms": 60.15330000082031,
+          "max_read_gap_ms": 10.81130001693964,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "0": 4027
+          },
+          "helper_path": "exact_previous_loops"
+        },
+        {
+          "phase": 5,
+          "mode": 1,
+          "seconds": 10.000889600021765,
+          "presentations": 169,
+          "presentations_per_second": 16.898496709695927,
+          "interval_count": 169,
+          "observed_interval_p50_ms": 59.09059999976307,
+          "observed_interval_p95_ms": 64.79229999240488,
+          "max_read_gap_ms": 13.202000001911074,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "1": 4019
+          },
+          "helper_path": "SIMD"
+        },
+        {
+          "phase": 6,
+          "mode": 1,
+          "seconds": 10.000941900012549,
+          "presentations": 166,
+          "presentations_per_second": 16.598436593236453,
+          "interval_count": 166,
+          "observed_interval_p50_ms": 60.10990001959726,
+          "observed_interval_p95_ms": 64.8151999921538,
+          "max_read_gap_ms": 4.789100028574467,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "1": 4028
+          },
+          "helper_path": "SIMD"
+        },
+        {
+          "phase": 7,
+          "mode": 0,
+          "seconds": 10.001807100023143,
+          "presentations": 168,
+          "presentations_per_second": 16.79696462048456,
+          "interval_count": 168,
+          "observed_interval_p50_ms": 57.87330004386604,
+          "observed_interval_p95_ms": 69.41579998238012,
+          "max_read_gap_ms": 9.944899997208267,
+          "missed_counter_steps": 0,
+          "observed_modes": {
+            "0": 4029
+          },
+          "helper_path": "exact_previous_loops"
+        }
+      ],
+      "aggregate": {
+        "exact_previous_loops": {
+          "seconds": 40.0054801000515,
+          "presentations": 724,
+          "presentations_per_second": 18.097520594411463
+        },
+        "SIMD": {
+          "seconds": 40.00456320005469,
+          "presentations": 741,
+          "presentations_per_second": 18.522886909036092
+        }
+      },
+      "sustained_fps_gain_verified": false,
+      "reason": "Early SIMD samples improve, but later samples slow in both modes; moving NPCs and hidden diagnostic branch limit causal inference. Preliminary nonidentical scalar comparison excluded."
+    },
+    "macOS_ARM_verified": false
+  },
+  "gpu_and_wait_chain_checkpoint": {
+    "date": "2026-10-19",
+    "published_sdk_patch_count": 99,
+    "published_windows_check_count": 84,
+    "runtime_change_promoted": false,
+    "conditions": {
+      "platform": "Windows x86-64",
+      "renderer": "Vulkan",
+      "output_resolution": [
+        1280,
+        720
+      ],
+      "internal_resolution_scaling_verified": false,
+      "frame_limit_option": 30,
+      "vsync": false,
+      "anisotropy": false,
+      "anti_aliasing": false,
+      "hidden": true,
+      "windows_audio_session_mute_verified": true,
+      "continued_from_verified_town_save": true,
+      "stack_sampling_during_route_timing": false,
+      "automatic_snapshots_during_timing": false,
+      "gpu_timestamps_instrumented": true
+    },
+    "gpu_candidate_exe_sha256": "7a7fd891386e622d4211572d312e52d26b406edf05acf5b939095db3798bb5dc",
+    "gpu_and_host_copy_samples": [
+      {
+        "phase": "idle",
+        "seconds": 10.020756999962032,
+        "presents": 299,
+        "presentations_per_second": 29.838065128326424,
+        "gpu_span_count": 2142,
+        "gpu_span_union_ms": 2620.027072,
+        "gpu_span_union_ms_per_present": 8.762632347826086,
+        "gpu_span_sum_ms": 2620.027072,
+        "gpu_span_max_ms": 19.407456,
+        "lost_spans": 0,
+        "query_unavailable": 0,
+        "query_errors": 0,
+        "allocation_count": 0,
+        "allocation_bytes": 0,
+        "allocation_cpu_ms": 0.0,
+        "staging_bytes": 8232307576,
+        "staging_copy_cpu_ms": 192.9602,
+        "timestamp_bits": 64,
+        "timestamp_period_ns": 1.0,
+        "private_record_sha256": "035fd906ea5f064ad2c3597cd2c13cb5a1f101d0000980814bd2fdaae3714bf7",
+        "gpu_span_gap_max_ms": 15.166144
+      },
+      {
+        "phase": "forward",
+        "seconds": 10.024140800000168,
+        "presents": 280,
+        "presentations_per_second": 27.932568544926593,
+        "gpu_span_count": 2185,
+        "gpu_span_union_ms": 2567.179904,
+        "gpu_span_union_ms_per_present": 9.168499657142858,
+        "gpu_span_sum_ms": 2567.179904,
+        "gpu_span_max_ms": 21.986624,
+        "lost_spans": 0,
+        "query_unavailable": 0,
+        "query_errors": 0,
+        "allocation_count": 28,
+        "allocation_bytes": 844288,
+        "allocation_cpu_ms": 3.5598,
+        "staging_bytes": 8179923060,
+        "staging_copy_cpu_ms": 184.7719,
+        "timestamp_bits": 64,
+        "timestamp_period_ns": 1.0,
+        "private_record_sha256": "835748da9bd2ec142c6dc6dbc2d6dfe8b8ecec87ffa799bf8562848bc95a1d9b",
+        "gpu_span_gap_max_ms": 183.124672
+      },
+      {
+        "phase": "back",
+        "seconds": 10.017645599960815,
+        "presents": 153,
+        "presentations_per_second": 15.273049787327121,
+        "gpu_span_count": 1491,
+        "gpu_span_union_ms": 2080.413792,
+        "gpu_span_union_ms_per_present": 13.597475764705882,
+        "gpu_span_sum_ms": 2080.413792,
+        "gpu_span_max_ms": 20.397504,
+        "lost_spans": 0,
+        "query_unavailable": 0,
+        "query_errors": 0,
+        "allocation_count": 137,
+        "allocation_bytes": 3593728,
+        "allocation_cpu_ms": 12.3648,
+        "staging_bytes": 6191206376,
+        "staging_copy_cpu_ms": 142.0109,
+        "timestamp_bits": 64,
+        "timestamp_period_ns": 1.0,
+        "private_record_sha256": "76f94596ff798ae0cc75adcf13c547efc7d0cf12f633d8f21bf4bfb3e9881925",
+        "gpu_span_gap_max_ms": 547.961216
+      },
+      {
+        "phase": "camera",
+        "seconds": 10.022025600017514,
+        "presents": 242,
+        "presentations_per_second": 24.1468151906913,
+        "gpu_span_count": 2192,
+        "gpu_span_union_ms": 2834.368864,
+        "gpu_span_union_ms_per_present": 11.712268033057851,
+        "gpu_span_sum_ms": 2834.368864,
+        "gpu_span_max_ms": 19.5392,
+        "lost_spans": 0,
+        "query_unavailable": 0,
+        "query_errors": 0,
+        "allocation_count": 4,
+        "allocation_bytes": 227840,
+        "allocation_cpu_ms": 0.5366,
+        "staging_bytes": 9149924812,
+        "staging_copy_cpu_ms": 206.7826,
+        "timestamp_bits": 64,
+        "timestamp_period_ns": 1.0,
+        "private_record_sha256": "b29f475f133e754f833e90e20bf842b7191a549072565468cf929ab1e2c7c071",
+        "gpu_span_gap_max_ms": 17.882976
+      },
+      {
+        "phase": "idle_after",
+        "seconds": 10.023366399982478,
+        "presents": 260,
+        "presentations_per_second": 25.93938898616482,
+        "gpu_span_count": 2263,
+        "gpu_span_union_ms": 2914.250048,
+        "gpu_span_union_ms_per_present": 11.20865403076923,
+        "gpu_span_sum_ms": 2914.250048,
+        "gpu_span_max_ms": 18.646432,
+        "lost_spans": 0,
+        "query_unavailable": 0,
+        "query_errors": 0,
+        "allocation_count": 0,
+        "allocation_bytes": 0,
+        "allocation_cpu_ms": 0.0,
+        "staging_bytes": 9136372512,
+        "staging_copy_cpu_ms": 210.3703,
+        "timestamp_bits": 64,
+        "timestamp_period_ns": 1.0,
+        "private_record_sha256": "10a40372ce7082c45ecef5a15b80b9677dc99af1733ae20630ba6e8443d6e471",
+        "gpu_span_gap_max_ms": 18.532704
+      }
+    ],
+    "condition_candidate_exe_sha256": "d829467b4c2e25a6c8131d6a3d2039c341fc3a13667e78406cf407786c5633fb",
+    "condition_samples": [
+      {
+        "phase": "idle",
+        "seconds": 10.045627899991814,
+        "lost_events": 0,
+        "main_guest_thread_waits": [
+          {
+            "condition": "0x4462277c",
+            "guest_tid": 1,
+            "wait_count": 299,
+            "total_wait_ms": 5274.2955,
+            "p50_ms": 16.5475,
+            "p95_ms": 20.2386,
+            "max_ms": 27.7967,
+            "timeouts": 0,
+            "explicit_signals": 299,
+            "signal_to_return_p95_ms": 0.0076,
+            "signal_to_return_max_ms": 0.0157
+          }
+        ],
+        "private_record_sha256": "7277dc0c2846e734209b09a76a0d92e3feadd2b27a5e1767ac924e399fe47402"
+      },
+      {
+        "phase": "forward",
+        "seconds": 10.040096800017636,
+        "lost_events": 0,
+        "main_guest_thread_waits": [
+          {
+            "condition": "0x4462277c",
+            "guest_tid": 1,
+            "wait_count": 290,
+            "total_wait_ms": 6371.4392,
+            "p50_ms": 22.12605,
+            "p95_ms": 24.5699,
+            "max_ms": 184.759,
+            "timeouts": 0,
+            "explicit_signals": 290,
+            "signal_to_return_p95_ms": 0.008,
+            "signal_to_return_max_ms": 0.0249
+          }
+        ],
+        "private_record_sha256": "1d95434e60871295529cb5bb0d1d713fbc13901feea3679b20dc92df35942528"
+      },
+      {
+        "phase": "back",
+        "seconds": 10.037851999979466,
+        "lost_events": 0,
+        "main_guest_thread_waits": [
+          {
+            "condition": "0x4462277c",
+            "guest_tid": 1,
+            "wait_count": 156,
+            "total_wait_ms": 6011.1431,
+            "p50_ms": 31.0561,
+            "p95_ms": 115.0858,
+            "max_ms": 365.3685,
+            "timeouts": 0,
+            "explicit_signals": 156,
+            "signal_to_return_p95_ms": 0.0104,
+            "signal_to_return_max_ms": 0.0665
+          }
+        ],
+        "private_record_sha256": "35f0e8e9601aa2f87a192b25598dc7615b30b675664b49852ca2c855498f5f26"
+      },
+      {
+        "phase": "camera",
+        "seconds": 10.038979000004474,
+        "lost_events": 0,
+        "main_guest_thread_waits": [
+          {
+            "condition": "0x4462277c",
+            "guest_tid": 1,
+            "wait_count": 202,
+            "total_wait_ms": 1569.9282,
+            "p50_ms": 8.1984,
+            "p95_ms": 12.5912,
+            "max_ms": 58.2297,
+            "timeouts": 0,
+            "explicit_signals": 202,
+            "signal_to_return_p95_ms": 0.0076,
+            "signal_to_return_max_ms": 0.0141
+          }
+        ],
+        "private_record_sha256": "ff60c5f1e93d6dd91088f95540b2f9b73c497c5d2e8ad1fcf0b1eedaa1759bb1"
+      },
+      {
+        "phase": "idle_after",
+        "seconds": 10.04021330003161,
+        "lost_events": 0,
+        "main_guest_thread_waits": [
+          {
+            "condition": "0x4462277c",
+            "guest_tid": 1,
+            "wait_count": 150,
+            "total_wait_ms": 808.6946,
+            "p50_ms": 5.739850000000001,
+            "p95_ms": 10.7058,
+            "max_ms": 12.8243,
+            "timeouts": 0,
+            "explicit_signals": 150,
+            "signal_to_return_p95_ms": 0.0081,
+            "signal_to_return_max_ms": 0.0237
+          }
+        ],
+        "private_record_sha256": "efda22e299f3ae4acc12b9b2c11b627f54e22293fe163efda848516fea3973c0"
+      }
+    ],
+    "condition_dependency": {
+      "main_guest_thread": 1,
+      "signalling_guest_thread": 13,
+      "signaller_sampled_wait": "cellSpursEventFlagWait",
+      "signaller_guest_function": "00AB3E48",
+      "wake_timestamp_before_guest_mutex_reacquisition": true,
+      "private_stack_record_sha256": "9c07daaa8b86f34add58cb826f1473141f57fd3e8cb91628ce0bf1095e176581"
+    },
+    "ordinary_read_fixed_pose_controls": [
+      {
+        "candidate_exe_sha256": "d115a2ad388ec808945f1c98ee8622e9c5426438f1f633902249c77eab77d6a0",
+        "private_record_sha256": "23c29d1f433f43137e84a2083b6cb2da8c80e7b36d20be6249b35244a3031d77",
+        "same_process_no_input": true,
+        "passes": [
+          {
+            "phase": 0,
+            "mode": 1,
+            "presentations_per_second": 19.66257701445443,
+            "process_cpu_ms_per_present": 199.74841101694915,
+            "p50_ms": 50.15969998203218,
+            "p95_ms": 55.20109995268285,
+            "max_ms": 66.81489996844903
+          },
+          {
+            "phase": 1,
+            "mode": 0,
+            "presentations_per_second": 19.999710837446568,
+            "process_cpu_ms_per_present": 199.609375,
+            "p50_ms": 50.1077999942936,
+            "p95_ms": 52.23799997474998,
+            "max_ms": 54.22980000730604
+          },
+          {
+            "phase": 2,
+            "mode": 0,
+            "presentations_per_second": 19.997838233619575,
+            "process_cpu_ms_per_present": 202.86458333333334,
+            "p50_ms": 50.10230001062155,
+            "p95_ms": 52.324999996926636,
+            "max_ms": 55.10040000081062
+          },
+          {
+            "phase": 3,
+            "mode": 1,
+            "presentations_per_second": 19.830684614826982,
+            "process_cpu_ms_per_present": 200.17069327731093,
+            "p50_ms": 50.11769995326176,
+            "p95_ms": 55.0101000117138,
+            "max_ms": 65.9999999916181
+          },
+          {
+            "phase": 4,
+            "mode": 0,
+            "presentations_per_second": 19.914957963206948,
+            "process_cpu_ms_per_present": 207.505230125523,
+            "p50_ms": 50.18079996807501,
+            "p95_ms": 52.744199987500906,
+            "max_ms": 62.81070003751665
+          },
+          {
+            "phase": 5,
+            "mode": 1,
+            "presentations_per_second": 20.579791036781117,
+            "process_cpu_ms_per_present": 193.57287449392712,
+            "p50_ms": 49.91660002269782,
+            "p95_ms": 52.55360004957765,
+            "max_ms": 65.20209996961057
+          }
+        ]
+      },
+      {
+        "candidate_exe_sha256": "c3769c58f2b98c102d18f2c751fe216186557359edb9e00256193e11320a8f5a",
+        "private_record_sha256": "757f67edc4a345362d45b9edcd544aa75514b51fa5575ffd52c47cf90e1af6ce",
+        "same_process_no_input": true,
+        "passes": [
+          {
+            "phase": 0,
+            "mode": 1,
+            "presentations_per_second": 28.08276559345822,
+            "process_cpu_ms_per_present": 156.71364985163206,
+            "p50_ms": 32.6749500236474,
+            "p95_ms": 52.71310004172847,
+            "max_ms": 59.50710002798587
+          },
+          {
+            "phase": 1,
+            "mode": 0,
+            "presentations_per_second": 27.581959751714198,
+            "process_cpu_ms_per_present": 162.05626888217523,
+            "p50_ms": 34.16234999895096,
+            "p95_ms": 50.185399944894016,
+            "max_ms": 52.701400010846555
+          },
+          {
+            "phase": 2,
+            "mode": 0,
+            "presentations_per_second": 29.160636004044346,
+            "process_cpu_ms_per_present": 152.8125,
+            "p50_ms": 32.79830003157258,
+            "p95_ms": 37.846899998839945,
+            "max_ms": 51.74899997655302
+          },
+          {
+            "phase": 3,
+            "mode": 1,
+            "presentations_per_second": 29.332652082423493,
+            "process_cpu_ms_per_present": 155.05149147727272,
+            "p50_ms": 32.74639998562634,
+            "p95_ms": 37.27539995452389,
+            "max_ms": 57.13530001230538
+          },
+          {
+            "phase": 4,
+            "mode": 0,
+            "presentations_per_second": 28.82820143308525,
+            "process_cpu_ms_per_present": 157.33381502890174,
+            "p50_ms": 32.66480000456795,
+            "p95_ms": 47.446400043554604,
+            "max_ms": 53.923600004054606
+          },
+          {
+            "phase": 5,
+            "mode": 1,
+            "presentations_per_second": 29.578695147422643,
+            "process_cpu_ms_per_present": 151.1443661971831,
+            "p50_ms": 32.64509997097775,
+            "p95_ms": 35.224399995058775,
+            "max_ms": 50.21149996900931
+          }
+        ]
+      }
+    ],
+    "focused_private_checks": {
+      "actual_read_function_cases": [
+        "normal",
+        "disabled",
+        "forced read",
+        "reference polling disabled"
+      ],
+      "read_negative_controls_rejected": [
+        "fast path removed",
+        "GCM control page marked ordinary",
+        "caller attributed to slow helper"
+      ],
+      "gpu_query_mock_check_passed": true,
+      "unready_query_reset_negative_control_rejected": true,
+      "existing_lwcond_regression_with_trace_off_and_on_passed": true,
+      "published_full_suite_rerun_for_candidates": false
+    },
+    "limits": [
+      "Private candidates retain experimental read-path changes; no playable improvement is promoted.",
+      "GPU TOP/BOTTOM spans include command dependencies and are not hardware busy-cycle counters.",
+      "Timestamp-span union avoids double counting; retirement and host observations have different boundaries.",
+      "Allocation and staging-copy CPU durations cover each whole phase, not a frame.",
+      "Staging counters cover engine arena/texture-row copies, not every decode/upload.",
+      "Read-path controls show no consistent end-to-end gain.",
+      "Condition wake timestamps precede guest mutex reacquisition; producer lateness remains unexplained.",
+      "Timed input does not guarantee identical spatial viewpoints; game-clock semantics/animation speed remain unverified.",
+      "Earlier baseline mute metadata reflected an unsupported environment flag; later audio-session muting is verified."
+    ]
+  },
+  "spurs_polling_and_register_candidates": {
+    "date": "2026-10-19",
+    "runtime_change_promoted": false,
+    "published_sdk_patch_count": 99,
+    "published_windows_check_count": 84,
+    "private_back_job_records_sha256": "c61acdf8bf483e3ff5017840cb5e7398fb71833a40854835e288006a616868d8",
+    "matching_job_wait_examples": [
+      {
+        "job_image": 19,
+        "job_wall_ms": 364.3269,
+        "job_thread_cycles": 1149419910,
+        "wait_wall_ms": 366.7744,
+        "observed_completion_image": 21,
+        "commit_to_return_ms": 0.0058
+      },
+      {
+        "job_image": 19,
+        "job_wall_ms": 279.2334,
+        "job_thread_cycles": 880842803,
+        "wait_wall_ms": 281.9903,
+        "observed_completion_image": 21,
+        "commit_to_return_ms": 0.0056
+      }
+    ],
+    "profiled_longest_job": {
+      "image": 19,
+      "wall_ms": 377.221,
+      "thread_cycles": 1188979834,
+      "samples": 150,
+      "leaves": [
+        [
+          "ntdll.dll",
+          57
+        ],
+        [
+          "spu_rdch",
+          55
+        ],
+        [
+          "zz_raw_job_01283D80_spu_func_00002D24",
+          16
+        ],
+        [
+          "zz_raw_job_01283D80_spu_func_00002C58",
+          9
+        ],
+        [
+          "spu_wrch",
+          4
+        ],
+        [
+          "mfc_do_transfer",
+          2
+        ],
+        [
+          "mfc_submit",
+          2
+        ],
+        [
+          "KERNEL32.DLL",
+          2
+        ],
+        [
+          "spu_drain_call",
+          1
+        ],
+        [
+          "mfc_channel_write",
+          1
+        ],
+        [
+          "zz_raw_job_01283D80_spu_func_00002D34",
+          1
+        ]
+      ],
+      "private_correlation_sha256": "a9a3083f152ecd38573ee3239dac8125e187d54e316d1b38f3a256cf40354acb",
+      "limits": "Suspending sampler; diagnostic durations, not clean speed comparisons."
+    },
+    "ppu_local_candidate": {
+      "input_function_count": 610,
+      "rewritten_functions": 610,
+      "pass_file_sha256": "d409726c0f33a66905052651a9728ba114f5d934a05dc3aaddb1be1ac8945bfd",
+      "whole_program_liveness": false,
+      "grouped_memory_accesses": true,
+      "statistics": {
+        "run_acc": 4488,
+        "runs": 607,
+        "done": 590,
+        "points": 3496,
+        "stores": 17911,
+        "stores_all": 59522
+      }
+    },
+    "ppu_synthetic_cases": 300,
+    "ppu_grouped_synthetic_cases": 300,
+    "ppu_plain_locals_verifying_observed_outputs_identical": true,
+    "ppu_native_grouped_candidate": {
+      "candidate_exe_sha256": "01ffb124c518c0b336299d0ad79ed2b69fe3e6d6c50ce3bad7f337feb7d1bc75",
+      "unchanged_register_mismatches": 0,
+      "group_address_mismatches": 0,
+      "scope": "One transformed chunk of 610 functions. Continue plus short town movement. Instrumented diagnostic run, not a speed comparison. Whole-program liveness and fast stores remain pending."
+    },
+    "private_ppu_native_check_sha256": "99cbd29f58dde67acaa67cc294592d4bf18055ad6e2828a835fa22cbc0b9cfa5",
+    "group_epoch_negative_control_rejected": true,
+    "spu_kernel_candidate": {
+      "candidate_exe_sha256": "461811E807879BE65E1A18737144B7E08181C5AD9CBEC525AFE82D6D45BB92B5",
+      "checks": 148024,
+      "mismatches": 0,
+      "first_offset": 0,
+      "scope": "Sampled full actual-context, local-store and trampoline comparison against the unchanged reference kernel. Native diagnostic run; not a speed measurement."
+    },
+    "private_spu_native_check_sha256": "d8a9d1a12933c56059d7132b1659ea57aecb8b074e03e88a30b0ecb0480c650b",
+    "spu_synthetic_arbitrary_states": 1024,
+    "spu_finite_source_states": 512,
+    "spu_finite_source_nonfinite_fallbacks": 506,
+    "spu_changed_register_negative_control_detected": true,
+    "fixed_pose_gameplay_speed_improvement_established": false,
+    "private_spu_on_off_comparison_sha256": "f4d2474310fbcbfae239fcf5e6897f8caf50032595be04dc6b564b200ab85331",
+    "private_clock_trial_sha256": "f0efb6aa53f4dd6d6d9decca3f8bf0173cb9b11c6e865d01ad4bbf9463ee3eb7",
+    "clock_replacement_promoted": false,
+    "conditions": {
+      "hidden": true,
+      "audio_session_muted_and_verified": true,
+      "continued_from_verified_town_save": true,
+      "prototype_checks_are_not_published_suite_additions": true,
+      "desktop_playable_unchanged": true
+    },
+    "limits": [
+      "One PPU chunk only; whole-program liveness and fast stores remain pending.",
+      "Stores retain existing runtime handling; static counts are not measured executed traffic.",
+      "Native verifier checks cover exercised paths and do not prove all inputs.",
+      "Sampled job wall time includes polling, kernel work and profiling overhead; thread cycles are not converted to elapsed time.",
+      "Long-stall samples identify decrementer polling; neither its producer nor a complete fix is proven.",
+      "No consistent end-to-end gain, sustained 30 FPS, animation-speed parity or higher-rate correctness is claimed.",
+      "No new public runtime patch or visible milestone at this checkpoint."
+    ]
+  },
+  "spirv_translation_cache_2026_10_19": {
+    "sdk_patch": 100,
+    "private_comparison_exe_sha256": "7d0b70b8a89ba3e2ab2d03160142f9e4ed286b66f5c51f11495ca4e810c66078",
+    "comparison": "Same executable off/on/on/off; ordinary-read candidate enabled throughout",
+    "hidden": true,
+    "muted": true,
+    "output_size": [
+      1280,
+      720
+    ],
+    "internal_scene_size": [
+      1920,
+      1080
+    ],
+    "frame_limit": 30,
+    "vsync": false,
+    "sampler_during_timing": false,
+    "gpu_readbacks_during_timing": false,
+    "samples": [
+      {
+        "probe": "20261019-053826",
+        "cache_enabled": false,
+        "phase": "back",
+        "timing": {
+          "seconds": 10.000109900021926,
+          "frames": 169,
+          "average_presentations": 16.899814271004107,
+          "interval_count": 168,
+          "interval_p50_ms": 47.59499995270744,
+          "interval_p95_ms": 147.99409999977797,
+          "interval_max_ms": 758.112000010442,
+          "intervals_over_40ms": 93,
+          "max_read_gap_ms": 12.131199997384101,
+          "control_values": {}
+        },
+        "translation_delta": {
+          "calls": 188,
+          "hits": 0,
+          "compiles": 188,
+          "compile_ns": 2954827000,
+          "bytes": 447425,
+          "entries": 10,
+          "evictions": 0,
+          "bypasses": 178,
+          "reusable": 178,
+          "oversized": 0
+        }
+      },
+      {
+        "probe": "20261019-054013",
+        "cache_enabled": true,
+        "phase": "back",
+        "timing": {
+          "seconds": 10.001577799965162,
+          "frames": 219,
+          "average_presentations": 21.896545163180438,
+          "interval_count": 218,
+          "interval_p50_ms": 49.393099965527654,
+          "interval_p95_ms": 67.61750002624467,
+          "interval_max_ms": 103.97649998776615,
+          "intervals_over_40ms": 133,
+          "max_read_gap_ms": 4.990599991288036,
+          "control_values": {}
+        },
+        "translation_delta": {
+          "calls": 196,
+          "hits": 188,
+          "compiles": 8,
+          "compile_ns": 148185700,
+          "bytes": 360890,
+          "entries": 8,
+          "evictions": 0,
+          "bypasses": 0,
+          "reusable": 188,
+          "oversized": 0
+        }
+      },
+      {
+        "probe": "20261019-054615",
+        "cache_enabled": true,
+        "phase": "back",
+        "timing": {
+          "seconds": 10.000173499982338,
+          "frames": 213,
+          "average_presentations": 21.299630451449286,
+          "interval_count": 212,
+          "interval_p50_ms": 49.73279999103397,
+          "interval_p95_ms": 67.16310000047088,
+          "interval_max_ms": 105.05280003417283,
+          "intervals_over_40ms": 142,
+          "max_read_gap_ms": 18.616700021084398,
+          "control_values": {}
+        },
+        "translation_delta": {
+          "calls": 208,
+          "hits": 200,
+          "compiles": 8,
+          "compile_ns": 149617400,
+          "bytes": 360890,
+          "entries": 8,
+          "evictions": 0,
+          "bypasses": 0,
+          "reusable": 200,
+          "oversized": 0
+        }
+      },
+      {
+        "probe": "20261019-054735",
+        "cache_enabled": false,
+        "phase": "back",
+        "timing": {
+          "seconds": 10.000930000038352,
+          "frames": 157,
+          "average_presentations": 15.698540035716471,
+          "interval_count": 156,
+          "interval_p50_ms": 50.11800001375377,
+          "interval_p95_ms": 135.6680999742821,
+          "interval_max_ms": 698.4926000004634,
+          "intervals_over_40ms": 112,
+          "max_read_gap_ms": 4.993899958208203,
+          "control_values": {}
+        },
+        "translation_delta": {
+          "calls": 194,
+          "hits": 0,
+          "compiles": 194,
+          "compile_ns": 3005613300,
+          "bytes": 400081,
+          "entries": 9,
+          "evictions": 0,
+          "bypasses": 185,
+          "reusable": 185,
+          "oversized": 0
+        }
+      }
+    ],
+    "limits": [
+      "Same wall-clock inputs, not guaranteed identical world positions",
+      "Presentation counts do not prove unique animation updates or game-speed fidelity",
+      "Private cache implementation measured; production implementation additionally checked separately",
+      "Smooth 30 FPS traversal remains unverified"
+    ],
+    "production_recheck": {
+      "probe": "20261019-055322",
+      "sdk_patch_count": 100,
+      "exe_sha256": "815bcd0b44c67c51427461857a7e02894bee9d5736b400c0850de373578cae56",
+      "experimental_fast_memory_enabled": false,
+      "experimental_ppu_or_spu_locals_enabled": false,
+      "host_ip_sampling_during_route": false,
+      "hidden": true,
+      "muted": true,
+      "phases": {
+        "idle": {
+          "seconds": 10.000861200038344,
+          "frames": 300,
+          "average_presentations": 29.99741662236546,
+          "interval_count": 299,
+          "interval_p50_ms": 32.62750001158565,
+          "interval_p95_ms": 35.15949996653944,
+          "interval_max_ms": 42.33550000935793,
+          "intervals_over_40ms": 1,
+          "max_read_gap_ms": 3.4465999924577773,
+          "control_values": {}
+        },
+        "forward": {
+          "seconds": 10.000877300044522,
+          "frames": 295,
+          "average_presentations": 29.497412191897077,
+          "interval_count": 294,
+          "interval_p50_ms": 32.815399987157434,
+          "interval_p95_ms": 35.15100001823157,
+          "interval_max_ms": 90.16520000295714,
+          "intervals_over_40ms": 9,
+          "max_read_gap_ms": 4.060200008098036,
+          "control_values": {}
+        },
+        "back": {
+          "seconds": 10.001062099996489,
+          "frames": 213,
+          "average_presentations": 21.297737967257977,
+          "interval_count": 212,
+          "interval_p50_ms": 49.9600000330247,
+          "interval_p95_ms": 67.65590002760291,
+          "interval_max_ms": 100.4279000335373,
+          "intervals_over_40ms": 139,
+          "max_read_gap_ms": 4.4357999577187,
+          "control_values": {}
+        }
+      }
+    },
+    "remaining_cpu_observation": {
+      "scope": "Separate ten-second stationary host-IP sample after movement, not part of timing comparison",
+      "renderer_hotspots": [
+        "Vertex decoding/fetch",
+        "Texture content hashing",
+        "FIFO dispatch",
+        "Driver work"
+      ],
+      "ppu_hotspots": [
+        "Guest memory reads/writes and coherence checks"
+      ],
+      "spu_hotspots": [
+        "Image-19 geometry routines",
+        "Other SPU job work"
+      ],
+      "limits": [
+        "Leaf sample counts are not exclusive CPU duration",
+        "Waiting/clock-related ntdll leaves need stack attribution",
+        "No smoothness or animation-speed proof"
+      ]
+    }
+  },
+  "post_shader_read_comparison_2026_10_19": {
+    "date": "2026-10-19",
+    "baseline_sdk_patches": 100,
+    "candidate_sha256": "cd21c9d480d104b4e874aad0a83bd97108ac123f38f7a6129287616882381e26",
+    "hidden": true,
+    "muted": true,
+    "shader_cache_enabled": true,
+    "same_process_no_input": true,
+    "sequence": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "samples": [
+      {
+        "phase": 0,
+        "mode": 1,
+        "seconds": 12.001720200001728,
+        "frames": 289,
+        "presentations_per_second": 24.079881482319376,
+        "process_cpu_ms_per_present": 168.73918685121106,
+        "p50_ms": 39.574950002133846,
+        "p95_ms": 50.277700007427484,
+        "max_ms": 60.14669995056465,
+        "over_40ms": 143,
+        "observer_max_gap_ms": 5.867800035048276,
+        "clock_deltas": [
+          10.874619148671627,
+          10.874619148671627,
+          326.23857390880585
+        ]
+      },
+      {
+        "phase": 1,
+        "mode": 0,
+        "seconds": 12.001005699974485,
+        "frames": 313,
+        "presentations_per_second": 26.081147515884062,
+        "process_cpu_ms_per_present": 166.7332268370607,
+        "p50_ms": 35.074799990979955,
+        "p95_ms": 50.09140004403889,
+        "max_ms": 51.56719998922199,
+        "over_40ms": 95,
+        "observer_max_gap_ms": 4.376399971079081,
+        "clock_deltas": [
+          11.307388488203287,
+          11.307388488203287,
+          339.2216554880142
+        ]
+      },
+      {
+        "phase": 2,
+        "mode": 0,
+        "seconds": 12.000763699994422,
+        "frames": 334,
+        "presentations_per_second": 27.83156208634916,
+        "process_cpu_ms_per_present": 159.66504491017963,
+        "p50_ms": 34.21010001329705,
+        "p95_ms": 49.38010004116222,
+        "max_ms": 55.19459996139631,
+        "over_40ms": 49,
+        "observer_max_gap_ms": 5.132900027092546,
+        "clock_deltas": [
+          11.413375512696803,
+          11.411932886578143,
+          342.3579869568348
+        ]
+      },
+      {
+        "phase": 3,
+        "mode": 1,
+        "seconds": 12.001710800046567,
+        "frames": 317,
+        "presentations_per_second": 26.41290106730201,
+        "process_cpu_ms_per_present": 159.0102523659306,
+        "p50_ms": 35.06629995536059,
+        "p95_ms": 49.933900008909404,
+        "max_ms": 67.47950002318248,
+        "over_40ms": 83,
+        "observer_max_gap_ms": 5.010599968954921,
+        "clock_deltas": [
+          11.765120938420296,
+          11.765120938420296,
+          352.9536284208298
+        ]
+      },
+      {
+        "phase": 4,
+        "mode": 0,
+        "seconds": 12.000131500011776,
+        "frames": 282,
+        "presentations_per_second": 23.499742481965576,
+        "process_cpu_ms_per_present": 179.6875,
+        "p50_ms": 45.12660001637414,
+        "p95_ms": 50.634799990803,
+        "max_ms": 65.77599997399375,
+        "over_40ms": 153,
+        "observer_max_gap_ms": 11.194900027476251,
+        "clock_deltas": [
+          10.311581879854202,
+          10.311434350907803,
+          309.3430298566818
+        ]
+      },
+      {
+        "phase": 5,
+        "mode": 1,
+        "seconds": 12.000002799963113,
+        "frames": 302,
+        "presentations_per_second": 25.166660794523175,
+        "process_cpu_ms_per_present": 167.47723509933775,
+        "p50_ms": 35.50490003544837,
+        "p95_ms": 50.19229999743402,
+        "max_ms": 52.71590000484139,
+        "over_40ms": 115,
+        "observer_max_gap_ms": 7.938600028865039,
+        "clock_deltas": [
+          10.927363697439432,
+          10.927363697439432,
+          327.8209104835987
+        ]
+      }
+    ],
+    "summary": {
+      "0": {
+        "mean_presentations_per_second": 25.804150694732932,
+        "mean_process_cpu_ms_per_present": 168.6952572490801
+      },
+      "1": {
+        "mean_presentations_per_second": 25.219814448048187,
+        "mean_process_cpu_ms_per_present": 165.07555810549314
+      }
+    },
+    "conclusion": "No consistent frame-rate gain established; candidate not promoted",
+    "limits": [
+      "Live NPC motion changes scene cost",
+      "Twelve-second samples; presentation counts do not establish unique game updates",
+      "Game clock fields have not been traced to authoritative animation semantics"
+    ]
+  },
+  "texture_write_tracking_private_2026_10_19": {
+    "base_sdk_patches": 100,
+    "included_in_desktop_build": false,
+    "verification_mode": "Always hash and compare each proposed reuse byte-for-byte with retained source bytes; individual page generations",
+    "verification_runs": [
+      {
+        "probe": "20261019-061553",
+        "candidate_sha256": "A222E59DFAFAC1E1DE63474EAA4BB85332BE5381DE1971831ED65B79D108DE43",
+        "faults": 15532,
+        "pages_protected": 21630,
+        "coverage": "Continue from WKC1 save, stationary, forward/back movement",
+        "limits": [
+          "Short route, not full-game coverage",
+          "Pending further protection and kernel-output integration",
+          "No performance gain or visual fidelity claim"
+        ],
+        "hash_calls": 779391,
+        "hashed_bytes": 49800510456,
+        "proposed_reuses": 775284,
+        "verified_bytes": 48771646112,
+        "mismatches": 0,
+        "kernel_write_leases": 2845,
+        "lease_failures": 0,
+        "actual_skips": 0
+      },
+      {
+        "probe": "20261019-062012",
+        "candidate_sha256": "E6955DF64155D8DBC204BB4A67A4C4C49B07BA55D7FDB559FBD02B5A5D18FB31",
+        "mode": 2,
+        "hash_calls": 623129,
+        "hashed_bytes": 40198301992,
+        "proposed_reuses": 619642,
+        "verified_bytes": 39178044368,
+        "mismatches": 0,
+        "kernel_write_leases": 2794,
+        "lease_failures": 0,
+        "reserved_commits": 1847,
+        "actual_skips": 0,
+        "faults": 15519,
+        "protected_pages": 21626
+      }
+    ],
+    "hash_skipping_comparison": {
+      "candidate_sha256": "9E80FECC581D869DF3575CF5D87286071ABFBF061D622C86E610A7CA296FB80F",
+      "hidden": true,
+      "muted": true,
+      "same_process_no_input": true,
+      "samples": [
+        {
+          "phase": 0,
+          "mode": 1,
+          "seconds": 12.001704599999357,
+          "frames": 346,
+          "presentations_per_second": 28.829238140057083,
+          "process_cpu_ms_per_present": 153.13403179190752,
+          "p50_ms": 32.625599997118115,
+          "p95_ms": 50.15929997898638,
+          "max_ms": 57.769899955019355,
+          "over_40ms": 29,
+          "observer_max_gap_ms": 8.144300023559481,
+          "clock_deltas": [
+            11.115125178359449,
+            11.09927864279598,
+            332.9783591926098
+          ],
+          "write_watch_delta": {
+            "requests": 97876,
+            "hashed_bytes": 8855552,
+            "proposed_reuses": 96795,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 27,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 1063,
+            "actual_skips": 96795
+          }
+        },
+        {
+          "phase": 1,
+          "mode": 0,
+          "seconds": 12.002251600031741,
+          "frames": 317,
+          "presentations_per_second": 26.411710949232365,
+          "process_cpu_ms_per_present": 173.10725552050474,
+          "p50_ms": 32.63425000477582,
+          "p95_ms": 55.15610001748428,
+          "max_ms": 59.95199998142198,
+          "over_40ms": 85,
+          "observer_max_gap_ms": 3.1628000433556736,
+          "clock_deltas": [
+            8.77095525804907,
+            8.705504798330367,
+            261.1651403903961
+          ],
+          "write_watch_delta": {
+            "requests": 66826,
+            "hashed_bytes": 4414083584,
+            "proposed_reuses": 0,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 48,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 66826,
+            "actual_skips": 0
+          }
+        },
+        {
+          "phase": 2,
+          "mode": 0,
+          "seconds": 12.000484100019094,
+          "frames": 327,
+          "presentations_per_second": 27.248900733886202,
+          "process_cpu_ms_per_present": 167.3834097859327,
+          "p50_ms": 32.62529999483377,
+          "p95_ms": 54.73329999949783,
+          "max_ms": 58.75689996173605,
+          "over_40ms": 65,
+          "observer_max_gap_ms": 4.653299984056503,
+          "clock_deltas": [
+            10.939534857869148,
+            10.88992378115654,
+            326.6977093219757
+          ],
+          "write_watch_delta": {
+            "requests": 77892,
+            "hashed_bytes": 4916674472,
+            "proposed_reuses": 0,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 29,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 77893,
+            "actual_skips": 0
+          }
+        },
+        {
+          "phase": 3,
+          "mode": 1,
+          "seconds": 12.002087599947117,
+          "frames": 328,
+          "presentations_per_second": 27.328579071647937,
+          "process_cpu_ms_per_present": 164.4435975609756,
+          "p50_ms": 32.64869999838993,
+          "p95_ms": 54.20640000374988,
+          "max_ms": 59.753799985628575,
+          "over_40ms": 63,
+          "observer_max_gap_ms": 6.207200000062585,
+          "clock_deltas": [
+            10.206048398278654,
+            10.156273088417947,
+            304.6881894171238
+          ],
+          "write_watch_delta": {
+            "requests": 76308,
+            "hashed_bytes": 7552752,
+            "proposed_reuses": 75412,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 25,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 851,
+            "actual_skips": 75412
+          }
+        },
+        {
+          "phase": 4,
+          "mode": 0,
+          "seconds": 12.002311300020665,
+          "frames": 344,
+          "presentations_per_second": 28.66114629099878,
+          "process_cpu_ms_per_present": 156.9313226744186,
+          "p50_ms": 32.67839999170974,
+          "p95_ms": 49.784000031650066,
+          "max_ms": 57.1707000490278,
+          "over_40ms": 30,
+          "observer_max_gap_ms": 3.7545000086538494,
+          "clock_deltas": [
+            11.139859871938825,
+            11.12870610691607,
+            333.86118254065514
+          ],
+          "write_watch_delta": {
+            "requests": 98222,
+            "hashed_bytes": 5845642536,
+            "proposed_reuses": 0,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 27,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 98222,
+            "actual_skips": 0
+          }
+        },
+        {
+          "phase": 5,
+          "mode": 1,
+          "seconds": 12.001638999965508,
+          "frames": 321,
+          "presentations_per_second": 26.74634689486349,
+          "process_cpu_ms_per_present": 172.36176012461058,
+          "p50_ms": 33.985149988438934,
+          "p95_ms": 52.717700018547475,
+          "max_ms": 57.65500001143664,
+          "over_40ms": 78,
+          "observer_max_gap_ms": 3.120899957139045,
+          "clock_deltas": [
+            8.544576897285879,
+            8.491625576280057,
+            254.7487635910511
+          ],
+          "write_watch_delta": {
+            "requests": 65139,
+            "hashed_bytes": 6397952,
+            "proposed_reuses": 64358,
+            "verified_bytes": 0,
+            "mismatches": 0,
+            "unused5": 0,
+            "unused6": 0,
+            "kernel_leases": 29,
+            "lease_failures": 0,
+            "commits": 0,
+            "untrusted": 763,
+            "actual_skips": 64358
+          }
+        }
+      ],
+      "summary": {
+        "0": {
+          "mean_presentations_per_second": 27.440585991372448,
+          "mean_process_cpu_ms_per_present": 165.80732932695201,
+          "hashed_bytes": 15176400592,
+          "actual_skips": 0
+        },
+        "1": {
+          "mean_presentations_per_second": 27.63472136885617,
+          "mean_process_cpu_ms_per_present": 163.31312982583123,
+          "hashed_bytes": 22806256,
+          "actual_skips": 236565
+        }
+      }
+    },
+    "scope": [
+      "Continue from verified WKC1 save",
+      "Stationary town and short forward/back route",
+      "Windows native fault, commit and synchronous file/socket read integration"
+    ],
+    "limits": [
+      "No consistent FPS gain established",
+      "Hash-skipping phases do not perform byte-for-byte verification; verification is in separate runs",
+      "Remaining kernel-output and lifecycle audit before promotion",
+      "No integrated vertex cache or macOS write-watch verification",
+      "Game-clock accumulators remain untraced",
+      "Network receive wrappers compile; live network traffic was not tested"
+    ]
+  },
+  "grouped_vertex_conversion_2026_10_19": {
+    "sdk_patch": 101,
+    "method": "Group conversion by attribute and vertex format; preserve the existing endian, half, normalization, instancing and fallback rules",
+    "synthetic": {
+      "differential_cases": 69140,
+      "all_half_encodings": 65536,
+      "successful_output_comparison": "Exact bytes",
+      "failed_draws": "Return status must match; partial output discarded",
+      "negative_control": "Inverted instancing divider rule fails at differential case 444",
+      "benchmark": {
+        "scope": "Fixed-work synthetic conversion only, not game FPS",
+        "batches": 500000,
+        "vertices_per_batch": 16,
+        "attributes_per_vertex": 3,
+        "format": "Three float32 components per attribute; prepared contiguous sources",
+        "original_ns": 72265300,
+        "grouped_ns": 44625200,
+        "original_checksum": 53216651,
+        "grouped_checksum": 53216651
+      }
+    },
+    "native_differential": {
+      "probe": "20261019-071031",
+      "exe_sha256": "1a46e74e64c5d96450b15f74b04fc46ac35f03ef6cc4ea43005e54d933f6cde8",
+      "scope": "Production C decoder through a private per-draw comparison wrapper; Continue, short movement, then idle",
+      "draws_checked": 4846180,
+      "mismatches": 0,
+      "hidden": true,
+      "muted": true,
+      "fast_guest_reads": false,
+      "write_tracking_or_vertex_reuse_cache": false
+    },
+    "windows_checks": {
+      "passed": 88,
+      "configurations": [
+        "Debug",
+        "Release"
+      ],
+      "debug_seconds": 28.06,
+      "release_seconds": 24.82
+    },
+    "patch_application": {
+      "clean_prefix": 0,
+      "upgrade_prefix": 100,
+      "upgrade_files_changed": 3,
+      "repeat_files_changed": 0
+    },
+    "production_run": {
+      "probe": "20261019-071241",
+      "exe_sha256": "66e3adff204de3a3d951048a86ab829de279d72648036fa31e8e23436db401be",
+      "hidden": true,
+      "muted": true,
+      "save_reload_verified": true,
+      "short_movement_verified": true,
+      "shader_translation_cache": true,
+      "fast_guest_reads": false,
+      "write_tracking_or_vertex_reuse_cache": false,
+      "phases": [
+        {
+          "phase": "idle",
+          "seconds": 10.000323199958075,
+          "presentations": 300,
+          "presentations_per_second": 29.999030431462227,
+          "p95_observed_present_interval_ms": 35.16100003616884,
+          "max_observed_present_interval_ms": 45.16340000554919,
+          "observer_max_gap_ms": 3.855800023302436
+        },
+        {
+          "phase": "forward",
+          "seconds": 10.000177300011273,
+          "presentations": 295,
+          "presentations_per_second": 29.49947697423999,
+          "p95_observed_present_interval_ms": 35.184300038963556,
+          "max_observed_present_interval_ms": 87.72830001544207,
+          "observer_max_gap_ms": 3.696999978274107
+        },
+        {
+          "phase": "back",
+          "seconds": 10.001924799988046,
+          "presentations": 208,
+          "presentations_per_second": 20.795997186486403,
+          "p95_observed_present_interval_ms": 67.70310003776103,
+          "max_observed_present_interval_ms": 127.75300000794232,
+          "observer_max_gap_ms": 14.219500008039176
+        }
+      ],
+      "counter_scope": "Observed completed presentations; not unique animation updates. Read-only observer; no GPU timestamps, CPU sampler or concurrent compilation."
+    },
+    "limits": [
+      "No sustained game FPS gain established",
+      "No new visual fidelity or screenshot claim",
+      "Does not bypass guest-memory validation, retain decoded vertices or change GPU allocations",
+      "Mac and Linux builds not tested for this patch"
+    ]
+  },
+  "vulkan_batch_lifetimes_2026_10_19": {
+    "sdk_patch": 102,
+    "windows_checks": {
+      "passed": 89,
+      "configurations": [
+        "Debug",
+        "Release"
+      ],
+      "debug_seconds": 24.42,
+      "release_seconds": 21.4
+    },
+    "recording_api_tests": [
+      "Deferred image is not destroyed before successful spare-slot wait",
+      "Failed wait leaves pending ownership intact and suppresses arena reset",
+      "Failed deferred-list flush retains incoming image",
+      "Skipped acquisition waits for device idle; failed idle suppresses retirement"
+    ],
+    "negative_controls": [
+      "Removing spare-slot wait fails destruction-order assertion",
+      "Removing skipped-presentation drain fails the presentation regression"
+    ],
+    "patch_application": {
+      "clean_prefix": 0,
+      "upgrade_prefix": 101,
+      "upgrade_files_changed": 1,
+      "repeat_files_changed": 0
+    },
+    "native_census": {
+      "probe": "20261019-072942",
+      "exe_sha256": "c825c51e648597ac57d796ac36dbc2ef041e8a22c1f46fb48ca54f1e12c1e6a0",
+      "scope": "Startup, Continue, short movement and additional idle; cumulative totals, not per-frame rates or peak allocation",
+      "hidden": true,
+      "muted": true,
+      "counters": {
+        "memory_allocations": 833,
+        "allocated_bytes_cumulative": 1355418768,
+        "memory_frees": 233,
+        "texture_releases": 156,
+        "closed_release_with_spare_pending": 0,
+        "deferred_list_full": 0,
+        "texture_create_calls": 708,
+        "upload_calls": 2550,
+        "upload_bytes": 626451828,
+        "wait_failures": 0
+      },
+      "corrected_closed_release_path_seen": false,
+      "skipped_acquisition_path_independently_exercised": false
+    },
+    "production_run": {
+      "probe": "20261019-073204",
+      "exe_sha256": "f638a61a1340080e40bc35c92ec4a685b3c1795f6186d930c260131dc36c5f13",
+      "hidden": true,
+      "muted": true,
+      "save_reload_verified": true,
+      "short_movement_verified": true,
+      "phases": [
+        {
+          "phase": "idle",
+          "seconds": 10.002343000029214,
+          "presentations": 300,
+          "presentations_per_second": 29.99297264642132,
+          "p95_observed_present_interval_ms": 35.1595000247471,
+          "max_observed_present_interval_ms": 42.64610004611313,
+          "observer_max_gap_ms": 3.9250999689102173
+        },
+        {
+          "phase": "forward",
+          "seconds": 10.000421199947596,
+          "presentations": 287,
+          "presentations_per_second": 28.69879120706475,
+          "p95_observed_present_interval_ms": 39.68620003433898,
+          "max_observed_present_interval_ms": 92.9731999640353,
+          "observer_max_gap_ms": 3.356600005645305
+        },
+        {
+          "phase": "back",
+          "seconds": 10.000019599974621,
+          "presentations": 215,
+          "presentations_per_second": 21.499957860137158,
+          "p95_observed_present_interval_ms": 67.27070000488311,
+          "max_observed_present_interval_ms": 126.3471000129357,
+          "observer_max_gap_ms": 4.995599971152842
+        }
+      ],
+      "counter_scope": "Observed completed presentations, not unique animation updates; no concurrent compilation or host CPU/GPU sampler"
+    },
+    "limits": [
+      "No FPS or flicker improvement established",
+      "Corrected cases demonstrated with recording API, not independently triggered during native town run",
+      "Not a complete device-loss recovery implementation",
+      "Further pooling and GPU-lifetime audit remain; allocation totals include loading"
+    ]
+  },
+  "npc_visibility_and_geometry_2026_10_19": {
+    "base_sdk_patches": 102,
+    "private_census_exe_sha256": "bb3fd2bfb978432e3e34c1cacf12ee637ab42dc950b1a69a5cb132c480454203",
+    "hidden": true,
+    "muted": true,
+    "saved_town_camera_comparison": {
+      "probe": "20261019-075033",
+      "left_stick_movement": false,
+      "gpu_readback": "One inspected frame before each timing window; no readback during timing",
+      "timing_seconds_per_view": 12,
+      "cpu_sampling": "Separate eight-second instruction-pointer/CPU-time sample after each timing window",
+      "views": [
+        {
+          "label": "save-view-a",
+          "view": "Logic Stone facing, initial",
+          "seconds": 12.000762700045016,
+          "presentations_per_second": 29.998093371069626,
+          "process_cpu_ms_per_present": 138.10763888888889,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 1629.293059125964,
+            "vertices": 262148.177377892,
+            "indices": 489040.66580976866,
+            "vertex_upload_bytes": 12100712.143958868,
+            "index_upload_bytes": 1956162.6632390746,
+            "blended_draws": 1514.1645244215938,
+            "alpha_test_draws": 1567.1362467866325,
+            "depth_write_draws": 1180.5938303341902,
+            "constant_bytes": 13562824.267352184
+          },
+          "geometry_worker_percent_of_one_core": 62.28900235080908,
+          "renderer_percent_of_one_core": 50.96372919611652
+        },
+        {
+          "label": "save-view-b",
+          "view": "NPC group visible",
+          "seconds": 12.000548499985598,
+          "presentations_per_second": 26.665447833520613,
+          "process_cpu_ms_per_present": 144.091796875,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 1517.3826086956522,
+            "vertices": 198819.0,
+            "indices": 369259.3217391304,
+            "vertex_upload_bytes": 10686351.165217392,
+            "index_upload_bytes": 1477037.2869565217,
+            "blended_draws": 1370.3652173913044,
+            "alpha_test_draws": 1455.3130434782609,
+            "depth_write_draws": 1173.9565217391305,
+            "constant_bytes": 12698470.214492753
+          },
+          "geometry_worker_percent_of_one_core": 75.37656350195267,
+          "renderer_percent_of_one_core": 52.72453923711716
+        },
+        {
+          "label": "save-view-a2",
+          "view": "Logic Stone at another angle",
+          "seconds": 12.000180699978955,
+          "presentations_per_second": 25.832944332291902,
+          "process_cpu_ms_per_present": 156.60282258064515,
+          "resource_delta": {
+            "memory_allocations": 1,
+            "allocated_bytes": 8192,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 1,
+            "uploads": 1,
+            "upload_bytes": 8192,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 1761.4660766961651,
+            "vertices": 280945.3657817109,
+            "indices": 525599.3539823008,
+            "vertex_upload_bytes": 13039595.563421829,
+            "index_upload_bytes": 2102397.4159292034,
+            "blended_draws": 1615.5870206489676,
+            "alpha_test_draws": 1699.5722713864307,
+            "depth_write_draws": 1316.3923303834808,
+            "constant_bytes": 14665157.050147492
+          },
+          "geometry_worker_percent_of_one_core": 65.03284942415634,
+          "renderer_percent_of_one_core": 54.29168810785424
+        },
+        {
+          "label": "save-view-a3",
+          "view": "Stone plus NPCs down the steps",
+          "seconds": 12.001419400039595,
+          "presentations_per_second": 23.247250237674347,
+          "process_cpu_ms_per_present": 174.11514336917563,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 2028.3145695364237,
+            "vertices": 267134.0960264901,
+            "indices": 490808.0165562914,
+            "vertex_upload_bytes": 12547244.609271523,
+            "index_upload_bytes": 1963232.0662251655,
+            "blended_draws": 1809.7649006622516,
+            "alpha_test_draws": 1966.3145695364237,
+            "depth_write_draws": 1580.0165562913908,
+            "constant_bytes": 16894901.61589404
+          },
+          "geometry_worker_percent_of_one_core": 74.78951177299994,
+          "renderer_percent_of_one_core": 52.72367670681458
+        },
+        {
+          "label": "save-view-a4",
+          "view": "Returned near initial stone-facing angle",
+          "seconds": 12.001887600054033,
+          "presentations_per_second": 29.911961514985673,
+          "process_cpu_ms_per_present": 137.2301532033426,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 1643.613810741688,
+            "vertices": 261370.61125319693,
+            "indices": 487461.2762148338,
+            "vertex_upload_bytes": 12052923.948849104,
+            "index_upload_bytes": 1949845.104859335,
+            "blended_draws": 1528.7877237851662,
+            "alpha_test_draws": 1581.4884910485935,
+            "depth_write_draws": 1194.1406649616367,
+            "constant_bytes": 13682055.120204603
+          },
+          "geometry_worker_percent_of_one_core": 67.37256934342399,
+          "renderer_percent_of_one_core": 52.33579299721052
+        },
+        {
+          "label": "save-view-b2",
+          "view": "NPCs visible at another angle",
+          "seconds": 12.000472499988973,
+          "presentations_per_second": 28.9155281177736,
+          "process_cpu_ms_per_present": 131.30403458213257,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_present_callback": {
+            "draws": 1473.077747989276,
+            "vertices": 183741.36997319036,
+            "indices": 338058.32975871314,
+            "vertex_upload_bytes": 9808656.72922252,
+            "index_upload_bytes": 1352233.3190348526,
+            "blended_draws": 1331.6675603217159,
+            "alpha_test_draws": 1411.034852546917,
+            "depth_write_draws": 1134.2520107238606,
+            "constant_bytes": 12330969.522788204
+          },
+          "geometry_worker_percent_of_one_core": 72.05368971407968,
+          "renderer_percent_of_one_core": 52.72221198591197
+        }
+      ]
+    },
+    "allocation_route": {
+      "probe": "20261019-073858",
+      "census_exe_sha256": "c825c51e648597ac57d796ac36dbc2ef041e8a22c1f46fb48ca54f1e12c1e6a0",
+      "scope": "After Continue and warm-up; short movement/camera route. Counter windows include observer setup/teardown and are not exact ten-second rates.",
+      "phases": [
+        {
+          "phase": "idle",
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes_cumulative": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_create_calls": 0,
+            "upload_calls": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          }
+        },
+        {
+          "phase": "forward",
+          "resource_delta": {
+            "memory_allocations": 20,
+            "allocated_bytes_cumulative": 718848,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_create_calls": 20,
+            "upload_calls": 88,
+            "upload_bytes": 676224,
+            "wait_failures": 0
+          }
+        },
+        {
+          "phase": "back",
+          "resource_delta": {
+            "memory_allocations": 168,
+            "allocated_bytes_cumulative": 4269056,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_create_calls": 168,
+            "upload_calls": 668,
+            "upload_bytes": 4007920,
+            "wait_failures": 0
+          }
+        },
+        {
+          "phase": "camera",
+          "resource_delta": {
+            "memory_allocations": 10,
+            "allocated_bytes_cumulative": 540160,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_create_calls": 10,
+            "upload_calls": 67,
+            "upload_bytes": 515096,
+            "wait_failures": 0
+          }
+        },
+        {
+          "phase": "idle_after",
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes_cumulative": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_create_calls": 0,
+            "upload_calls": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          }
+        }
+      ]
+    },
+    "private_spu_local_register_recheck": {
+      "base_sdk_patches": 102,
+      "verification_probe": "20261019-080559",
+      "verification_exe_sha256": "4b8474b323a4b77f8fe78aa094aae835f87af5543374e18949a1cfe4a55789ca",
+      "actual_context_comparisons": 226404,
+      "mismatches": 0,
+      "sampling": "One in 256 geometry-kernel calls; complete context, local store and continuation",
+      "synthetic_cases": 1536,
+      "synthetic_original_cycles": 58302654,
+      "synthetic_local_cycles": 39144648,
+      "synthetic_benchmark_scope": "100,000 zero-state calls; not native-game work or FPS",
+      "performance_probe": "20261019-080854",
+      "performance_exe_sha256": "376481bb87aaf97eb53da435953a6e7ab4bc1a96859f94a70a77d22f44523bb5",
+      "one_process_modes": "1 local, 0 original; 1,0,0,1,0,1, without input; no verification/CPU sampler during timing",
+      "phases": [
+        {
+          "phase": 0,
+          "mode": 1,
+          "seconds": 12.002028400020208,
+          "frames": 348,
+          "presentations_per_second": 28.995098861740242,
+          "process_cpu_ms_per_present": 131.7798132183908,
+          "p95_ms": 47.253800032194704,
+          "max_ms": 52.42190003627911,
+          "render_delta": {
+            "draws": 582158,
+            "vertices": 72616622,
+            "indices": 133198662,
+            "vertex_upload_bytes": 3877902560,
+            "index_upload_bytes": 532794648,
+            "blended_draws": 523082,
+            "alpha_test_draws": 558584,
+            "depth_write_draws": 449292,
+            "constant_bytes": 4871355424,
+            "present_callbacks": 380
+          },
+          "geometry_worker_cpu_ms_per_present": 24.604885057471265
+        },
+        {
+          "phase": 1,
+          "mode": 0,
+          "seconds": 12.00196770002367,
+          "frames": 311,
+          "presentations_per_second": 25.91241767792682,
+          "process_cpu_ms_per_present": 147.85972668810288,
+          "p95_ms": 50.1211000373587,
+          "max_ms": 57.2764000389725,
+          "render_delta": {
+            "draws": 539545,
+            "vertices": 64104131,
+            "indices": 117337587,
+            "vertex_upload_bytes": 3452426928,
+            "index_upload_bytes": 469350348,
+            "blended_draws": 491165,
+            "alpha_test_draws": 518332,
+            "depth_write_draws": 399361,
+            "constant_bytes": 4516201040,
+            "present_callbacks": 342
+          },
+          "geometry_worker_cpu_ms_per_present": 28.084807073954984
+        },
+        {
+          "phase": 2,
+          "mode": 0,
+          "seconds": 12.001375799998641,
+          "frames": 325,
+          "presentations_per_second": 27.080228585129117,
+          "process_cpu_ms_per_present": 143.94230769230768,
+          "p95_ms": 49.86919998191297,
+          "max_ms": 58.152199955657125,
+          "render_delta": {
+            "draws": 543832,
+            "vertices": 65729508,
+            "indices": 120389349,
+            "vertex_upload_bytes": 3538758256,
+            "index_upload_bytes": 481557396,
+            "blended_draws": 494374,
+            "alpha_test_draws": 521699,
+            "depth_write_draws": 408913,
+            "constant_bytes": 4551945280,
+            "present_callbacks": 356
+          },
+          "geometry_worker_cpu_ms_per_present": 27.01923076923077
+        },
+        {
+          "phase": 3,
+          "mode": 1,
+          "seconds": 12.001695699989796,
+          "frames": 303,
+          "presentations_per_second": 25.2464324687267,
+          "process_cpu_ms_per_present": 151.96988448844886,
+          "p95_ms": 50.62019999604672,
+          "max_ms": 57.269100041594356,
+          "render_delta": {
+            "draws": 541774,
+            "vertices": 67382721,
+            "indices": 122996199,
+            "vertex_upload_bytes": 3578561008,
+            "index_upload_bytes": 491984796,
+            "blended_draws": 483736,
+            "alpha_test_draws": 521169,
+            "depth_write_draws": 425363,
+            "constant_bytes": 4532525584,
+            "present_callbacks": 332
+          },
+          "geometry_worker_cpu_ms_per_present": 29.702970297029704
+        },
+        {
+          "phase": 4,
+          "mode": 0,
+          "seconds": 12.001038999995217,
+          "frames": 328,
+          "presentations_per_second": 27.330966927124454,
+          "process_cpu_ms_per_present": 140.00571646341464,
+          "p95_ms": 50.10009999386966,
+          "max_ms": 51.01159994956106,
+          "render_delta": {
+            "draws": 542841,
+            "vertices": 67167711,
+            "indices": 123227946,
+            "vertex_upload_bytes": 3596316032,
+            "index_upload_bytes": 492911784,
+            "blended_draws": 489347,
+            "alpha_test_draws": 520666,
+            "depth_write_draws": 417352,
+            "constant_bytes": 4542727360,
+            "present_callbacks": 357
+          },
+          "geometry_worker_cpu_ms_per_present": 27.534298780487806
+        },
+        {
+          "phase": 5,
+          "mode": 1,
+          "seconds": 12.001496000040788,
+          "frames": 358,
+          "presentations_per_second": 29.829614574614972,
+          "process_cpu_ms_per_present": 129.84462290502793,
+          "p95_ms": 35.19819997018203,
+          "max_ms": 50.25899998145178,
+          "render_delta": {
+            "draws": 576922,
+            "vertices": 71783434,
+            "indices": 131614002,
+            "vertex_upload_bytes": 3846119936,
+            "index_upload_bytes": 526456008,
+            "blended_draws": 521452,
+            "alpha_test_draws": 552635,
+            "depth_write_draws": 438924,
+            "constant_bytes": 4828666240,
+            "present_callbacks": 392
+          },
+          "geometry_worker_cpu_ms_per_present": 24.13582402234637
+        }
+      ],
+      "means": {
+        "0": {
+          "presentations_per_second": 26.77453773006013,
+          "process_cpu_ms_per_present": 143.93591694794173,
+          "geometry_worker_cpu_ms_per_present": 27.546112207891188
+        },
+        "1": {
+          "presentations_per_second": 28.023715301693972,
+          "process_cpu_ms_per_present": 137.8647735372892,
+          "geometry_worker_cpu_ms_per_present": 26.14789312561578
+        }
+      },
+      "sustained_fps_gain_verified": false,
+      "promoted_to_public_runtime": false
+    },
+    "findings": [
+      "Camera direction changes ongoing geometry workload after texture streaming stops",
+      "One NPC-facing sample uses fewer submitted vertices than the stone-facing sample but more geometry-worker CPU",
+      "Texture allocation bursts can contribute to traversal hitches; persistent slower idle views can have no texture allocations or image uploads"
+    ],
+    "limits": [
+      "NPCs, background geometry, shadows and camera collision vary together; NPC-only causality and fade cost are unproven",
+      "Timed camera pulses do not reproduce exact angles; autonomous NPC positions differ",
+      "Present callbacks normalize draw counters across a slightly wider counter window; presentation rates do not establish unique animation updates",
+      "CPU samples are separate from timing windows; percentages are not normalized costs for identical game work",
+      "All GPU vertex/index/constant uploads continue even when image-upload counters are zero",
+      "Skinning-local candidate means improve but one local phase is worse and carries more geometry; no consistent end-to-end win established"
+    ]
+  },
+  "vulkan_constant_upload_reuse_2026_10_19": {
+    "sdk_patch": 103,
+    "base_comparison_sdk_patches": 102,
+    "private_comparison_exe_sha256": "3f3303ce602d4187906805ea3bb03e95bd529272f1ffe7181aa76bb892287b35",
+    "regular_release_exe_sha256": "cbc3cfc370ccef8e0d2d136d2ad1b1a8b715017f40eaabc3728bb4c7548d3c33",
+    "hidden": true,
+    "core_audio_mute_verified": true,
+    "verification": {
+      "probe": "20261019-082711",
+      "checked_cached_hits_at_snapshot": 6159744,
+      "byte_mismatches": 0,
+      "mode": "Every reused mapped uniform block compared against the producer CPU shadow",
+      "timing_eligible": false,
+      "reason": "Reading write-combined mapped GPU memory makes this verification deliberately expensive"
+    },
+    "comparison": {
+      "probe": "20261019-083250",
+      "same_process": true,
+      "input_during_timing": false,
+      "view": "Saved town, camera turned toward NPCs; autonomous characters and submitted geometry vary",
+      "mode_0": "Original shadow memcpy and per-draw uniform uploads",
+      "mode_1": "Exact producer-shadow comparison and reuse of immutable uniform offsets",
+      "sampling": "Six 12-second windows in order 1,0,0,1,0,1; two-second settling between windows",
+      "gpu_readback_during_timing": false,
+      "cpu_ip_sampling_during_timing": false,
+      "private_record_sha256": "1ff27601e45bf3885594d3058fd632ffe4cd6fad894a561bf50dcb6dd35271f8",
+      "samples": [
+        {
+          "phase": 0,
+          "mode": 1,
+          "seconds": 12.000992199988104,
+          "frames": 354,
+          "presentations_per_second": 29.497561043356974,
+          "process_cpu_ms_per_present": 127.69244350282486,
+          "p50_ms": 32.65459998510778,
+          "p95_ms": 37.56929998053238,
+          "max_ms": 50.314399995841086,
+          "over_40ms": 13,
+          "observer_max_gap_ms": 3.677800006698817,
+          "clock_deltas": [
+            11.949300836771727,
+            11.949300836771727,
+            358.47902524471283
+          ],
+          "constant_delta": {
+            "requests": 1158348,
+            "reuse_hits": 676162,
+            "uploaded_bytes": 2734514448,
+            "skipped_bytes": 2110997664,
+            "shadow_copies": 479781,
+            "shadow_skips": 678567,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1463.7727272727273,
+            "vertices": 193010.18686868687,
+            "indices": 360211.24242424243,
+            "vertex_upload_bytes": 10264988.808080807,
+            "index_upload_bytes": 1440844.9696969697,
+            "blended_draws": 1317.6742424242425,
+            "alpha_test_draws": 1401.828282828283,
+            "depth_write_draws": 1112.3762626262626,
+            "constant_bytes": 12246332.121212121
+          }
+        },
+        {
+          "phase": 1,
+          "mode": 0,
+          "seconds": 12.001538500015158,
+          "frames": 290,
+          "presentations_per_second": 24.163568695766273,
+          "process_cpu_ms_per_present": 154.20258620689654,
+          "p50_ms": 37.47979999752715,
+          "p95_ms": 50.54389999713749,
+          "max_ms": 52.640699956100434,
+          "over_40ms": 141,
+          "observer_max_gap_ms": 10.608000040519983,
+          "clock_deltas": [
+            10.388461273163557,
+            10.388461273163557,
+            311.6538378596306
+          ],
+          "constant_delta": {
+            "requests": 1055626,
+            "reuse_hits": 0,
+            "uploaded_bytes": 4414895856,
+            "skipped_bytes": 0,
+            "shadow_copies": 1055626,
+            "shadow_skips": 0,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1619.726153846154,
+            "vertices": 211633.95384615383,
+            "indices": 391028.53846153844,
+            "vertex_upload_bytes": 11248745.55076923,
+            "index_upload_bytes": 1564114.1538461538,
+            "blended_draws": 1444.5046153846154,
+            "alpha_test_draws": 1557.84,
+            "depth_write_draws": 1277.3815384615384,
+            "constant_bytes": 13548306.953846155
+          }
+        },
+        {
+          "phase": 2,
+          "mode": 0,
+          "seconds": 12.00052709999727,
+          "frames": 307,
+          "presentations_per_second": 25.582209634780945,
+          "process_cpu_ms_per_present": 146.68159609120522,
+          "p50_ms": 35.08840000722557,
+          "p95_ms": 50.19519996130839,
+          "max_ms": 55.138600000645965,
+          "over_40ms": 107,
+          "observer_max_gap_ms": 11.244499997701496,
+          "clock_deltas": [
+            11.372950408607721,
+            11.372950408607721,
+            341.1885120868683
+          ],
+          "constant_delta": {
+            "requests": 1074744,
+            "reuse_hits": 0,
+            "uploaded_bytes": 4496806848,
+            "skipped_bytes": 0,
+            "shadow_copies": 1074744,
+            "shadow_skips": 0,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1546.6195965417867,
+            "vertices": 201417.49855907782,
+            "indices": 372903.64841498557,
+            "vertex_upload_bytes": 10824405.62536023,
+            "index_upload_bytes": 1491614.5936599423,
+            "blended_draws": 1398.6340057636887,
+            "alpha_test_draws": 1484.671469740634,
+            "depth_write_draws": 1202.4668587896253,
+            "constant_bytes": 12942204.587896254
+          }
+        },
+        {
+          "phase": 3,
+          "mode": 1,
+          "seconds": 12.001893100037705,
+          "frames": 350,
+          "presentations_per_second": 29.16206610762934,
+          "process_cpu_ms_per_present": 131.42857142857142,
+          "p50_ms": 32.651100016664714,
+          "p95_ms": 45.13569996925071,
+          "max_ms": 50.20229995716363,
+          "over_40ms": 23,
+          "observer_max_gap_ms": 3.525200008880347,
+          "clock_deltas": [
+            11.995098993182182,
+            11.995098993182182,
+            359.85296964645386
+          ],
+          "constant_delta": {
+            "requests": 1106982,
+            "reuse_hits": 644272,
+            "uploaded_bytes": 2605503936,
+            "skipped_bytes": 2026237360,
+            "shadow_copies": 460139,
+            "shadow_skips": 646843,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1416.8871794871795,
+            "vertices": 187996.53076923077,
+            "indices": 350886.08461538464,
+            "vertex_upload_bytes": 10029573.948717948,
+            "index_upload_bytes": 1403544.3384615385,
+            "blended_draws": 1280.1410256410256,
+            "alpha_test_draws": 1354.8358974358973,
+            "depth_write_draws": 1074.3794871794871,
+            "constant_bytes": 11856986.912820512
+          }
+        },
+        {
+          "phase": 4,
+          "mode": 0,
+          "seconds": 12.001404199982062,
+          "frames": 308,
+          "presentations_per_second": 25.663663590337233,
+          "process_cpu_ms_per_present": 147.4228896103896,
+          "p50_ms": 35.104300011880696,
+          "p95_ms": 50.22049997933209,
+          "max_ms": 66.23900000704452,
+          "over_40ms": 107,
+          "observer_max_gap_ms": 4.982299986295402,
+          "clock_deltas": [
+            11.199825439602137,
+            11.199825439602137,
+            335.9947630763054
+          ],
+          "constant_delta": {
+            "requests": 1073898,
+            "reuse_hits": 0,
+            "uploaded_bytes": 4491663312,
+            "skipped_bytes": 0,
+            "shadow_copies": 1073898,
+            "shadow_skips": 0,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1538.8771428571429,
+            "vertices": 203262.00857142857,
+            "indices": 377181.0685714286,
+            "vertex_upload_bytes": 10786338.651428571,
+            "index_upload_bytes": 1508724.2742857144,
+            "blended_draws": 1375.2828571428572,
+            "alpha_test_draws": 1475.5085714285715,
+            "depth_write_draws": 1192.7542857142857,
+            "constant_bytes": 12872958.08
+          }
+        },
+        {
+          "phase": 5,
+          "mode": 1,
+          "seconds": 12.002396799973212,
+          "frames": 325,
+          "presentations_per_second": 27.077924969179936,
+          "process_cpu_ms_per_present": 141.0096153846154,
+          "p50_ms": 34.87925001536496,
+          "p95_ms": 50.159099977463484,
+          "max_ms": 55.30070001259446,
+          "over_40ms": 70,
+          "observer_max_gap_ms": 7.6642000349238515,
+          "clock_deltas": [
+            11.952274892479181,
+            11.952274892479181,
+            358.5682462453842
+          ],
+          "constant_delta": {
+            "requests": 1098184,
+            "reuse_hits": 645580,
+            "uploaded_bytes": 2556195360,
+            "skipped_bytes": 2038337008,
+            "shadow_copies": 450315,
+            "shadow_skips": 647869,
+            "checks": 0,
+            "mismatches": 0
+          },
+          "render_per_callback": {
+            "draws": 1509.5399449035813,
+            "vertices": 198749.8870523416,
+            "indices": 368811.4214876033,
+            "vertex_upload_bytes": 10627617.542699724,
+            "index_upload_bytes": 1475245.685950413,
+            "blended_draws": 1359.374655647383,
+            "alpha_test_draws": 1447.595041322314,
+            "depth_write_draws": 1166.8677685950413,
+            "constant_bytes": 12630969.300275482
+          }
+        }
+      ],
+      "means": {
+        "0": {
+          "presentations_per_second": 25.136480640294817,
+          "process_cpu_ms_per_present": 149.4356906361638,
+          "skipped_uniform_upload_fraction": 0.0
+        },
+        "1": {
+          "presentations_per_second": 28.579184040055416,
+          "process_cpu_ms_per_present": 133.3768767720039,
+          "skipped_uniform_upload_fraction": 0.4388619987757835
+        }
+      }
+    },
+    "regression": {
+      "name": "wkc2_vk_constant_reuse",
+      "windows_checks": 90,
+      "debug_all_pass": true,
+      "release_all_pass": true,
+      "debug_suite_seconds": 23.88,
+      "release_suite_seconds": 20.54,
+      "changing_draw_pairs": 10000,
+      "removing_batch_forget_fails": true,
+      "cases": [
+        "Immutable earlier draw ranges",
+        "Two delayed synthetic GPU arenas",
+        "Same-handle reset followed by larger VS over former PS range",
+        "Stage/size/content changes",
+        "Absent/disabled/failed bindings",
+        "Off/on transitions",
+        "Alignment/range/overflow guards"
+      ]
+    },
+    "patch_stack": [
+      {
+        "case": "clean",
+        "result": "SDK patch stack: 103 patches, prefix 0, 84 files updated"
+      },
+      {
+        "case": "upgrade102",
+        "result": "SDK patch stack: 103 patches, prefix 102, 2 files updated"
+      },
+      {
+        "case": "reapply",
+        "result": "SDK patch stack: 103 patches, prefix 103, 0 files updated"
+      }
+    ],
+    "regular_native": {
+      "probe": "20261019-084329",
+      "continue_reload": true,
+      "short_forward_back_route": true,
+      "automatic_gpu_readbacks": true,
+      "performance_comparison_eligible": false,
+      "inspected_frames": true,
+      "frame_sha256": {
+        "production-town.png": "f25339e117ab815a919397411e73659118c4db1c7e9857d5a28fb1f005c4e606",
+        "production-route-before.png": "77d662cd09213ee8b1a3487d2691344ec4fd81174fc89ffd996d659c29e520c1",
+        "production-route-after.png": "b71c4b8080ab16ef0b7e55f76ad577a59960b6d5c68803050214a57904c3d1a0"
+      }
+    },
+    "limits": [
+      "One saved town camera view and short native route; sustained smooth 30 FPS is not established",
+      "Presentations and sampled clocks do not prove distinct animation updates or RPCS3-equivalent pacing",
+      "Camera direction, autonomous NPC state and geometry load vary; this is not a fixed-work benchmark",
+      "Native verifier reads host-mapped Vulkan upload memory; it is not independent GPU shader-output verification",
+      "No new general image/allocation pool, internal-resolution scaling or scene MSAA",
+      "No claim of fixing foot or Logic Stone flicker; Mac and Linux native runs remain unverified"
+    ]
+  },
+  "spu_shufb_host_layout_2026_10_19": {
+    "sdk_patch": 104,
+    "source": "https://github.com/JonathanDC64/ps3recomp/commit/6a019d53d4ce195d1f469c75ad1c9564513b7f85",
+    "regression": {
+      "tests": [
+        "wkc2_spu_shufb_default",
+        "wkc2_spu_shufb_scalar"
+      ],
+      "synthetic_cases_per_test": 204352,
+      "oracle": "Numerical SPU-word bytes; independent of SPU_W and both helper implementations",
+      "removing_host_lane_xor_fails": true,
+      "debug_checks_passed": 92,
+      "release_checks_passed": 92,
+      "debug_seconds": 25.62,
+      "release_seconds": 22.38,
+      "test_temp_directories": "Separate private directories for each build; no shared temporary settings files"
+    },
+    "native_verifier": {
+      "probe": "20261019-091606",
+      "sampled_calls": 5351813,
+      "mismatches": 0,
+      "one_in": 1024,
+      "scope": "Image 19 only; actual helper operands compared to scalar reference during Continue and a short town route",
+      "exe_sha256": "6f1df077b0e893ec12ab517066bbb3b10a6c98184ef3f8e806aa9a17768a5f6b",
+      "timing_eligible": false
+    },
+    "fixed_work_benchmark": {
+      "operations_per_sample": 4000000,
+      "samples": [
+        {
+          "phase": 0,
+          "mode": 0,
+          "operations": 4000000,
+          "elapsed_ns": 4601900,
+          "ns_per_operation": 1.150475,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 1,
+          "mode": 1,
+          "operations": 4000000,
+          "elapsed_ns": 3299700,
+          "ns_per_operation": 0.824925,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 2,
+          "mode": 1,
+          "operations": 4000000,
+          "elapsed_ns": 3289200,
+          "ns_per_operation": 0.8223,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 3,
+          "mode": 0,
+          "operations": 4000000,
+          "elapsed_ns": 4588900,
+          "ns_per_operation": 1.147225,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 4,
+          "mode": 1,
+          "operations": 4000000,
+          "elapsed_ns": 3292900,
+          "ns_per_operation": 0.823225,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 5,
+          "mode": 0,
+          "operations": 4000000,
+          "elapsed_ns": 4678500,
+          "ns_per_operation": 1.169625,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 6,
+          "mode": 0,
+          "operations": 4000000,
+          "elapsed_ns": 4670200,
+          "ns_per_operation": 1.16755,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        },
+        {
+          "phase": 7,
+          "mode": 1,
+          "operations": 4000000,
+          "elapsed_ns": 3356200,
+          "ns_per_operation": 0.83905,
+          "checksum": "934180001dbe99807f64476c2edca400"
+        }
+      ],
+      "mean_elapsed_ns": {
+        "0": 4634875,
+        "1": 3309500
+      },
+      "elapsed_reduction_percent": 28.595701070686907,
+      "private_record_sha256": "b186a23b58ec2b39165cb8da2ce338da139fe3b3e2ed2256544369cde626bedf",
+      "scope": "Four independent dependent-value streams over synthetic operand/control arrays; one host and one compiler, not game frame time"
+    },
+    "capped_native_comparison": {
+      "base_sdk_patches": 103,
+      "order": [
+        "reference",
+        "candidate",
+        "candidate",
+        "reference"
+      ],
+      "private_record_sha256": "2a857ad766470eb35e72949d025bb045f2d65f9b07e73bbfe2c2fa183028e8b5",
+      "hidden": true,
+      "core_audio_mute_verified": true,
+      "camera_input": "Same saved position; right-stick pulse 1600 ms, then settle and inspect one GPU frame before timing",
+      "timing": "12 seconds per view, no input, GPU readback or instruction-pointer sampling during timing",
+      "difference": "Only image-19 SHUFB body; both builds use the same current-SDK render census object",
+      "shared_render_census_obj_sha256": "2f9872d11d03603195cc362188378b8a9d2a8597491ebbf4ee648fac80d042bb",
+      "samples": [
+        {
+          "variant": "reference",
+          "probe": "20261019-092543",
+          "exe_sha256": "fa9f9847f19298b45a9eb7b41ff36aaaae929f59da0235ca0f1aa0eeccc2df56",
+          "presentations_per_second": 28.91291425231609,
+          "process_cpu_ms_per_present": 128.5122478386167,
+          "seconds": 12.00155739998445,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_callback": {
+            "draws": 1448.920424403183,
+            "vertices": 184244.4403183024,
+            "indices": 338523.19893899205,
+            "vertex_upload_bytes": 9786666.73740053,
+            "index_upload_bytes": 1354092.7957559682,
+            "blended_draws": 1303.7135278514588,
+            "alpha_test_draws": 1386.8567639257294,
+            "depth_write_draws": 1102.6684350132625,
+            "constant_bytes": 12122963.734748011
+          },
+          "game_clock_deltas": [
+            12.005493592470884,
+            12.005493592470884,
+            360.16480779647827
+          ],
+          "inspected_view_png_sha256": "8f3141b96038b0ab649279449892e23cd1c4a65a9e5b689873a588a066babd91"
+        },
+        {
+          "variant": "candidate",
+          "probe": "20261019-092652",
+          "exe_sha256": "7344f1678203f5a2d85acb8a7e754728463d6eb34ef70e214032784e7dedc633",
+          "presentations_per_second": 29.91351228686355,
+          "process_cpu_ms_per_present": 127.65494428969359,
+          "seconds": 12.001265399972908,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_callback": {
+            "draws": 1424.70737913486,
+            "vertices": 191578.04325699745,
+            "indices": 357530.7404580153,
+            "vertex_upload_bytes": 10261509.781170484,
+            "index_upload_bytes": 1430122.9618320612,
+            "blended_draws": 1288.0966921119593,
+            "alpha_test_draws": 1362.7582697201017,
+            "depth_write_draws": 1081.2213740458014,
+            "constant_bytes": 11922641.302798983
+          },
+          "game_clock_deltas": [
+            11.977741584181786,
+            11.977741584181786,
+            359.3322474360466
+          ],
+          "inspected_view_png_sha256": "fa840f24743ec7f22b14ba15d30ee19f2f663bf1431c27875b6c6263da468838"
+        },
+        {
+          "variant": "candidate",
+          "probe": "20261019-092800",
+          "exe_sha256": "7344f1678203f5a2d85acb8a7e754728463d6eb34ef70e214032784e7dedc633",
+          "presentations_per_second": 29.915770689332305,
+          "process_cpu_ms_per_present": 130.00522284122562,
+          "seconds": 12.000359400000889,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_callback": {
+            "draws": 1420.3035714285713,
+            "vertices": 194439.7219387755,
+            "indices": 363296.762755102,
+            "vertex_upload_bytes": 10297425.265306123,
+            "index_upload_bytes": 1453187.051020408,
+            "blended_draws": 1283.1632653061224,
+            "alpha_test_draws": 1358.3979591836735,
+            "depth_write_draws": 1077.7244897959183,
+            "constant_bytes": 11883978.24489796
+          },
+          "game_clock_deltas": [
+            12.010590799152851,
+            12.010590799152851,
+            360.31772577762604
+          ],
+          "inspected_view_png_sha256": "9fe20f58b360e242c22bf8c2ac53b4628f81268b7735054aa0cbb5278e29f30b"
+        },
+        {
+          "variant": "reference",
+          "probe": "20261019-092909",
+          "exe_sha256": "fa9f9847f19298b45a9eb7b41ff36aaaae929f59da0235ca0f1aa0eeccc2df56",
+          "presentations_per_second": 29.91335999392081,
+          "process_cpu_ms_per_present": 127.78551532033426,
+          "seconds": 12.0013265000307,
+          "resource_delta": {
+            "memory_allocations": 0,
+            "allocated_bytes": 0,
+            "memory_frees": 0,
+            "texture_releases": 0,
+            "closed_release_with_spare_pending": 0,
+            "deferred_list_full": 0,
+            "texture_creates": 0,
+            "uploads": 0,
+            "upload_bytes": 0,
+            "wait_failures": 0
+          },
+          "render_per_callback": {
+            "draws": 1410.0613810741688,
+            "vertices": 186579.4347826087,
+            "indices": 347287.59590792836,
+            "vertex_upload_bytes": 9959473.759590793,
+            "index_upload_bytes": 1389150.3836317135,
+            "blended_draws": 1270.987212276215,
+            "alpha_test_draws": 1348.0613810741688,
+            "depth_write_draws": 1066.2557544757033,
+            "constant_bytes": 11798407.283887468
+          },
+          "game_clock_deltas": [
+            11.99428639933467,
+            11.99428639933467,
+            359.8285907506943
+          ],
+          "inspected_view_png_sha256": "e298edc044abcd78c337bd3ee9906125258c1856d170ae03cc20d4276d016c30"
+        }
+      ],
+      "means": {
+        "reference": {
+          "presentations_per_second": 29.41313712311845,
+          "process_cpu_ms_per_present": 128.14888157947547
+        },
+        "candidate": {
+          "presentations_per_second": 29.914641488097928,
+          "process_cpu_ms_per_present": 128.8300835654596
+        }
+      },
+      "consistent_game_fps_gain_verified": false,
+      "limits": [
+        "30 FPS cap obscures headroom",
+        "Camera angles and autonomous NPC/geometry workloads differ",
+        "Candidate process CPU per presentation is not lower in these live samples",
+        "Presentations do not identify unique animation states"
+      ]
+    },
+    "patch_stack": [
+      {
+        "case": "clean",
+        "result": "SDK patch stack: 104 patches, prefix 0, 84 files updated"
+      },
+      {
+        "case": "upgrade103",
+        "result": "SDK patch stack: 104 patches, prefix 103, 1 files updated"
+      },
+      {
+        "case": "reapply",
+        "result": "SDK patch stack: 104 patches, prefix 104, 0 files updated"
+      }
+    ],
+    "regular_native": {
+      "probe": "20261019-094217",
+      "exe_sha256": "6e2e0969bdab0ec9127681859b3855a093954fcf96ab1ed8615ae1a0a375b782",
+      "continue_reload": true,
+      "short_forward_back_movement": true,
+      "hidden": true,
+      "core_audio_mute_verified": true,
+      "inspected_gpu_readbacks": true,
+      "automatic_gpu_readbacks": true,
+      "timing_comparison_eligible": false,
+      "frame_sha256": {
+        "regular-town.png": "83fb427ed016a5b8cebc5d9cd5aecd0fb69ff2cfe0f77aaa647c6ae446b4b6e3",
+        "regular-moved.png": "2daa98b994d0ed46856b7688cd5575a309633d217dfe2015da9ddfff0e7b409d"
+      }
+    },
+    "limits": [
+      "Default optimized path is SSE4.1 only; other targets retain the portable helper",
+      "Native Mac/Linux, sustained traversal, unique-animation cadence and steady 30/60 FPS remain unverified"
+    ]
+  },
+  "unlocked_headroom_2026_10_19": {
+    "sdk_patches": 104,
+    "probe": "20261019-093938",
+    "exe_sha256": "c82d9d50518dfa1fa005dd948540146c00e99deb3edb8691a199d0f2311e06dc",
+    "mode": "Unlocked, VSync off, output 720p; current private render census on all current Release objects",
+    "hidden": true,
+    "core_audio_mute_verified": true,
+    "unique_animation_frames_counted": false,
+    "stationary_npc_view": {
+      "presentations_per_second": 32.660307704655416,
+      "process_cpu_ms_per_present": 121.57206632653062,
+      "seconds": 12.002336400037166,
+      "game_clock_rates": [
+        0.9977922973537365,
+        0.9977922973537365,
+        29.933768950408616
+      ],
+      "inspected_view_png_sha256": "313973b8b833b058bffa444737636f2a730b8dc4df1dc2ff99ef9a874c1d8866"
+    },
+    "short_movement_route": [
+      {
+        "phase": "idle",
+        "seconds": 10.001211700029671,
+        "presentations_per_second": 28.596534957774317,
+        "game_clock_rates": [
+          0.9999896847103479,
+          0.9999896847103479,
+          29.999690542800373
+        ]
+      },
+      {
+        "phase": "forward",
+        "seconds": 10.00069130002521,
+        "presentations_per_second": 33.0977119550891,
+        "game_clock_rates": [
+          0.9961044151201826,
+          0.9925834560194592,
+          29.77750368021127
+        ]
+      },
+      {
+        "phase": "back",
+        "seconds": 10.001022699987516,
+        "presentations_per_second": 40.09589939241919,
+        "game_clock_rates": [
+          1.003040278951805,
+          1.003040278951805,
+          30.09120834639094
+        ]
+      }
+    ],
+    "steady_60_fps_verified": false,
+    "limits": [
+      "One saved view and short route; no fixed-work comparison with the capped runs",
+      "Sampled clock rates do not establish correct animation, input or cutscene speed",
+      "No end-to-end 60+ FPS gameplay claim; current default remains 30 FPS"
+    ]
+  },
+  "exact_float_fork_review_2026_10_19": {
+    "sources": {
+      "math_commit": "517fc717f73030d62dbaa9a991c118c6bd3cd6a2",
+      "compare_commit": "ef060b373f4f7794caa9bab83528c36f88e5f452"
+    },
+    "scope": "Standalone exact-helper adaptation experiments; default host arithmetic and production FNMS unchanged",
+    "per_rounding_evidence": [
+      {
+        "configuration": "release-default",
+        "cases": [
+          {
+            "rounding": 0,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 0,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 1,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1024,
+              1077,
+              1636
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 1,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1024,
+              1077,
+              1636
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 2,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1647,
+              1644,
+              1113
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 2,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1647,
+              1644,
+              1113
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 3,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 3,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "exit_code": 0,
+        "flags": [
+          "/nologo",
+          "/w",
+          "/O2",
+          "/MD",
+          "/arch:AVX2"
+        ]
+      },
+      {
+        "configuration": "strict",
+        "cases": [
+          {
+            "rounding": 0,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 0,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 1,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1024,
+              1077,
+              1636
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 1,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1024,
+              1077,
+              1636
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 2,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1647,
+              1644,
+              1113
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 2,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              1647,
+              1644,
+              1113
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 3,
+            "ftz_daz": 0,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rounding": 3,
+            "ftz_daz": 1,
+            "raw_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "guarded_mismatches": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "exit_code": 0,
+        "flags": [
+          "/nologo",
+          "/w",
+          "/O2",
+          "/MD",
+          "/arch:AVX2",
+          "/fp:strict",
+          "/clang:-ffp-contract=off"
+        ]
+      }
+    ],
+    "fork_scalar_reference_mismatches": 0,
+    "sse2_comparison_mismatches": 0,
+    "native_game_tested": false,
+    "unconditional_fused_path_promoted": false,
+    "nearest_rounding_guard_promoted": false,
+    "finding": "Unconditional fused AVX2 adaptation differs under directed host rounding; a nearest-rounding guard passes this corpus but requires further integration and native validation"
+  },
+  "fps_overlay_gallery_2026_10_19": {
+    "sdk_patches": 104,
+    "private_capture_exe_sha256": "dfc289cd86c91040610b1b36f5680423f2592e9c709e1425c9906480353b1768",
+    "production_exe_sha256": "6e2e0969bdab0ec9127681859b3855a093954fcf96ab1ed8615ae1a0a375b782",
+    "capture_method": "Copy the actual swapchain after the existing counter glyph blit; write RGB only after completed submission fence",
+    "difference_from_production": "One backend object adds gated capture only; counter rendering and game pixels are unchanged",
+    "pixel_edits": false,
+    "desktop_capture": false,
+    "captures": [
+      {
+        "probe": "20261019-100123",
+        "frame_limit": 30,
+        "displayed_fps": 29.5,
+        "actual_counter_value": 29.494715770119797,
+        "png_sha256": "cc4c9aeb4ade90c20b3677ab98d5c1b89dd509c5a75b7199e56190d82a95a516",
+        "source_ppm_sha256": "ead028aec4c137d021665e11541cba82dc89dd9fb52bf4ccfd27be02c71c582a",
+        "width": 1280,
+        "height": 720,
+        "vk_format": 44,
+        "gpu_fence_completed": true,
+        "fps_counter_enabled": true,
+        "output_resolution": "720p",
+        "hidden": true,
+        "core_audio_mute_verified": true
+      },
+      {
+        "probe": "20261019-100215",
+        "frame_limit": 0,
+        "displayed_fps": 33.4,
+        "actual_counter_value": 33.35257250012573,
+        "png_sha256": "1f7faa73eaf387b5f29add68de88ba72801d2b86b76934ac0a81c34295ebe278",
+        "source_ppm_sha256": "ecb052082ac6e0ac82ffdf66341dbbb3b510f389ab2680d8a4a3617ec4ccc2ec",
+        "width": 1280,
+        "height": 720,
+        "vk_format": 44,
+        "gpu_fence_completed": true,
+        "fps_counter_enabled": true,
+        "output_resolution": "720p",
+        "hidden": true,
+        "core_audio_mute_verified": true
+      }
+    ],
+    "limits": [
+      "Counter is a recent presentation rate, not a unique-animation or scanout counter",
+      "Two different runs and camera views; these stills are not a controlled cap or optimization benchmark",
+      "Instant readings do not establish sustained 30/60 FPS gameplay"
+    ]
+  },
+  "lwmutex_fork_candidate_2026_10_19": {
+    "date": "2026-10-19",
+    "production_sdk_patches": 104,
+    "status": "Earlier private comparison, now promoted as SDK patch 0105; no consistent native FPS gain; desktop installation pending",
+    "fork_commit": "098690d409bfaea44051288a4f1d752a4354d918",
+    "candidate_executable_sha256": "9e905f541216c3fb4f51857677f5db386ba4d72c120bf15488bcb3722c6f3426",
+    "comparison": {
+      "same_executable_both_backends": true,
+      "backend_choice_immutable_per_process": true,
+      "order": [
+        "kernel",
+        "user",
+        "user",
+        "kernel"
+      ],
+      "hidden": true,
+      "core_audio_mute_verified": true,
+      "continue_from_verified_save": true,
+      "frame_limit": "Unlocked",
+      "vsync": "Off",
+      "output_resolution": "720p",
+      "cpu_ip_sampling_during_timing": false,
+      "automatic_readbacks_during_timing": false,
+      "npc_sample_seconds": 12,
+      "movement_sample_seconds": 10,
+      "private_overrides": [
+        "Guest lwmutex implementation",
+        "Current SDK 104 aggregate graphics counters and manual capture gate"
+      ]
+    },
+    "original_semaphore_census": {
+      "probe": "20261019-102451",
+      "executable_sha256": "52c69f82ec683b0b4673b3f8e28dd2ffc6a0fa63a0707b94428ec326632c55f4",
+      "phases": [
+        {
+          "phase": "idle",
+          "seconds": 12.000362100021448,
+          "delta": {
+            "lock_requests": 846894,
+            "try_requests": 0,
+            "unlock_requests": 846894,
+            "lock_zero_wait_calls": 846894,
+            "try_zero_wait_calls": 0,
+            "lock_uncontended_acquisitions": 844795,
+            "try_uncontended_acquisitions": 0,
+            "lock_recursive_acquisitions": 0,
+            "try_recursive_acquisitions": 0,
+            "recursive_unlocks": 0,
+            "contended_wait_calls": 2099,
+            "contended_acquisitions": 2099,
+            "contended_timeouts": 0,
+            "contended_wait_failures": 0,
+            "zero_wait_failures": 0,
+            "try_busy": 0,
+            "release_calls": 846894,
+            "release_success": 846894,
+            "release_failures": 0,
+            "lock_without_semaphore": 0,
+            "try_without_semaphore": 0,
+            "unlock_without_semaphore": 0,
+            "contended_wait_ns": 0,
+            "timed_wait_calls": 0
+          },
+          "guest_lwmutex_semaphore_calls": 1695887,
+          "guest_lwmutex_semaphore_calls_per_second": 141319.65234590456,
+          "lock_requests_per_second": 70572.37047859468
+        },
+        {
+          "phase": "forward",
+          "seconds": 10.00241489999462,
+          "delta": {
+            "lock_requests": 645265,
+            "try_requests": 0,
+            "unlock_requests": 645264,
+            "lock_zero_wait_calls": 645265,
+            "try_zero_wait_calls": 0,
+            "lock_uncontended_acquisitions": 644254,
+            "try_uncontended_acquisitions": 0,
+            "lock_recursive_acquisitions": 0,
+            "try_recursive_acquisitions": 0,
+            "recursive_unlocks": 0,
+            "contended_wait_calls": 1011,
+            "contended_acquisitions": 1011,
+            "contended_timeouts": 0,
+            "contended_wait_failures": 0,
+            "zero_wait_failures": 0,
+            "try_busy": 0,
+            "release_calls": 645264,
+            "release_success": 645264,
+            "release_failures": 0,
+            "lock_without_semaphore": 0,
+            "try_without_semaphore": 0,
+            "unlock_without_semaphore": 0,
+            "contended_wait_ns": 0,
+            "timed_wait_calls": 0
+          },
+          "guest_lwmutex_semaphore_calls": 1291540,
+          "guest_lwmutex_semaphore_calls_per_second": 129122.8181307191,
+          "lock_requests_per_second": 64510.9212576602
+        },
+        {
+          "phase": "back",
+          "seconds": 10.000468400015961,
+          "delta": {
+            "lock_requests": 588513,
+            "try_requests": 0,
+            "unlock_requests": 588514,
+            "lock_zero_wait_calls": 588513,
+            "try_zero_wait_calls": 0,
+            "lock_uncontended_acquisitions": 587449,
+            "try_uncontended_acquisitions": 0,
+            "lock_recursive_acquisitions": 0,
+            "try_recursive_acquisitions": 0,
+            "recursive_unlocks": 0,
+            "contended_wait_calls": 1064,
+            "contended_acquisitions": 1064,
+            "contended_timeouts": 0,
+            "contended_wait_failures": 0,
+            "zero_wait_failures": 0,
+            "try_busy": 0,
+            "release_calls": 588514,
+            "release_success": 588514,
+            "release_failures": 0,
+            "lock_without_semaphore": 0,
+            "try_without_semaphore": 0,
+            "unlock_without_semaphore": 0,
+            "contended_wait_ns": 0,
+            "timed_wait_calls": 0
+          },
+          "guest_lwmutex_semaphore_calls": 1178091,
+          "guest_lwmutex_semaphore_calls_per_second": 117803.58208002734,
+          "lock_requests_per_second": 58848.54353412693
+        }
+      ],
+      "added_qpc_timing": false,
+      "counts_include_internal_spu_mfc_host_locks": false
+    },
+    "synthetic_validation": {
+      "completed_runs": 6,
+      "backends": [
+        "user",
+        "kernel"
+      ],
+      "critical_section_updates_each_run": 24000,
+      "actual_project_lwcond_used": true,
+      "recursion_timeouts_cross_thread_release_recreate_and_spurious_wakes_passed": true,
+      "positive_control_passed": true,
+      "missing_notify_control_rejected": true,
+      "recreate_without_notify_control_rejected": true
+    },
+    "native_runs": [
+      {
+        "probe": "20261019-104106",
+        "backend": "kernel",
+        "observed_backend_verified": true,
+        "completed_presentations_per_second": 32.496798253005124,
+        "process_cpu_ms_per_presentation": 120.11217948717949,
+        "vertices_per_render_callback": 183541.85411764705,
+        "resource_delta": {
+          "memory_allocations": 0,
+          "allocated_bytes": 0,
+          "memory_frees": 0,
+          "texture_releases": 0,
+          "closed_release_with_spare_pending": 0,
+          "deferred_list_full": 0,
+          "texture_creates": 0,
+          "uploads": 0,
+          "upload_bytes": 0,
+          "wait_failures": 0
+        },
+        "sampled_game_clock_seconds_per_wall_second": [
+          0.9977891013464766,
+          0.9977891013464766
+        ],
+        "movement_phases": [
+          {
+            "phase": "idle",
+            "seconds": 10.000402799982112,
+            "completed_presentations_per_second": 27.798880261152807,
+            "resource_delta": {
+              "memory_allocations": 10,
+              "allocated_bytes_cumulative": 164352,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 10,
+              "upload_calls": 37,
+              "upload_bytes": 142808,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "forward",
+            "seconds": 10.000075499992818,
+            "completed_presentations_per_second": 33.199749341916316,
+            "resource_delta": {
+              "memory_allocations": 34,
+              "allocated_bytes_cumulative": 845824,
+              "memory_frees": 2,
+              "texture_releases": 2,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 33,
+              "upload_calls": 107,
+              "upload_bytes": 783616,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "back",
+            "seconds": 10.001225400017574,
+            "completed_presentations_per_second": 39.49516026299196,
+            "resource_delta": {
+              "memory_allocations": 0,
+              "allocated_bytes_cumulative": 0,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 0,
+              "upload_calls": 0,
+              "upload_bytes": 0,
+              "wait_failures": 0
+            }
+          }
+        ],
+        "manual_frame_before_timing_inspected": true
+      },
+      {
+        "probe": "20261019-104239",
+        "backend": "user",
+        "observed_backend_verified": true,
+        "completed_presentations_per_second": 31.083073271600103,
+        "process_cpu_ms_per_presentation": 126.96883378016086,
+        "vertices_per_render_callback": 182410.4411764706,
+        "resource_delta": {
+          "memory_allocations": 0,
+          "allocated_bytes": 0,
+          "memory_frees": 0,
+          "texture_releases": 0,
+          "closed_release_with_spare_pending": 0,
+          "deferred_list_full": 0,
+          "texture_creates": 0,
+          "uploads": 0,
+          "upload_bytes": 0,
+          "wait_failures": 0
+        },
+        "sampled_game_clock_seconds_per_wall_second": [
+          0.9993056069105426,
+          0.9993056069105426
+        ],
+        "movement_phases": [
+          {
+            "phase": "idle",
+            "seconds": 10.000000400003046,
+            "completed_presentations_per_second": 27.19999891199176,
+            "resource_delta": {
+              "memory_allocations": 10,
+              "allocated_bytes_cumulative": 164352,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 10,
+              "upload_calls": 37,
+              "upload_bytes": 142808,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "forward",
+            "seconds": 10.001627299992833,
+            "completed_presentations_per_second": 33.39456570234719,
+            "resource_delta": {
+              "memory_allocations": 33,
+              "allocated_bytes_cumulative": 799744,
+              "memory_frees": 2,
+              "texture_releases": 2,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 32,
+              "upload_calls": 98,
+              "upload_bytes": 739912,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "back",
+            "seconds": 10.00102780002635,
+            "completed_presentations_per_second": 39.49594060712033,
+            "resource_delta": {
+              "memory_allocations": 0,
+              "allocated_bytes_cumulative": 0,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 0,
+              "upload_calls": 0,
+              "upload_bytes": 0,
+              "wait_failures": 0
+            }
+          }
+        ],
+        "manual_frame_before_timing_inspected": true
+      },
+      {
+        "probe": "20261019-104413",
+        "backend": "user",
+        "observed_backend_verified": true,
+        "completed_presentations_per_second": 32.41343909841938,
+        "process_cpu_ms_per_presentation": 119.77827763496144,
+        "vertices_per_render_callback": 181632.6018957346,
+        "resource_delta": {
+          "memory_allocations": 0,
+          "allocated_bytes": 0,
+          "memory_frees": 0,
+          "texture_releases": 0,
+          "closed_release_with_spare_pending": 0,
+          "deferred_list_full": 0,
+          "texture_creates": 0,
+          "uploads": 0,
+          "upload_bytes": 0,
+          "wait_failures": 0
+        },
+        "sampled_game_clock_seconds_per_wall_second": [
+          1.0005324713192552,
+          1.0005324713192552
+        ],
+        "movement_phases": [
+          {
+            "phase": "idle",
+            "seconds": 10.000614100019448,
+            "completed_presentations_per_second": 27.49831132864783,
+            "resource_delta": {
+              "memory_allocations": 10,
+              "allocated_bytes_cumulative": 164352,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 10,
+              "upload_calls": 37,
+              "upload_bytes": 142808,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "forward",
+            "seconds": 10.001333999971393,
+            "completed_presentations_per_second": 33.19557171082874,
+            "resource_delta": {
+              "memory_allocations": 34,
+              "allocated_bytes_cumulative": 845824,
+              "memory_frees": 2,
+              "texture_releases": 2,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 33,
+              "upload_calls": 107,
+              "upload_bytes": 783616,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "back",
+            "seconds": 10.002042200008873,
+            "completed_presentations_per_second": 39.99183286785624,
+            "resource_delta": {
+              "memory_allocations": 0,
+              "allocated_bytes_cumulative": 0,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 0,
+              "upload_calls": 0,
+              "upload_bytes": 0,
+              "wait_failures": 0
+            }
+          }
+        ],
+        "manual_frame_before_timing_inspected": true
+      },
+      {
+        "probe": "20261019-104546",
+        "backend": "kernel",
+        "observed_backend_verified": true,
+        "completed_presentations_per_second": 31.993751620218504,
+        "process_cpu_ms_per_presentation": 124.67447916666667,
+        "vertices_per_render_callback": 183239.52997601917,
+        "resource_delta": {
+          "memory_allocations": 0,
+          "allocated_bytes": 0,
+          "memory_frees": 0,
+          "texture_releases": 0,
+          "closed_release_with_spare_pending": 0,
+          "deferred_list_full": 0,
+          "texture_creates": 0,
+          "uploads": 0,
+          "upload_bytes": 0,
+          "wait_failures": 0
+        },
+        "sampled_game_clock_seconds_per_wall_second": [
+          1.0012696195802924,
+          1.0012696195802924
+        ],
+        "movement_phases": [
+          {
+            "phase": "idle",
+            "seconds": 10.000100300007034,
+            "completed_presentations_per_second": 28.29971615382707,
+            "resource_delta": {
+              "memory_allocations": 0,
+              "allocated_bytes_cumulative": 0,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 0,
+              "upload_calls": 0,
+              "upload_bytes": 0,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "forward",
+            "seconds": 10.00131490000058,
+            "completed_presentations_per_second": 32.69570084229435,
+            "resource_delta": {
+              "memory_allocations": 34,
+              "allocated_bytes_cumulative": 845824,
+              "memory_frees": 2,
+              "texture_releases": 2,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 33,
+              "upload_calls": 107,
+              "upload_bytes": 783616,
+              "wait_failures": 0
+            }
+          },
+          {
+            "phase": "back",
+            "seconds": 10.001673199993093,
+            "completed_presentations_per_second": 39.393408694884386,
+            "resource_delta": {
+              "memory_allocations": 0,
+              "allocated_bytes_cumulative": 0,
+              "memory_frees": 0,
+              "texture_releases": 0,
+              "closed_release_with_spare_pending": 0,
+              "deferred_list_full": 0,
+              "texture_create_calls": 0,
+              "upload_calls": 0,
+              "upload_bytes": 0,
+              "wait_failures": 0
+            }
+          }
+        ],
+        "manual_frame_before_timing_inspected": true
+      }
+    ],
+    "means": {
+      "kernel": {
+        "completed_presentations_per_second": 32.245274936611814,
+        "process_cpu_ms_per_presentation": 122.39332932692308
+      },
+      "user": {
+        "completed_presentations_per_second": 31.748256185009744,
+        "process_cpu_ms_per_presentation": 123.37355570756115
+      }
+    },
+    "consistent_native_fps_or_cpu_gain_demonstrated": false,
+    "limits": [
+      "Camera angle and autonomous NPC work vary; these are not identical-input comparisons",
+      "Presentation counts and sampled clocks do not establish complete animation or cutscene fidelity",
+      "No production patch, full candidate regression suite, native Mac or Linux validation yet"
+    ],
+    "uncontended_primitive_benchmark": {
+      "rows": [
+        {
+          "phase": 0,
+          "backend": "user_token",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 38024,
+          "frequency": 10000000,
+          "elapsed_ns": 3802400.0,
+          "ns_per_lock_unlock_pair": 7.605
+        },
+        {
+          "phase": 1,
+          "backend": "kernel_semaphore",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 1010437,
+          "frequency": 10000000,
+          "elapsed_ns": 101043700.0,
+          "ns_per_lock_unlock_pair": 202.087
+        },
+        {
+          "phase": 2,
+          "backend": "kernel_semaphore",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 999920,
+          "frequency": 10000000,
+          "elapsed_ns": 99992000.0,
+          "ns_per_lock_unlock_pair": 199.984
+        },
+        {
+          "phase": 3,
+          "backend": "user_token",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 38735,
+          "frequency": 10000000,
+          "elapsed_ns": 3873500.0,
+          "ns_per_lock_unlock_pair": 7.747
+        },
+        {
+          "phase": 4,
+          "backend": "kernel_semaphore",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 1002730,
+          "frequency": 10000000,
+          "elapsed_ns": 100273000.0,
+          "ns_per_lock_unlock_pair": 200.546
+        },
+        {
+          "phase": 5,
+          "backend": "user_token",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 36218,
+          "frequency": 10000000,
+          "elapsed_ns": 3621800.0,
+          "ns_per_lock_unlock_pair": 7.244
+        },
+        {
+          "phase": 6,
+          "backend": "user_token",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 38421,
+          "frequency": 10000000,
+          "elapsed_ns": 3842100.0,
+          "ns_per_lock_unlock_pair": 7.684
+        },
+        {
+          "phase": 7,
+          "backend": "kernel_semaphore",
+          "pairs": 500000,
+          "completed": 500000,
+          "slow_acquisitions": 0,
+          "checksum_hex": "f91d04088d7246f6",
+          "ticks": 1021613,
+          "frequency": 10000000,
+          "elapsed_ns": 102161300.0,
+          "ns_per_lock_unlock_pair": 204.323
+        }
+      ],
+      "summary": {
+        "user_token": {
+          "mean_ns_per_pair": 7.57,
+          "median_ns_per_pair": 7.644500000000001
+        },
+        "kernel_semaphore": {
+          "mean_ns_per_pair": 201.735,
+          "median_ns_per_pair": 201.3165
+        }
+      },
+      "synthetic_uncontended_primitive_only": true,
+      "guest_lookup_vm_and_recursion_not_measured": true,
+      "native_game_performance_claim": false,
+      "helper_sha256": "3942b29a40139bebe783e35ec529f0a4c0d07f4a3bef9ae1320d5c2c9b5ca36b",
+      "source_sha256": "a0f5f6d1e44afa30f71f9964c69416c1c80a0aebe08a1192e11d6b8e90b45259",
+      "executable_sha256": "336adb159248bc1b153aed1dded68051d2da93afcafe5c8e2a9ff8e98b8931c8"
+    }
+  },
+  "remaining_fork_candidates_2026_10_19": {
+    "four_lane_exact_float": "Standalone compatibility tests only; guarded fused implementation not native-tested or promoted",
+    "cheaper_guest_lwmutex": "Promoted as patch 0105 after Debug/Release regression and regular native Continue checks; no consistent native FPS gain",
+    "clock_paced_audio": "Source reviewed; cadence, read lag and MMCSS not implemented or WKC-native-tested",
+    "sparse_texture_rehash": "Not implemented; sampled matching cannot prove unchanged texture contents",
+    "exact_texture_tracking": "Private verification and skip experiments exist; writer coverage, shared failure state, current SDK rebase and lifecycle work remain"
+  },
+  "ppu_local_fullstate_fixture_2026_10_19": {
+    "sdk_patch_count": 104,
+    "status": "Private synthetic validation; not production integration or native gameplay validation",
+    "lifter_sha256": "42e3917786ee8795475a28db2ebbf53eeac58874b795548d2561b0df21ad3c1f",
+    "runtime_context_header_sha256": "7e6021b0524bfab36dd357959e6d732c0cb75b3b6cf595014042ebd36fcbbad2",
+    "adapter_sha256": "2b106a12f0e8dc57b00ccf93a134cf71bd81eb60e2a44254b2e230eef9170cb3",
+    "screen_sha256": "15b01bff773024c6340b230b86d3de735ddfcf7115d0bb6c04fe8d7593f04425",
+    "synthetic_fixture_sha256": "0ea7cbf51c4870b91fbedd25d1eb3d2c31e08fb6a71c6edb85ae7ef1737e9e16",
+    "synthetic_harness_sha256": "990d076d8e1d49273d2ba3d45253978b98d918bac4f44c2fa4b67e0356020dd8",
+    "iterations": 32,
+    "scenarios_per_iteration": 3,
+    "records_each_variant": 96,
+    "bytes_compared_each_variant": 101400064,
+    "full_output_sha256": "cdedcc5c439ecde6e0479c5f5687bb3c675ab66a43133d763fdea482ba7eb969",
+    "complete_runtime_context_layout_compile_assertions_passed": true,
+    "plain_locals_verifier_byte_identical": true,
+    "coverage": {
+      "records": 96,
+      "context_bytes": 1104,
+      "complete_event_bytes_compared": 617728,
+      "totals": {
+        "reads": 1712,
+        "writes": 2256,
+        "mmio_reads": 64,
+        "mmio_writes": 32,
+        "direct_callbacks": 32,
+        "indirect_callbacks": 32,
+        "hle_callbacks": 32,
+        "syscalls": 32,
+        "tail_callbacks": 32,
+        "modeled_reservation_breaks": 32
+      }
+    },
+    "actual_verifier_comparisons": 256,
+    "verifier_mismatches": 0,
+    "negative_controls": [
+      "Omitted register reload changes full-state output",
+      "Dropped MMIO read changes event/state output"
+    ],
+    "unsafe_screen_cases_rejected": 19,
+    "supported_idioms_accepted": 10,
+    "grouped_reads_enabled": false,
+    "whole_program_liveness_enabled": false,
+    "limits": [
+      "Uses synthetic callback and memory models, not a complete real-loader synchronization proof",
+      "Actual game contexts and generated game source remain private",
+      "Current SDK native coverage and supported public postprocessor integration remain pending"
+    ]
+  },
+  "lwmutex_patch_0105": {
+    "date": "2026-10-19",
+    "sdk_patch_count": 105,
+    "windows_checks_passed_debug": 95,
+    "windows_checks_passed_release": 95,
+    "actual_project_lwcond_tested": true,
+    "regular_native_continue_and_short_movement_verified": true,
+    "native_fps_gain_verified": false,
+    "clean_patch_application_verified": true,
+    "prefix_104_upgrade_files_changed": 2,
+    "reapply_files_changed": 0,
+    "retained_backend_switch": "PS3RECOMP_LWMUTEX_KERNEL=1"
+  },
+  "above_30_fps_transition_regression_2026_10_19": {
+    "source_commit": "ed03737525de33afdf98fa3335c23a7e40d39c1b",
+    "evidence": "User reproduction and supplied screenshot; agent transition A/B not completed",
+    "affected": [
+      "Missing terrain and floating scenery after area transitions",
+      "Partially rendered areas after cutscene skips",
+      "Walking glides above 30 FPS"
+    ],
+    "user_reports_locked_30_correct": true,
+    "fresh_save_load_can_appear_correct": true,
+    "root_cause_verified": false,
+    "status": "Deferred at user request; DirectX 12 parity is the active goal"
+  },
+  "native_geometry_whole_job_quiet_comparison": {
+    "date": "2026-10-20",
+    "renderer": "DirectX 12",
+    "sdk_patches": 126,
+    "executable_sha256": "e54d2a4ab273e0ffc4d0046c030337512195189cf92b63ec4f0084155de10d6f",
+    "cap": 30,
+    "native_probe": "20261020-144524",
+    "compiled_probe": "20261020-144807",
+    "conditions": {
+      "same_executable_and_save": true,
+      "same_render_settings": true,
+      "native_job_toggle_only": true,
+      "hidden": true,
+      "muted": true,
+      "isolated_save": true,
+      "fps_overlay": true,
+      "player_log_suppression": true,
+      "sampling_profiler": false,
+      "native_job_diagnostics": false,
+      "strict_fallback_guard": true,
+      "captures_outside_timing_only": true,
+      "rendered_scene_confirmed_before_timing": true
+    },
+    "static_views": [
+      {
+        "view": "logic_stone",
+        "native_fps": 29.914157367479348,
+        "compiled_fps": 29.9962844601668,
+        "native_cpu_ms_per_present": 127.13266016713092,
+        "compiled_cpu_ms_per_present": 139.71354166666666,
+        "native_seconds": 12.001006599981338,
+        "compiled_seconds": 12.001486400025897
+      },
+      {
+        "view": "turned_entrance_view",
+        "native_fps": 19.745981199225092,
+        "compiled_fps": 20.580941656362796,
+        "native_cpu_ms_per_present": 182.35759493670886,
+        "compiled_cpu_ms_per_present": 188.19585020242914,
+        "native_seconds": 12.002442299970426,
+        "compiled_seconds": 12.001394500024617
+      }
+    ],
+    "conclusion": "Supported whole-job C++ execution is near the compiled path in these two views; no FPS improvement established.",
+    "movement_segments_excluded_from_performance_conclusion": true,
+    "movement_limit": "The timed stick route reaches the Balastor Plain exit prompt. Its input segments mix movement and menu time, so they are not a walking or NPC-heavy traversal benchmark.",
+    "limits": [
+      "One run per mode; no confidence interval.",
+      "NPC timing and camera endpoints may differ despite matching timed input.",
+      "The turned view is at the entrance/bridge; this is not the requested NPC-heavy main-road comparison.",
+      "Read-only polling estimates frame cadence; still images show instantaneous overlay values.",
+      "Other layouts still decline to generated jobs; no full-image or full-game parity claim."
+    ]
+  },
+  "native_geometry_nan_classifier_comparison": {
+    "date": "2026-10-20",
+    "probe": "20261020-160347",
+    "executable_sha256": "8d3eb80b4762aea13ed1e2a2998b775509b7fe2f3f5b7064079edbf63d82c673",
+    "sdk_patches": 126,
+    "conditions": {
+      "renderer": "DirectX 12",
+      "cap": 30,
+      "hidden": true,
+      "muted": true,
+      "isolated_save": true,
+      "fps_overlay": true,
+      "player_log_suppression": true,
+      "sampling_profiler": false,
+      "native_job_diagnostics": false,
+      "strict_fallback_guard": true,
+      "captures_outside_timing_only": true
+    },
+    "same_process_and_camera": true,
+    "native_job_enabled_in_both_modes": true,
+    "compared_change": "Old CRT NaN classifier versus integer binary32 classifier; new packet builder in both modes",
+    "order": {
+      "street_facing": [
+        "new",
+        "old",
+        "old",
+        "new"
+      ],
+      "street_inside": [
+        "old",
+        "new",
+        "new",
+        "old"
+      ]
+    },
+    "gate_poll_ms": 100,
+    "per_job_file_queries": 0,
+    "trials": [
+      {
+        "seconds": 12.000526100047864,
+        "frames": 137,
+        "average_presentations": 11.416166162869608,
+        "interval_count": 136,
+        "interval_p50_ms": 84.20189993921667,
+        "interval_p95_ms": 110.36299995612353,
+        "interval_max_ms": 125.19579997751862,
+        "intervals_over_40ms": 136,
+        "max_read_gap_ms": 15.62059996649623,
+        "control_values": {},
+        "view": "street-facing",
+        "label": "new1",
+        "old_nan": false,
+        "process_cpu_ms_per_present": 337.0209854014599
+      },
+      {
+        "seconds": 12.002475699991919,
+        "frames": 107,
+        "average_presentations": 8.914827463476726,
+        "interval_count": 106,
+        "interval_p50_ms": 115.00069999601692,
+        "interval_p95_ms": 138.02960002794862,
+        "interval_max_ms": 148.09430006425828,
+        "intervals_over_40ms": 106,
+        "max_read_gap_ms": 4.2625999776646495,
+        "control_values": {},
+        "view": "street-facing",
+        "label": "old1",
+        "old_nan": true,
+        "process_cpu_ms_per_present": 401.7231308411215
+      },
+      {
+        "seconds": 12.001728100003675,
+        "frames": 99,
+        "average_presentations": 8.24881210231464,
+        "interval_count": 98,
+        "interval_p50_ms": 117.51280003227293,
+        "interval_p95_ms": 147.27329998277128,
+        "interval_max_ms": 151.1243999702856,
+        "intervals_over_40ms": 98,
+        "max_read_gap_ms": 9.401199989952147,
+        "control_values": {},
+        "view": "street-facing",
+        "label": "old2",
+        "old_nan": true,
+        "process_cpu_ms_per_present": 417.6136363636364
+      },
+      {
+        "seconds": 12.00162100000307,
+        "frames": 108,
+        "average_presentations": 8.99878441420308,
+        "interval_count": 107,
+        "interval_p50_ms": 114.22340001445264,
+        "interval_p95_ms": 124.8763999901712,
+        "interval_max_ms": 136.76280004438013,
+        "intervals_over_40ms": 107,
+        "max_read_gap_ms": 12.633400037884712,
+        "control_values": {},
+        "view": "street-facing",
+        "label": "new2",
+        "old_nan": false,
+        "process_cpu_ms_per_present": 411.74768518518516
+      },
+      {
+        "seconds": 12.000993900001049,
+        "frames": 91,
+        "average_presentations": 7.582705295766549,
+        "interval_count": 90,
+        "interval_p50_ms": 133.58459994196892,
+        "interval_p95_ms": 153.7421999964863,
+        "interval_max_ms": 156.74989996477962,
+        "intervals_over_40ms": 90,
+        "max_read_gap_ms": 14.313199906609952,
+        "control_values": {},
+        "view": "street-inside",
+        "label": "old1",
+        "old_nan": true,
+        "process_cpu_ms_per_present": 454.842032967033
+      },
+      {
+        "seconds": 12.002073799958453,
+        "frames": 119,
+        "average_presentations": 9.91495319753924,
+        "interval_count": 118,
+        "interval_p50_ms": 100.16739997081459,
+        "interval_p95_ms": 112.3292000265792,
+        "interval_max_ms": 147.55640004295856,
+        "intervals_over_40ms": 118,
+        "max_read_gap_ms": 5.917300004512072,
+        "control_values": {},
+        "view": "street-inside",
+        "label": "new1",
+        "old_nan": false,
+        "process_cpu_ms_per_present": 378.2825630252101
+      },
+      {
+        "seconds": 12.001528499997221,
+        "frames": 120,
+        "average_presentations": 9.998726412225558,
+        "interval_count": 119,
+        "interval_p50_ms": 100.0598999671638,
+        "interval_p95_ms": 104.82849995605648,
+        "interval_max_ms": 112.39949997980148,
+        "intervals_over_40ms": 119,
+        "max_read_gap_ms": 8.844000054523349,
+        "control_values": {},
+        "view": "street-inside",
+        "label": "new2",
+        "old_nan": false,
+        "process_cpu_ms_per_present": 382.1614583333333
+      },
+      {
+        "seconds": 12.00024600001052,
+        "frames": 93,
+        "average_presentations": 7.749841128250076,
+        "interval_count": 92,
+        "interval_p50_ms": 132.8228999627754,
+        "interval_p95_ms": 150.44500003568828,
+        "interval_max_ms": 183.43900004401803,
+        "intervals_over_40ms": 92,
+        "max_read_gap_ms": 29.480100027285516,
+        "control_values": {},
+        "view": "street-inside",
+        "label": "old2",
+        "old_nan": true,
+        "process_cpu_ms_per_present": 451.9489247311828
+      }
+    ],
+    "private_summary_sha256": "abf42b4cb8ac844b901c7dc09d3b297293b98fd96f12ee72d36137fd8916cc4b",
+    "conclusion": "Integer classification improved these two stationary crowded views; the inside-street repeats rose from 7.583/7.750 to 9.915/9.999 presentations/s.",
+    "limits": [
+      "Two twelve-second trials per mode/view; NPC motion and scene time continue.",
+      "No confidence interval, unique-animation cadence or sustained walking/transition result.",
+      "No isolated packet-builder or subsequent host-arithmetic rewrite FPS effect.",
+      "30 FPS town target remains unmet."
+    ]
+  },
+  "native_geometry_host_math_live_sample": {
+    "date": "2026-10-20",
+    "probe": "20261020-162847",
+    "executable_sha256": "752d49935ac2d787c1613ed61c2a59dde598eb33baf222e1913c4417c512f1e6",
+    "sdk_patches": 126,
+    "conditions": {
+      "renderer": "DirectX 12",
+      "cap": 30,
+      "hidden": true,
+      "muted": true,
+      "isolated_save": true,
+      "fps_overlay": true,
+      "player_log_suppression": true,
+      "sampling_profiler": false,
+      "native_job_diagnostics": false,
+      "strict_fallback_guard": true,
+      "captures_outside_timing_only": true
+    },
+    "whole_native_job_enabled": true,
+    "host_arithmetic_policy_connected": true,
+    "summary": {
+      "seconds": 12.002089999965392,
+      "frames": 158,
+      "average_presentations": 13.164373871588664,
+      "interval_count": 157,
+      "interval_p50_ms": 67.72309995722026,
+      "interval_p95_ms": 123.04740003310144,
+      "interval_max_ms": 393.467599991709,
+      "intervals_over_40ms": 157,
+      "max_read_gap_ms": 5.981500027701259,
+      "control_values": {}
+    },
+    "process_cpu_ms_per_present": 287.28243670886076,
+    "private_counter_record_sha256": "9281c410a20c9ca765347e542cfafaca384a802d31d1300d8e691d3309dd9ef7",
+    "public_main_unmodified": true,
+    "benchmark_switch_installed": false,
+    "scope": "Continue, short walk toward NPC street, stationary twelve-second window; no paired baseline.",
+    "limits": [
+      "Camera endpoint and NPC timing differ from earlier runs; do not subtract this from their FPS.",
+      "Measured 13.164 presentations/s with a 393.468 ms maximum interval: lag remains.",
+      "This route does not validate transitions, cutscenes, complete image coverage or unique animation speed."
+    ]
+  }
+}

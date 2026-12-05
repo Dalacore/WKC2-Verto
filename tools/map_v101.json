@@ -1,0 +1,170 @@
+{
+ "functions": {
+  "0006A1D4": {
+   "v101": "0006A1C8",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00325248": {
+   "v101": "0032F724",
+   "how": "exact",
+   "score": 1.0
+  },
+  "0065F120": {
+   "v101": "0067BC48",
+   "how": "similar",
+   "score": 0.9831
+  },
+  "0065D798": {
+   "v101": "00679DDC",
+   "how": "changed in 1.01; same r3 use and 0x1CC/0x1D0/0x208 offsets; neighbours shift +0x1C56C",
+   "score": 0.326
+  },
+  "00665628": {
+   "v101": "00681C14",
+   "how": "similar (changed in 1.01; prologue/0x194/r5 identical)",
+   "score": 0.7822
+  },
+  "0065F20C": {
+   "v101": "0067BD34",
+   "how": "similar (changed in 1.01; prologue/r5 identical)",
+   "score": 0.686
+  },
+  "0065E300": {
+   "v101": "0067A86C",
+   "how": "similar",
+   "score": 0.9798
+  },
+  "006176D4": {
+   "v101": "0062E034",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00615AA8": {
+   "v101": "0062C408",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00615BA0": {
+   "v101": "0062C500",
+   "how": "exact",
+   "score": 1.0
+  },
+  "006163F4": {
+   "v101": "0062CD54",
+   "how": "similar",
+   "score": 0.9981
+  },
+  "00615DD4": {
+   "v101": "0062C734",
+   "how": "exact",
+   "score": 1.0
+  },
+  "006156AC": {
+   "v101": "0062C00C",
+   "how": "similar",
+   "score": 0.9942
+  },
+  "00616088": {
+   "v101": "0062C9E8",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00064F1C": {
+   "v101": "00064F10",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00AEDC7C": {
+   "v101": "00B75D04",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00AEF2E8": {
+   "v101": "00B77370",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00048E54": {
+   "v101": "00048E5C",
+   "how": "exact",
+   "score": 1.0
+  },
+  "0004EB10": {
+   "v101": "0004EB18",
+   "how": "call-sites (30/30 v1.01 callers); identical twin at 0004EED0",
+   "score": 1.0
+  },
+  "009320D8": {
+   "v101": "009BA15C",
+   "how": "exact",
+   "score": 1.0
+  },
+  "002F4570": {
+   "v101": "002FA04C",
+   "how": "exact",
+   "score": 1.0
+  },
+  "002E1D68": {
+   "v101": "002E69A8",
+   "how": "exact",
+   "score": 1.0
+  },
+  "0006A0A8": {
+   "v101": "0006A09C",
+   "how": "exact",
+   "score": 1.0
+  },
+  "0006CFA4": {
+   "v101": "0006CF98",
+   "how": "exact",
+   "score": 1.0
+  },
+  "0006C390": {
+   "v101": "0006C384",
+   "how": "exact",
+   "score": 1.0
+  },
+  "00AEF65C": {
+   "v101": "00B776E4",
+   "how": "exact",
+   "score": 1.0
+  }
+ },
+ "inner": {
+  "002F4598": "002FA074",
+  "0006D0FC": "0006D0F0",
+  "00AEF6C0": "00B77748"
+ },
+ "data": {
+  "0134C544": {
+   "v101": "013F1E84",
+   "votes": {
+    "013F1E84": 12
+   }
+  },
+  "013539E4": {
+   "v101": "013F947C",
+   "votes": {
+    "013F947C": 12
+   }
+  }
+ },
+ "notes": [
+  "data addresses: 12/12 r2-relative references agree for each",
+  "text-block helper resolved from call sites, resource helper 197/197 call sites agree",
+  "SPU: all 19 raw job binaries byte-identical (new addresses), so v1.00 SPU lift is reused"
+ ],
+ "votes": {
+  "0134C544": {
+   "013F1E84": 12
+  },
+  "013539E4": {
+   "013F947C": 12
+  }
+ },
+ "overrides": {
+  "0004EB10": "0004EB18",
+  "0065D798": "00679DDC"
+ }
+}
