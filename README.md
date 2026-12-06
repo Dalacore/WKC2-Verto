@@ -5,9 +5,10 @@ A native Windows version of **White Knight Chronicles II** (PS3, BLUS30784) with
 [PS3Recomp SDK](https://github.com/sp00nznet/ps3recomp). No emulator: the game's own code is converted to PC
 code on your computer and runs directly, with a Vulkan renderer.
 
-**No game files are included.** You need your own copy of the game, its 1.01 update and RPCS3 (the Setup wizard
-uses it to decrypt the update's executable). The game program is built on your PC from this source and those
-files; nothing of the game is in this repository.
+**No game files are included.** You need your own copy of the game and RPCS3. The Setup wizard downloads the
+official update 1.01 straight from Sony's own update server, installs it with your RPCS3 and uses RPCS3 to decrypt
+the update's executable. The game program is built on your PC from this source and those files; nothing of the
+game is in this repository.
 
 ## What this adds to WK2D's port
 
@@ -25,14 +26,16 @@ WK2D's public port runs the **v1.00** disc release. This project adds:
 | **Saves** | The PS3 save / load screens (pick a slot, New Data, delete), safe Exit Game that waits for saving. |
 | **Stability** | Fixes for the combat freeze, the Combat Setup > Equip freeze and vanishing clothes in towns. |
 | **Speed** | Much faster rendering and fewer first-time stutters (on an RTX 4090: about 40–47 fps in fights, 42–45 in Balandor), PGO profile included. |
-| **Setup wizard** | Step-by-step Setup: finds your update and RPCS3, decrypts the EBOOT with your RPCS3, checks every game file against fingerprints, lays out the game folder and starts the build. |
+| **Setup wizard** | Step-by-step Setup: downloads update 1.01 from Sony (fingerprint-checked) and installs it with your RPCS3, decrypts the EBOOT with your RPCS3, checks every game file against fingerprints, lays out the game folder and starts the build. |
 
 ## What you need
 
 1. **The game:** your own White Knight Chronicles II disc contents (BLUS30784) — for example the game folder RPCS3 uses.
-2. **Update 1.01:** installed in RPCS3 (File > Install Packages); it lands in RPCS3's `dev_hdd0\game\BLUS30784`.
-3. **RPCS3 itself:** Setup uses it (`rpcs3.exe --decrypt`) to decrypt the update's EBOOT.BIN for you, on a copy.
-   (Or decrypt it yourself: RPCS3 > Utilities > Decrypt PS3 Binaries, and pick the `EBOOT.elf` in Setup.)
+2. **RPCS3:** Setup uses it to install update 1.01 (`rpcs3.exe --headless --installpkg`, no window) and to decrypt
+   the update's EBOOT.BIN for you, on a copy (`rpcs3.exe --decrypt`).
+3. **Update 1.01:** nothing to do — Setup downloads the official package from Sony's own PS3 update server and
+   accepts it only if its size, Sony's SHA-1 and its SHA-256 match. Already installed in RPCS3, or have the `.pkg`?
+   Setup uses that instead.
 4. **A Windows PC with a Vulkan graphics card**, and for building (once): Git, Python 3.11+, CMake, Ninja and
    Visual Studio 2022 Build Tools with "Desktop development with C++". About 10 GB for the build tools and files, and about 8 GB in the game folder for the game's first-start install.
    Setup checks these and links to each one that is missing.
@@ -43,7 +46,8 @@ WK2D's public port runs the **v1.00** disc release. This project adds:
    `git clone https://github.com/Dalacore/WKC2-Verto.git`.
 2. Double-click **`Setup White Knight Chronicles II.bat`** and follow the wizard:
    - **Game disc** — pick the folder that contains `PS3_GAME`.
-   - **Update 1.01** — found automatically next to an RPCS3 disc folder, or pick `dev_hdd0\game\BLUS30784`.
+   - **Update 1.01** — press **Download update 1.01 from Sony** (or **Use a .pkg I already have**); an update
+     already installed in RPCS3 is found automatically.
    - **Decrypt EBOOT** — done automatically with your RPCS3.
    - **Game folder** — where the game goes. On the same drive as your game files it takes almost no space
      (the big archives are hard-linked).

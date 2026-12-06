@@ -18,6 +18,7 @@ function Pt([double]$x, [double]$y) { New-Object System.Drawing.Point([int][math
 function Sz([double]$w, [double]$h) { New-Object System.Drawing.Size([int][math]::Round($w * $script:scale), [int][math]::Round($h * $script:scale)) }
 $project = (Resolve-Path "$PSScriptRoot/..").Path
 $manifest = Get-Content (Join-Path $project 'tools\game_files.json') -Raw | ConvertFrom-Json
+. (Join-Path $PSScriptRoot 'sony_update.ps1')   # update 1.01 straight from Sony: download, verify, install
 $v101Sha = 'a88f20b429fa72996999b508b994ada1d9b85c6dccad43fdda9a0052953f9213'
 $quickHashLimit = 256MB   # files up to this size are always fingerprinted; bigger ones only with "Thorough check"
 $linkLimit = 64MB         # files from this size up are hard-linked when possible (read-only archives)
@@ -189,14 +190,15 @@ function Get-InputKey { return "$($state.Disc)|$($state.Data)|$($state.Elf)|$($s
 
 # ================================================================ page 1: welcome
 $pWelcome = New-Page 'Welcome' 'Set up White Knight Chronicles II (PC)' 'This wizard builds the PC version from your own copy of the game.'
-Add-Text $pWelcome ("You need three things from your own copy of the game:`n`n" +
+Add-Text $pWelcome ("You need:`n`n" +
     "  $DOT  Your White Knight Chronicles II disc (BLUS30784), dumped to a folder" + "`n" +
     "      (for example the one RPCS3 uses: games\White Knight Chronicles II).`n`n" +
-    "  $DOT  Update 1.01, installed in RPCS3 (File > Install Packages).`n`n" +
-    "  $DOT  RPCS3 itself: the wizard uses it to decrypt the game program (EBOOT) for you.") 230 | Out-Null
+    "  $DOT  RPCS3: the wizard uses it to install update 1.01 and to decrypt the game program (EBOOT).`n`n" +
+    "  $DOT  Update 1.01: the wizard downloads it from Sony's own update server for you" + "`n" +
+    "      (or uses one already installed in RPCS3, or a .pkg file you have).") 230 | Out-Null
 Add-Text $pWelcome ("The wizard then checks every file, puts them into a game folder the way the PC version needs them, " +
-    "and builds the game program on your PC. Your original files are never changed, and nothing from the game is " +
-    "downloaded.") 70 'dim' | Out-Null
+    "and builds the game program on your PC. Your original files are never changed; the only game file downloaded " +
+    "is Sony's free official update, straight from Sony.") 70 'dim' | Out-Null
 
 # ================================================================ page 2: game disc
 $pDisc = New-Page 'Game disc' 'Your game disc' 'Choose the folder that contains PS3_GAME.'
@@ -216,11 +218,84 @@ $tDisc.Add_TextChanged({
 })
 
 # ================================================================ page 3: update 1.01
-$pData = New-Page 'Update 1.01' 'Update 1.01' 'Choose the folder where RPCS3 installed the update.'
-Add-Text $pData ("Install update 1.01 in RPCS3 first (File > Install Packages). RPCS3 puts it in " +
-    "<RPCS3 folder>\dev_hdd0\game\BLUS30784 - choose that folder.") 52 | Out-Null
+$pData = New-Page 'Update 1.01' 'Update 1.01' 'Get the official update straight from Sony, or use one you already have.'
+Add-Text $pData ("Update 1.01 comes from Sony's own PS3 update server - the same file a PS3 downloads (208 MB). The " +
+    "wizard checks it against its fingerprint, then installs it with your RPCS3 (no window opens).") 52 | Out-Null
+$bDownload = New-Object System.Windows.Forms.Button
+$bDownload.Text = 'Download update 1.01 from Sony'; $bDownload.Location = (Pt 0 $pData.Y); $bDownload.Size = (Sz 300 34); $bDownload.UseVisualStyleBackColor = $true
+$bPkg = New-Object System.Windows.Forms.Button
+$bPkg.Text = 'Use a .pkg I already have...'; $bPkg.Location = (Pt 312 $pData.Y); $bPkg.Size = (Sz 250 34); $bPkg.UseVisualStyleBackColor = $true
+$pData.Panel.Controls.Add($bDownload); $pData.Panel.Controls.Add($bPkg); $pData.Y += 44
+$prData = Add-Progress $pData
+$sDl = Add-Status $pData 50
+Add-Text $pData 'Already installed in RPCS3? Its update folder (dev_hdd0\game\BLUS30784) is found here:' 26 'dim' | Out-Null
 $tData = Add-Path $pData $false
 $sData = Add-Status $pData
+$manifestForUpdate = $manifest
+function Find-Rpcs3ForUpdate {
+    $exe = Find-Rpcs3
+    if ($exe) { return $exe }
+    $d = New-Object System.Windows.Forms.OpenFileDialog
+    $d.Title = 'Where is your rpcs3.exe? (it installs the update)'; $d.Filter = 'rpcs3.exe|rpcs3.exe|Programs|*.exe'
+    if ($d.ShowDialog() -eq 'OK') { return $d.FileName }
+    return $null
+}
+function Install-UpdateFrom([string]$pkg) {
+    $exe = Find-Rpcs3ForUpdate
+    if (-not $exe) { Set-Status $sDl $false 'Install needs your rpcs3.exe - press the button again and choose it.'; return }
+    $say = { param($t) Set-Status $sDl $true $t; [System.Windows.Forms.Application]::DoEvents() }
+    try {
+        $target = Install-Wkc2UpdatePkg $exe $pkg $manifestForUpdate $say
+    } catch {
+        if ($_.Exception.Message -notlike 'REPLACE?*') { throw }
+        $q = "Your RPCS3 already has update files for White Knight Chronicles II that differ from Sony's update 1.01 " +
+             "(for example, edited for an online server).`n`nReplace them with Sony's original update 1.01?`n`n" +
+             "Choose No to keep your RPCS3 as it is - the wizard then uses those files."
+        if ([System.Windows.Forms.MessageBox]::Show($form, $q, 'Update 1.01', 'YesNo', 'Question') -eq 'Yes') {
+            $target = Install-Wkc2UpdatePkg $exe $pkg $manifestForUpdate $say -AllowReplace
+        } else {
+            $target = Join-Path (Get-Wkc2Rpcs3Hdd0 $exe) 'game\BLUS30784'
+        }
+    }
+    Set-Status $sDl $true 'Update 1.01 is installed in your RPCS3 and checked.'
+    $tData.Text = $target
+}
+function Invoke-UpdateStep([scriptblock]$step) {
+    $state.Busy = $true; Update-Nav; $bDownload.Enabled = $false; $bPkg.Enabled = $false; $form.Cursor = 'WaitCursor'
+    try { & $step }
+    catch { Set-Status $sDl $false $_.Exception.Message }
+    finally { $form.Cursor = 'Default'; $bDownload.Enabled = $true; $bPkg.Enabled = $true; $state.Busy = $false; Update-Nav }
+}
+$bDownload.Add_Click({
+    Invoke-UpdateStep {
+        $prData.Maximum = 1000; $prData.Value = 0
+        $progress = {
+            param($d, $t, $h)
+            if ([int64]$d -lt 0) { Set-Status $sDl $true 'Checking the download against Sony''s fingerprint...' }
+            else {
+                $prData.Value = [int][Math]::Min(1000, [int64]$d * 1000 / [int64]$t)
+                Set-Status $sDl $true ('Downloading from Sony ({0}): {1:N0} of {2:N0} MB' -f $h, ([int64]$d / 1000000), ([int64]$t / 1000000))
+            }
+            [System.Windows.Forms.Application]::DoEvents()
+        }
+        Set-Status $sDl $true 'Connecting to Sony''s update server...'; [System.Windows.Forms.Application]::DoEvents()
+        $pkg = Get-Wkc2UpdatePkg (Join-Path $project 'downloads') $progress
+        $prData.Value = 1000
+        Install-UpdateFrom $pkg
+    }
+})
+$bPkg.Add_Click({
+    $d = New-Object System.Windows.Forms.OpenFileDialog
+    $d.Title = 'Update 1.01 package (.pkg)'; $d.Filter = 'PS3 package|*.pkg|All files|*.*'
+    if ($d.ShowDialog() -ne 'OK') { return }
+    $pkg = $d.FileName
+    Invoke-UpdateStep {
+        Set-Status $sDl $true 'Checking the package against Sony''s fingerprint...'; [System.Windows.Forms.Application]::DoEvents()
+        $why = Test-Wkc2UpdatePkg $pkg
+        if ($why) { throw "That file is not Sony's update 1.01 for this game: $why." }
+        Install-UpdateFrom $pkg
+    }
+})
 $pData.CanNext = { [bool]$state.Data }
 $pData.OnEnter = { if (-not $tData.Text.Trim() -and $state.Disc) { $g = Find-UpdateNear $state.Disc; if ($g) { $tData.Text = $g } } }
 $tData.Add_TextChanged({
