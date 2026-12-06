@@ -144,6 +144,11 @@
 !/player/*.ps1
 !/player/*.bat
 !/player/*.txt
+!/save-manager/
+/save-manager/*
+!/save-manager/*.ps1
+!/save-manager/*.bat
+!/save-manager/*.txt
 !/pgo/
 /pgo/*
 !/pgo/wkc2.profdata

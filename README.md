@@ -23,7 +23,7 @@ WK2D's public port runs the **v1.00** disc release. This project adds:
 | **Hotbars** | An FFXIV-style **Cross Hotbar** (controller) and MMO-style **Keyboard Hotbars**, combat-only, with cooldown sweeps; choose each slot's button or key on Combat Setup > Edit Commands. |
 | **HUD editor** | Move, resize, hide and fade every part of the HUD (F3). |
 | **Graphics** | Internal Resolution up to 2160p (and SSAA beyond), MSAA, SMAA, Field of View, World / NPC Distance, distance fog, shadow quality, bloom, background blur, sharpening, brightness. |
-| **Saves** | The PS3 save / load screens (pick a slot, New Data, delete), safe Exit Game that waits for saving. |
+| **Saves** | The PS3 save / load screens (pick a slot, New Data, delete), safe Exit Game that waits for saving, and the **Save Manager** to bring your RPCS3 saves over (and back). |
 | **Stability** | Fixes for the combat freeze, the Combat Setup > Equip freeze and vanishing clothes in towns. |
 | **Speed** | Much faster rendering and fewer first-time stutters (on an RTX 4090: about 40–47 fps in fights, 42–45 in Balandor), PGO profile included. |
 | **Setup wizard** | Step-by-step Setup: downloads update 1.01 from Sony (fingerprint-checked) and installs it with your RPCS3, decrypts the EBOOT with your RPCS3, checks every game file against fingerprints, lays out the game folder and starts the build. |
@@ -88,6 +88,7 @@ updater refuses a release whose `release.json` does not match its tag.
 | `src/dlc` | DLC & Extras |
 | `src/media` | Movies and sound (video/audio decoders, demuxer, JPEG) |
 | `player/` | Setup wizard, installer, launcher and updater scripts |
+| `save-manager/` | The Save Manager: bring your RPCS3 saves into the PC game, or copy them back |
 | `tools/` | The build pipeline (`build_v101.ps1`, `prepare_workspace.ps1`) and its helpers |
 | `patches/` | The PS3Recomp SDK patch stack (WK2D's 0001–0136 + this project's 0137–0138) |
 | `tests/` | Regression checks (`ctest`) |

@@ -49,7 +49,7 @@ root_files = {
     'dlc_extras.cpp', 'dlc_extras.h', 'dlc_settings.cpp', 'dlc_table.inc', 'geonet_login_win32.cpp', 'geonet_np.cpp', 'geonet_tus.cpp', 'graphics_view.cpp', 'graphics_view_math.h', 'hotbar_assets.cpp', 'hotbar_assets.h', 'hotbar_hooks.cpp', 'hotbar_ui.cpp', 'hud_hooks.cpp', 'hud_ui.cpp', 'jpgdec_hle.cpp', 'jpgenc_hle.cpp', 'mouse_classes.inc', 'mouse_hooks.cpp', 'native_ppu_render.cpp', 'overlay_ui.cpp', 'pc_input_hooks.cpp', 'savedata_ui.cpp', 'README-WK2D.md', 'THIRD_PARTY.md', 'Setup White Knight Chronicles II.bat', 'release.json',
     'graphics_menu.cpp', 'graphics_timing.cpp', 'graphics_readback.cpp', 'graphics_readback_queue.h', 'graphics_settings.cpp', 'graphics_settings.h', 'thread_diagnostics.cpp', 'graphics_diagnostics.cpp', 'spu_job_diagnostics.cpp', 'play_environment.cpp', 'play_environment.h', 'native_skinning.h', 'native_skinning_simd.h', 'native_skinning_bridge.h', 'native_skinning_bridge.cpp', 'windows_guids.c', 'lwcond.cpp', 'lfqueue.cpp', 'pamf.cpp', 'mpegps.hpp', 'dmux.cpp', 'vpost.cpp', 'adec.cpp', 'vdec.cpp',
 }
-extensions = {'tools': {'.py', '.ps1', '.java', '.json', '.cpp'}, 'tests': {'.cpp', '.c', '.inc', '.h'}, 'player': {'.ps1', '.bat', '.txt'},
+extensions = {'tools': {'.py', '.ps1', '.java', '.json', '.cpp'}, 'tests': {'.cpp', '.c', '.inc', '.h'}, 'player': {'.ps1', '.bat', '.txt'}, 'save-manager': {'.ps1', '.bat', '.txt'},
               'patches': {'.patch', '.json'}, 'docs': {'.md'}}
 patterns = {
     'personal filesystem path': r'(?:[A-Za-z]:[\\/](?:Users|Documents and Settings)[\\/][^\s]+|/(?:Users|home)/[^\s]+)',

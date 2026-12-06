@@ -20,6 +20,12 @@ Copy-Item (Join-Path $PSScriptRoot 'Play White Knight Chronicles II.bat') $GameF
 Copy-Item (Join-Path $project 'assets\wkcii.ico') (Join-Path $system 'wkcii.ico') -Force
 Copy-Item (Join-Path $PSScriptRoot 'README-player.txt') (Join-Path $GameFolder 'README.txt') -Force
 Copy-Item (Join-Path $PSScriptRoot 'update_game.ps1') (Join-Path $system 'update_game.ps1') -Force
+# the Save Manager (save-manager\): bring RPCS3 saves into this game folder, or copy them back
+$sm = Join-Path $project 'save-manager'
+if (Test-Path (Join-Path $sm 'save_manager.ps1')) {
+    Copy-Item (Join-Path $sm 'save_manager.ps1') (Join-Path $system 'save_manager.ps1') -Force
+    Copy-Item (Join-Path $sm 'Save Manager.bat') (Join-Path $GameFolder 'Save Manager.bat') -Force
+}
 # what "Update now..." on the sign-in window needs: which version this is and where its build folder is. The shortcut
 # choice of the first install is kept, so an update never adds a shortcut the player did not want.
 $buildIni = Join-Path $system 'build.ini'

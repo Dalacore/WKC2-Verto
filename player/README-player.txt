@@ -92,6 +92,9 @@ THIS FOLDER
   deletes (asks first). Continue on the title screen shows the same list.
   Quit: Main menu > System > Exit Game, the window's X, or Alt+F4. The game asks first, and if it is saving it
   waits until "Saving..." is done.
+  Coming from RPCS3? Start "Save Manager.bat" in this folder: pick your RPCS3 save and press Import to carry
+  your character over (Export copies a PC save back into RPCS3). It backs up anything it would replace into
+  save-backups\ and never deletes anything.
 
 
 8. GEONET
