@@ -5,10 +5,6 @@ A native Windows version of **White Knight Chronicles II** (PS3, BLUS30784) with
 [PS3Recomp SDK](https://github.com/sp00nznet/ps3recomp). No emulator: the game's own code is converted to PC
 code on your computer and runs directly, with a Vulkan renderer.
 
-> **GeoNet is online.** WKC2 Verto connects to a working GeoNet — the community server at
-> **play.wkcgeo.net** — out of the box: make an account in the sign-in window and your HomeTown, guilds,
-> friends, B-mail, Adventure Log, Message Board and online rooms with other players all work.
-
 **No game files are included.** You need your own copy of the game, its 1.01 update and RPCS3 (the Setup wizard
 uses it to decrypt the update's executable). The game program is built on your PC from this source and those
 files; nothing of the game is in this repository.
