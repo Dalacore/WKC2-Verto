@@ -104,6 +104,18 @@ updater refuses a release whose `release.json` does not match its tag.
 - `tools/game_files.json` lists names, sizes and SHA-256 of the game files the build expects — fingerprints only.
 - WK2D's own documentation (in `docs/`) describes the recompilation itself.
 
+## GeoNet is online
+
+WKC2 Verto connects to the community GeoNet server, play.wkcgeo.net, out of the box. When the game starts, make an account in the sign-in window (New account...) and GeoNet works the way it did on PS3:
+
+- Your HomeTown — build it, upload its picture, see who visited
+- Guilds — create one, join one, approve members, the guild board, rankings, guild settings
+- Friends — add by Online ID, friend requests, block list, Locate Friend and travel to their HomeTown
+- B-mail — send, receive, lock and delete
+- Adventure Log and Message Board — posts, photos and comments
+- Online rooms with other players, with room chat and whispers
+- Your sign-in goes over HTTPS, and Remember me keeps you signed in on that PC for 30 days. Rather play alone? Press Play Offline.
+
 ## Credits and licence
 
 - [WK2D contributors](https://github.com/WK2D/White-Knight-Chronicles-2-Recomp) — the native port this is built on (MIT).
