@@ -148,7 +148,7 @@ for name in names:
     screenshot = len(path.parts) == 3 and path.parts[:2] == ('verification', 'screenshots') and re.fullmatch(r'[a-z0-9][a-z0-9-]*\.png', path.name)
     icon_png = name == 'assets/wkcii.png'
     icon_ico = name == 'assets/wkcii.ico'
-    source_file = (len(path.parts) == 3 and path.parts[0] == 'src' and path.parts[1] in {'pc', 'render', 'online', 'core', 'dlc', 'media'} and path.suffix in {'.c', '.hpp', '.cpp', '.h', '.inc', '.rc'})
+    source_file = (len(path.parts) == 3 and path.parts[0] == 'src' and path.parts[1] in ('core', 'dlc', 'media', 'online', 'pc', 'render') and path.suffix in ('.c', '.cpp', '.h', '.hpp', '.inc', '.rc'))
     allowed = screenshot or icon_png or icon_ico or source_file or name == 'pgo/wkc2.profdata' or name in root_files or name in {'.github/FUNDING.yml', 'verification/rendering.json', 'verification/gallery.json', 'verification/installation.json', 'verification/movie-demux.json', 'verification/performance.json'} or (
         len(path.parts) == 2 and path.parts[0] in extensions and path.suffix in extensions[path.parts[0]])
     if not allowed:
