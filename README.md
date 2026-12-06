@@ -122,7 +122,7 @@ WKC2 Verto connects to the community GeoNet server, play.wkcgeo.net, out of the 
 - [WK2D contributors](https://github.com/WK2D/White-Knight-Chronicles-2-Recomp) — the native port this is built on (MIT).
 - [Ned Heller / sp00nznet](https://github.com/sp00nznet/ps3recomp) — PS3Recomp SDK (MIT).
 - Dear ImGui (MIT), Roboto font (SIL OFL 1.1), SMAA (MIT), AMD FidelityFX FSR 1 (MIT) — see `THIRD_PARTY.md`.
-- This project's changes are released under the MIT licence, like WK2D's (`LICENSE`).
+- This project's changes are released under the MIT licence.
 
 White Knight Chronicles is a trademark of its owners. This project is not affiliated with or endorsed by
 Level-5 or Sony Interactive Entertainment, and contains none of their files.
