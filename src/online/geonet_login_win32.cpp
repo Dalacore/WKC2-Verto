@@ -296,6 +296,50 @@ bool http_get(const std::wstring& url, std::string& reply, DWORD& status) {
     if (r) WinHttpCloseHandle(r); if (c) WinHttpCloseHandle(c); WinHttpCloseHandle(s);
     return ok;
 }
+// The release notes are written in GitHub's Markdown; a Windows message box shows plain text. Headings lose their
+// '#', list items get a bullet, **bold** / *italic* / `code` marks and [text](link) brackets go, runs of blank lines
+// shrink to one. Cut at a whole line, never inside a UTF-8 character.
+std::string plain_notes(const std::string& md, size_t limit) {
+    std::string out, line;
+    int blanks = 0;
+    auto flush = [&](std::string l) {
+        size_t i = 0; while (i < l.size() && (l[i] == ' ' || l[i] == '\t')) ++i;
+        std::string indent = l.substr(0, i), body = l.substr(i);
+        if (!body.empty() && body[0] == '#') {   // heading
+            size_t j = 0; while (j < body.size() && body[j] == '#') ++j;
+            while (j < body.size() && body[j] == ' ') ++j;
+            body = body.substr(j);
+            if (!out.empty() && blanks == 0) { out += "\n"; blanks = 1; }
+        } else if (body.size() > 1 && (body[0] == '-' || body[0] == '*' || body[0] == '+') && body[1] == ' ') {
+            body = "\xE2\x80\xA2 " + body.substr(2);   // U+2022 bullet
+        }
+        std::string t;   // inline marks and links
+        for (size_t k = 0; k < body.size(); ++k) {
+            const char c = body[k];
+            if (c == '*' || c == '`') continue;
+            if (c == '[') {
+                const size_t close = body.find("](", k);
+                const size_t end = close == std::string::npos ? close : body.find(')', close);
+                if (end != std::string::npos) { t += body.substr(k + 1, close - k - 1); k = end; continue; }
+            }
+            t += c;
+        }
+        if (t.find_first_not_of(" \t") == std::string::npos) { if (blanks++ == 0 && !out.empty()) out += "\n"; return; }
+        blanks = 0;
+        out += indent + t + "\n";
+    };
+    for (char c : md) {
+        if (c == '\r') continue;
+        if (c == '\n') { flush(line); line.clear(); } else line += c;
+    }
+    if (!line.empty()) flush(line);
+    while (!out.empty() && out.back() == '\n') out.pop_back();
+    if (out.size() > limit) {
+        size_t cut = out.rfind('\n', limit);
+        out = out.substr(0, cut == std::string::npos ? limit : cut) + "\n...";
+    }
+    return out;
+}
 bool safe_token(const std::string& s, const char* extra) {   // goes onto a command line: nothing that could break out of quotes
     if (s.empty() || s.size() > 512) return false;
     for (unsigned char ch : s) if (!(isalnum(ch) || strchr(extra, ch))) return false;
@@ -473,8 +517,7 @@ LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
         else if (LOWORD(w) == id_update) { KillTimer(h, auto_timer); start_update(); }   // WKC local (update check)
         else if (LOWORD(w) == id_notes) {
             KillTimer(h, auto_timer);
-            std::string n = upd_notes.empty() ? "No notes for this release." : upd_notes;
-            if (n.size() > 3000) n = n.substr(0, 3000) + "\n...";
+            std::string n = upd_notes.empty() ? "No notes for this release." : plain_notes(upd_notes, 3000);
             MessageBoxW(h, widen(n).c_str(), (L"What's new in " + widen(upd_tag)).c_str(), MB_OK | MB_ICONINFORMATION);
         }
         else if (LOWORD(w) == IDCANCEL) { finished = false; DestroyWindow(h); }   // Esc = quit
