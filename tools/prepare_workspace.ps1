@@ -31,9 +31,13 @@ if (-not (Test-Path (Join-Path $llvm 'bin\clang-cl.exe'))) {
         Invoke-WebRequest "https://github.com/llvm/llvm-project/releases/download/llvmorg-$llvmVersion/$name.tar.xz" -OutFile "$archive.part"
         Move-Item "$archive.part" $archive
     }
-    Write-Output 'Unpacking LLVM...'
-    & "$env:SystemRoot\System32\tar.exe" -xf $archive -C (Join-Path $work 'tools')
-    if ($LASTEXITCODE -ne 0) { throw 'LLVM unpack failed' }
+    Write-Output 'Unpacking LLVM (a few minutes)...'
+    # Python's tarfile, not Windows' tar.exe: the tar.exe in Windows 10 has no built-in xz support and can hang
+    # forever on a .tar.xz (GitHub issue #1). A half-unpacked folder from an earlier attempt is removed first.
+    $partial = Join-Path $work "tools\$name"
+    if (Test-Path $partial) { Remove-Item -Recurse -Force $partial }
+    python (Join-Path $PSScriptRoot 'unpack_tar.py') $archive (Join-Path $work 'tools')
+    if ($LASTEXITCODE -ne 0) { throw 'LLVM unpack failed (delete work\downloads\*.tar.xz and run the setup again if the download was cut short)' }
     Move-Item (Join-Path $work "tools\$name") $llvm
 }
 Write-Output ("Clang: " + (& (Join-Path $llvm 'bin\clang-cl.exe') --version | Select-Object -First 1))
